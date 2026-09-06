@@ -1,0 +1,4037 @@
+{
+  "version": "1.0.0",
+  "categories": [
+    {
+      "id": "college-lecture",
+      "title": "大学讲座导入",
+      "titleEn": "College Lecture Introduction",
+      "description": "用于大学讲座开场、回顾、引入新主题、概述结构与学术背景铺垫的教师用语",
+      "phrases": [
+        {
+          "id": "cl-001",
+          "en": "Good morning, everyone. Today we'll delve into the topic of academic writing.",
+          "zh": "早上好，同学们。今天我们将深入探讨学术写作这一主题。",
+          "scenario": "开场介绍讲座主题时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["delve into 比 talk about 更显学术性", "开场点题清晰"],
+          "cautions": ["避免开场过长，控制在2分钟内"]
+        },
+        {
+          "id": "cl-002",
+          "en": "Welcome to today's lecture, where we will explore the fundamentals of research methodology.",
+          "zh": "欢迎来到今天的讲座，我们将探讨研究方法论的基础知识。",
+          "scenario": "首次引入研究方法主题时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["explore fundamentals 暗示系统性学习", "语气正式但不生硬"],
+          "cautions": ["确认学生已具备前期课程基础"]
+        },
+        {
+          "id": "cl-003",
+          "en": "Let's begin by examining the theoretical framework that underpins this discipline.",
+          "zh": "让我们先来审视支撑本学科的理论框架。",
+          "scenario": "导入理论框架部分时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["underpin 强调理论根基", "examine 体现批判性"],
+          "cautions": ["理论框架较抽象，需配实例说明"]
+        },
+        {
+          "id": "cl-004",
+          "en": "Today's session will focus on the relationship between theory and empirical evidence.",
+          "zh": "今天的课将聚焦理论与实证证据之间的关系。",
+          "scenario": "阐明理论与实践联系时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["empirical evidence 体现学术严谨", "focus on 点明重点"],
+          "cautions": ["避免一开场就给出结论，应引导学生思考"]
+        },
+        {
+          "id": "cl-005",
+          "en": "Before we dive in, I'd like to outline the scope of today's discussion.",
+          "zh": "在深入之前，我想先概述今天讨论的范围。",
+          "scenario": "界定讨论边界时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["outline the scope 体现学术规范", "语速放缓便于学生记录"],
+          "cautions": ["范围界定要清晰，避免模糊"]
+        },
+        {
+          "id": "cl-006",
+          "en": "Good afternoon. I trust you've all completed the assigned readings for this week.",
+          "zh": "下午好。我相信大家都已完成本周指定的阅读材料。",
+          "scenario": "检查课前阅读完成情况时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["I trust 委婉且体现信任", "暗示自主学习要求"],
+          "cautions": ["避免逐一点名施压"]
+        },
+        {
+          "id": "cl-007",
+          "en": "Let's pick up where we left off last week and extend our analysis further.",
+          "zh": "让我们从上周停下的地方继续，进一步拓展我们的分析。",
+          "scenario": "承接上次课程内容时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["pick up where we left off 自然衔接", "extend analysis 体现深度"],
+          "cautions": ["确认学生记得上次内容"]
+        },
+        {
+          "id": "cl-008",
+          "en": "Today, we'll be interrogating the assumptions that inform this particular argument.",
+          "zh": "今天，我们将审视支撑这一论证的种种假设。",
+          "scenario": "批判性分析论证前提时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["interrogate assumptions 体现批判性思维", "inform 此处意为“影响、支撑”"],
+          "cautions": ["假设较抽象，需举例说明"]
+        },
+        {
+          "id": "cl-009",
+          "en": "Our objective today is to critically evaluate the competing perspectives on this issue.",
+          "zh": "今天的目标是对该议题的多元观点进行批判性评估。",
+          "scenario": "阐明学习目标时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["critically evaluate 强调批判性", "competing perspectives 体现多元视角"],
+          "cautions": ["目标需可衡量、可达成"]
+        },
+        {
+          "id": "cl-010",
+          "en": "I'd like to start with a question that has occupied scholars for decades.",
+          "zh": "我想从一个困扰学者数十年的问题开始。",
+          "scenario": "用学术悬念导入主题时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["occupied scholars 体现学术史", "设问引发兴趣"],
+          "cautions": ["问题需与课程紧密相关"]
+        },
+        {
+          "id": "cl-011",
+          "en": "Let's take a moment to situate this topic within its broader intellectual context.",
+          "zh": "让我们花点时间把这个主题置于更广阔的思想背景中。",
+          "scenario": "提供学术背景时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["situate within context 体现学术视野", "broader 强调宏观"],
+          "cautions": ["背景铺垫不宜过长"]
+        },
+        {
+          "id": "cl-012",
+          "en": "Today's lecture builds upon the concepts we introduced in the previous module.",
+          "zh": "今天的讲座建立在上一模块所介绍的概念之上。",
+          "scenario": "强调课程连贯性时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["builds upon 体现课程逻辑", "提醒复习旧知识"],
+          "cautions": ["确认前置知识已掌握"]
+        },
+        {
+          "id": "cl-013",
+          "en": "We'll be drawing on a range of sources to construct our argument today.",
+          "zh": "今天我们将借鉴多种来源来构建论证。",
+          "scenario": "说明论证方法时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["draw on 体现文献运用", "construct argument 强调逻辑建构"],
+          "cautions": ["明确各来源的学术权威性"]
+        },
+        {
+          "id": "cl-014",
+          "en": "Before we proceed, let me briefly map out the terrain of this debate.",
+          "zh": "在继续之前，让我简要梳理这场争论的全貌。",
+          "scenario": "概述学术争论时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["map out the terrain 形象生动", "briefly 控制时长"],
+          "cautions": ["梳理要客观中立"]
+        },
+        {
+          "id": "cl-015",
+          "en": "I want to begin by problematizing what might seem, at first glance, self-evident.",
+          "zh": "我想从质疑那些乍看之下不言自明的事物开始。",
+          "scenario": "引导批判性思考时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["problematize 体现批判性学术用语", "at first glance 制造悬念"],
+          "cautions": ["避免过于抽象，配以实例"]
+        },
+        {
+          "id": "cl-016",
+          "en": "Today, we turn our attention to a question that lies at the heart of this discipline.",
+          "zh": "今天，我们将关注处于本学科核心的一个问题。",
+          "scenario": "强调主题重要性时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["at the heart of 突出核心地位", "turn our attention 自然过渡"],
+          "cautions": ["重要性需具体说明而非空泛"]
+        },
+        {
+          "id": "cl-017",
+          "en": "Let's start by unpacking the key terms that will recur throughout this lecture.",
+          "zh": "让我们先来解析本讲座中将反复出现的关键术语。",
+          "scenario": "界定核心术语时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["unpacking 体现细致分析", "recur 暗示重要性"],
+          "cautions": ["术语定义需准确、统一"]
+        },
+        {
+          "id": "cl-018",
+          "en": "I'd like you to keep the following question in mind as we work through today's material.",
+          "zh": "我希望大家在研习今天的内容时，牢记以下问题。",
+          "scenario": "给出贯穿全课的思考线索时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["keep in mind 引导持续思考", "work through 暗示深度学习"],
+          "cautions": ["问题需贯穿全课，避免中途遗失"]
+        },
+        {
+          "id": "cl-019",
+          "en": "Our discussion today is informed by recent developments in the field.",
+          "zh": "我们今天的讨论受到该领域最新进展的启发。",
+          "scenario": "引入前沿研究时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["informed by 体现学术前沿", "recent developments 强调时效"],
+          "cautions": ["新进展需注明出处"]
+        },
+        {
+          "id": "cl-020",
+          "en": "Let's set the stage by considering why this topic merits scholarly attention.",
+          "zh": "让我们先思考一下为什么这个主题值得学界关注，为后续讨论做铺垫。",
+          "scenario": "阐述研究价值时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["set the stage 自然导入", "merits scholarly attention 体现学术价值"],
+          "cautions": ["避免价值陈述空泛化"]
+        },
+        {
+          "id": "cl-021",
+          "en": "Before we move on, let's briefly revisit the central argument from last week.",
+          "zh": "在继续之前，让我们简要回顾上周的核心论点。",
+          "scenario": "回顾上节核心内容时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["revisit 比 review 更学术", "central argument 聚焦核心"],
+          "cautions": ["回顾不宜超过5分钟"]
+        },
+        {
+          "id": "cl-022",
+          "en": "As you may recall, we identified three key factors that shape this phenomenon.",
+          "zh": "大家可能还记得，我们识别了影响这一现象的三个关键因素。",
+          "scenario": "唤起对上节内容的记忆时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["As you may recall 委婉提醒", "shape 体现因果"],
+          "cautions": ["确认学生确实记得"]
+        },
+        {
+          "id": "cl-023",
+          "en": "Last time, we touched upon this issue; today we'll examine it in greater depth.",
+          "zh": "上次我们简要提及了这个问题；今天我们将更深入地审视它。",
+          "scenario": "由浅入深过渡时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["touched upon 暗示浅层", "in greater depth 体现深化"],
+          "cautions": ["确保上次确实提及过"]
+        },
+        {
+          "id": "cl-024",
+          "en": "Let me synthesize what we covered in the previous session before proceeding.",
+          "zh": "在继续之前，让我先综合上次课的内容。",
+          "scenario": "综合回顾时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["synthesize 体现综合能力", "比 summarize 更高级"],
+          "cautions": ["综合需体现逻辑而非罗列"]
+        },
+        {
+          "id": "cl-025",
+          "en": "To refresh your memory, the central thesis we discussed was as follows.",
+          "zh": "为了帮大家回忆，我们讨论的核心论点如下。",
+          "scenario": "温习上节核心论点时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["refresh your memory 友善委婉", "central thesis 聚焦核心"],
+          "cautions": ["避免逐字重复，鼓励理解"]
+        },
+        {
+          "id": "cl-026",
+          "en": "We ended last week with an unresolved question, which brings us to today's topic.",
+          "zh": "上周我们以一个未解的问题结束，这恰好引出今天的主题。",
+          "scenario": "用悬念衔接新旧内容时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["unresolved question 制造悬念", "brings us to 自然过渡"],
+          "cautions": ["确保悬念确实存在"]
+        },
+        {
+          "id": "cl-027",
+          "en": "Building on last week's analysis, we can now address its implications.",
+          "zh": "在上周分析的基础上，我们现在可以探讨其影响。",
+          "scenario": "深化讨论影响时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["Building on 体现连贯", "implications 体现学术深度"],
+          "cautions": ["影响需具体化，避免空泛"]
+        },
+        {
+          "id": "cl-028",
+          "en": "Recall the distinction we drew between these two concepts; it will be crucial today.",
+          "zh": "还记得我们区分的这两个概念吗？今天它将非常关键。",
+          "scenario": "强调概念区分重要性时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["Recall 唤起记忆", "distinction 强调辨析"],
+          "cautions": ["确认概念区分清晰"]
+        },
+        {
+          "id": "cl-029",
+          "en": "The framework we constructed last time will serve as our analytical tool today.",
+          "zh": "我们上次构建的框架将作为今天的分析工具。",
+          "scenario": "应用上节框架时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["analytical tool 体现框架应用", "constructed 强调学生参与"],
+          "cautions": ["确认框架已被学生内化"]
+        },
+        {
+          "id": "cl-030",
+          "en": "Let's quickly recap the main points before we extend the discussion.",
+          "zh": "在拓展讨论之前，让我们快速回顾要点。",
+          "scenario": "简要回顾后拓展时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["quickly recap 控制时长", "extend the discussion 体现深化"],
+          "cautions": ["回顾要点不超过3-4条"]
+        },
+        {
+          "id": "cl-031",
+          "en": "Last week's readings raised a number of provocative questions we'll address today.",
+          "zh": "上周的阅读材料提出了若干发人深省的问题，我们今天将予以回应。",
+          "scenario": "回应阅读中的问题时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["provocative 体现学术张力", "address 暗示认真回应"],
+          "cautions": ["避免回避学生关心的问题"]
+        },
+        {
+          "id": "cl-032",
+          "en": "We left off at a critical juncture; let's resume from there.",
+          "zh": "我们停在一个关键节点上；让我们从那里继续。",
+          "scenario": "从关键节点继续时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["critical juncture 体现节点重要", "resume 正式且简洁"],
+          "cautions": ["节点需明确指代"]
+        },
+        {
+          "id": "cl-033",
+          "en": "Before advancing, I'd like to clarify a point that may have caused some confusion.",
+          "zh": "在推进之前，我想澄清一个可能引起困惑的点。",
+          "scenario": "澄清上节遗留问题时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["clarify 体现负责任态度", "may have 委婉假设"],
+          "cautions": ["避免让学生觉得是被指责"]
+        },
+        {
+          "id": "cl-034",
+          "en": "The critique we developed last week sets the stage for today's inquiry.",
+          "zh": "我们上周提出的批判为今天的探究奠定了基础。",
+          "scenario": "由批判转向新探究时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["critique 体现学术批评", "inquiry 体现探究精神"],
+          "cautions": ["批判需有建设性"]
+        },
+        {
+          "id": "cl-035",
+          "en": "Let's briefly trace the argument we've built so far before adding a new layer.",
+          "zh": "在增添新层次之前，让我们简要梳理到目前为止构建的论证。",
+          "scenario": "梳理已构建的论证时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["trace 体现逻辑追溯", "adding a new layer 体现递进"],
+          "cautions": ["梳理逻辑链要清晰"]
+        },
+        {
+          "id": "cl-036",
+          "en": "Today, we move from description to analysis, a shift central to academic work.",
+          "zh": "今天，我们从描述转向分析，这是学术工作的核心转变。",
+          "scenario": "强调学术思维转变时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["from description to analysis 体现层次提升", "central to 突出关键"],
+          "cautions": ["需通过实例展示分析思维"]
+        },
+        {
+          "id": "cl-037",
+          "en": "Now that we've established the foundation, let's introduce greater complexity.",
+          "zh": "既然我们已奠定基础，让我们引入更复杂的内容。",
+          "scenario": "由基础到复杂的过渡时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["established the foundation 确认基础", "greater complexity 体现挑战"],
+          "cautions": ["确认基础确实已建立"]
+        },
+        {
+          "id": "cl-038",
+          "en": "Having examined the what, we now turn to the why and the how.",
+          "zh": "审视了“是什么”之后，我们转向“为什么”和“怎么做”。",
+          "scenario": "由现象到原因方法的过渡时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["what/why/how 体现认知层次", "结构对称便于记忆"],
+          "cautions": ["过渡要自然，避免生硬"]
+        },
+        {
+          "id": "cl-039",
+          "en": "Let's shift gears now and consider the practical implications of this theory.",
+          "zh": "现在让我们转换思路，考虑这一理论的实践意义。",
+          "scenario": "由理论到实践过渡时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["shift gears 形象生动", "practical implications 体现应用"],
+          "cautions": ["理论与实践要对应清晰"]
+        },
+        {
+          "id": "cl-040",
+          "en": "We've laid the groundwork; now let's problematize the conventional view.",
+          "zh": "我们已奠定基础；现在让我们质疑传统观点。",
+          "scenario": "由基础到批判的过渡时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["groundwork 体现基础扎实", "problematize 体现批判精神"],
+          "cautions": ["质疑需有理有据"]
+        },
+        {
+          "id": "cl-041",
+          "en": "This naturally leads us to a more contentious question, which is our focus today.",
+          "zh": "这自然引向一个更具争议性的问题，也是我们今天的焦点。",
+          "scenario": "由前述内容引出争议问题时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["naturally leads to 体现逻辑递进", "contentious 体现学术争议"],
+          "cautions": ["争议问题需提供多视角"]
+        },
+        {
+          "id": "cl-042",
+          "en": "I want to introduce a perspective that challenges the mainstream narrative.",
+          "zh": "我想介绍一种挑战主流叙事的视角。",
+          "scenario": "引入反主流观点时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["challenges the mainstream narrative 体现批判性", "introduce 委婉呈现"],
+          "cautions": ["保持中立，避免立场偏颇"]
+        },
+        {
+          "id": "cl-043",
+          "en": "Let's complicate the picture by introducing a factor we've so far neglected.",
+          "zh": "让我们引入一个至今被忽视的因素，使图景更复杂。",
+          "scenario": "补充被忽视的因素时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["complicate the picture 体现学术深入", "neglected 体现补缺"],
+          "cautions": ["新因素需与主题紧密相关"]
+        },
+        {
+          "id": "cl-044",
+          "en": "Now, consider this counterargument, which I'd like you to weigh carefully.",
+          "zh": "现在，请考虑这个反驳观点，我希望大家认真权衡。",
+          "scenario": "引入反方观点时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["counterargument 体现思辨", "weigh carefully 强调审慎"],
+          "cautions": ["反方观点需有说服力"]
+        },
+        {
+          "id": "cl-045",
+          "en": "Having established the consensus view, let's now examine its limitations.",
+          "zh": "确立了共识观点之后，让我们审视其局限性。",
+          "scenario": "由共识到批判的过渡时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["consensus view 体现学术现状", "limitations 体现批判性"],
+          "cautions": ["局限性需具体指出"]
+        },
+        {
+          "id": "cl-046",
+          "en": "Today's topic requires us to engage with perspectives outside our discipline.",
+          "zh": "今天的主题要求我们与本学科之外的视角对话。",
+          "scenario": "引入跨学科视角时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["engage with 体现学术对话", "outside our discipline 强调跨学科"],
+          "cautions": ["跨学科内容需选择相关学科"]
+        },
+        {
+          "id": "cl-047",
+          "en": "Let's turn now to a case study that illustrates these abstract principles.",
+          "zh": "现在让我们转向一个案例研究，用以说明这些抽象原理。",
+          "scenario": "引入案例研究时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["case study 体现实证", "illustrates 抽象到具象"],
+          "cautions": ["案例需典型且有代表性"]
+        },
+        {
+          "id": "cl-048",
+          "en": "I'd like to introduce a debate that has polarized the field for some time.",
+          "zh": "我想介绍一个在学界引发长期两极化的争论。",
+          "scenario": "引入学术争论时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["polarized 体现争论激烈", "for some time 强调历史"],
+          "cautions": ["双方观点需均衡呈现"]
+        },
+        {
+          "id": "cl-049",
+          "en": "We'll be moving from the general to the particular in today's analysis.",
+          "zh": "今天的分析将从一般走向特殊。",
+          "scenario": "阐明演绎思路时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["from the general to the particular 体现逻辑", "哲学化表达"],
+          "cautions": ["需用实例佐证演绎过程"]
+        },
+        {
+          "id": "cl-050",
+          "en": "This topic invites us to reconsider assumptions we may have taken for granted.",
+          "zh": "这个主题邀请我们重新审视那些可能习以为常的假设。",
+          "scenario": "引导重新审视假设时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["invites us to 委婉引导", "taken for granted 体现反思"],
+          "cautions": ["避免让学生感到被否定"]
+        },
+        {
+          "id": "cl-051",
+          "en": "Today's lecture is organized around three interrelated questions.",
+          "zh": "今天的讲座围绕三个相互关联的问题展开。",
+          "scenario": "概述讲座结构时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["organized around 体现结构", "interrelated 强调逻辑"],
+          "cautions": ["问题需确实相互关联"]
+        },
+        {
+          "id": "cl-052",
+          "en": "We'll proceed in three stages: first, the context; second, the analysis; third, the implications.",
+          "zh": "我们将分三步进行：一是背景，二是分析，三是影响。",
+          "scenario": "分阶段概述时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["three stages 结构清晰", "first/second/third 便于跟读"],
+          "cautions": ["各阶段时长需合理分配"]
+        },
+        {
+          "id": "cl-053",
+          "en": "I'll begin with an overview, then move to a detailed analysis, and conclude with some reflections.",
+          "zh": "我将从概述开始，然后进入详细分析，最后以若干反思收尾。",
+          "scenario": "概述讲座流程时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["overview-analysis-reflections 体现层次", "结构递进"],
+          "cautions": ["反思部分不要流于空泛"]
+        },
+        {
+          "id": "cl-054",
+          "en": "Our discussion today will unfold along two parallel tracks.",
+          "zh": "我们今天的讨论将沿两条并行线索展开。",
+          "scenario": "说明双线结构时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["unfold along 体现展开", "parallel tracks 强调双线"],
+          "cautions": ["双线需最终交汇或对比"]
+        },
+        {
+          "id": "cl-055",
+          "en": "Let me sketch the structure of today's session so you can follow the thread.",
+          "zh": "让我勾勒一下今天课的结构，便于大家把握脉络。",
+          "scenario": "勾勒结构便于学生跟随时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["sketch the structure 形象", "follow the thread 体现逻辑"],
+          "cautions": ["结构描述需简洁"]
+        },
+        {
+          "id": "cl-056",
+          "en": "The first half will be expository; the second half will be interactive and discussion-based.",
+          "zh": "前半部分以讲授为主，后半部分以互动讨论为主。",
+          "scenario": "说明教学方法时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["expository vs interactive 体现对比", "明确方法预期"],
+          "cautions": ["互动环节需预留时间"]
+        },
+        {
+          "id": "cl-057",
+          "en": "I've structured today's lecture to mirror the logic of the argument itself.",
+          "zh": "我将今天的讲座结构设计为与论证本身的逻辑一致。",
+          "scenario": "说明结构与逻辑一致时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["mirror the logic 体现设计巧思", "结构与内容统一"],
+          "cautions": ["逻辑链需清晰可循"]
+        },
+        {
+          "id": "cl-058",
+          "en": "Each section today builds on the previous one, so close attention will pay off.",
+          "zh": "每一节都建立在前一节之上，所以专心听讲会有收获。",
+          "scenario": "提醒注意连贯性时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["builds on 强调连贯", "pay off 鼓励投入"],
+          "cautions": ["避免制造焦虑感"]
+        },
+        {
+          "id": "cl-059",
+          "en": "We'll dedicate the first part to context, then devote the remainder to critical engagement.",
+          "zh": "前半部分用于背景，其余用于批判性探讨。",
+          "scenario": "分配时间用途时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["dedicate/devote 体现规划", "critical engagement 强调深度"],
+          "cautions": ["时间分配需合理"]
+        },
+        {
+          "id": "cl-060",
+          "en": "I'll signal transitions clearly so you can track our progress through the material.",
+          "zh": "我会清晰标注过渡，便于大家掌握进度。",
+          "scenario": "说明过渡方式时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["signal transitions 体现教学规范", "track our progress 关注进度"],
+          "cautions": ["过渡要说到做到"]
+        },
+        {
+          "id": "cl-061",
+          "en": "To appreciate this concept fully, we need to trace its historical trajectory.",
+          "zh": "要充分理解这一概念，我们需要追溯其历史轨迹。",
+          "scenario": "提供历史背景时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["appreciate fully 体现深度理解", "historical trajectory 体现历史观"],
+          "cautions": ["历史梳理不宜过长"]
+        },
+        {
+          "id": "cl-062",
+          "en": "This debate did not emerge in a vacuum; it has a rich intellectual history.",
+          "zh": "这场争论并非凭空出现，它有丰富的思想史。",
+          "scenario": "强调思想史背景时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["not in a vacuum 体现历史观", "intellectual history 体现学术性"],
+          "cautions": ["思想史需选择关键节点"]
+        },
+        {
+          "id": "cl-063",
+          "en": "The origins of this theory can be traced back to early twentieth-century scholarship.",
+          "zh": "这一理论的起源可追溯到二十世纪早期的学术研究。",
+          "scenario": "追溯理论起源时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["traced back to 体现溯源", "early twentieth-century 给出具体时段"],
+          "cautions": ["时间需准确"]
+        },
+        {
+          "id": "cl-064",
+          "en": "To understand the present, we must first reckon with the past.",
+          "zh": "要理解现在，我们必须先正视过去。",
+          "scenario": "强调历史必要性时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["reckon with 体现严肃对待", "对仗工整便于记忆"],
+          "cautions": ["避免历史叙述冲淡主题"]
+        },
+        {
+          "id": "cl-065",
+          "en": "The discipline has undergone significant shifts, which I'll outline briefly.",
+          "zh": "本学科经历了重大转变，我将简要概述。",
+          "scenario": "概述学科演变时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["undergone shifts 体现演变", "briefly 控制时长"],
+          "cautions": ["演变脉络需清晰"]
+        },
+        {
+          "id": "cl-066",
+          "en": "Let me contextualize this idea by referencing the debates of the 1960s.",
+          "zh": "让我通过提及1960年代的争论来为这一观点提供背景。",
+          "scenario": "用特定时代背景定位时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["contextualize 体现背景化", "referencing 给出具体依据"],
+          "cautions": ["时代背景需准确"]
+        },
+        {
+          "id": "cl-067",
+          "en": "This concept gained prominence in response to a specific set of circumstances.",
+          "zh": "这一概念之所以兴起，是对特定历史情境的回应。",
+          "scenario": "解释概念兴起背景时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["gained prominence 体现兴起", "in response to 体现因果"],
+          "cautions": ["情境描述需具体"]
+        },
+        {
+          "id": "cl-068",
+          "en": "The intellectual climate of that period shaped how scholars framed the question.",
+          "zh": "那一时期的思想氛围影响了学者如何界定问题。",
+          "scenario": "说明思想氛围影响时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["intellectual climate 体现氛围", "framed the question 体现问题意识"],
+          "cautions": ["氛围影响需具体说明"]
+        },
+        {
+          "id": "cl-069",
+          "en": "Understanding this requires us to situate the work within its institutional context.",
+          "zh": "要理解这一点，需要把作品置于其制度背景中。",
+          "scenario": "强调制度背景时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["institutional context 体现制度视角", "situate 体现定位"],
+          "cautions": ["制度背景需相关"]
+        },
+        {
+          "id": "cl-070",
+          "en": "Let's consider the socio-political conditions that gave rise to this discourse.",
+          "zh": "让我们思考催生这一话语的社会政治条件。",
+          "scenario": "关联社会政治背景时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["socio-political conditions 体现宏观", "gave rise to 体现因果"],
+          "cautions": ["避免过度政治化"]
+        },
+        {
+          "id": "cl-071",
+          "en": "The seminal work I'd like to reference today reshaped the field.",
+          "zh": "我今天要提及的开创性著作重塑了这一领域。",
+          "scenario": "引入里程碑著作时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["seminal work 体现开创性", "reshaped 强调影响"],
+          "cautions": ["著作需确实具有里程碑意义"]
+        },
+        {
+          "id": "cl-072",
+          "en": "Several scholars have since built upon, revised, or challenged this foundational text.",
+          "zh": "此后，多位学者在此基础上发展、修订或挑战了这部奠基性文本。",
+          "scenario": "说明学术传承与争论时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["built upon/revised/challenged 体现学术动态", "foundational text 体现地位"],
+          "cautions": ["传承脉络需清晰"]
+        },
+        {
+          "id": "cl-073",
+          "en": "The literature on this topic is vast, but I'll highlight the most pertinent contributions.",
+          "zh": "关于这一主题的文献浩如烟海，但我会突出最相关的贡献。",
+          "scenario": "筛选关键文献时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["vast/pertinent 体现取舍", "highlight 体现引导"],
+          "cautions": ["选择需有代表性"]
+        },
+        {
+          "id": "cl-074",
+          "en": "This question has been approached from multiple methodological angles.",
+          "zh": "这一问题已从多种方法论角度被研究过。",
+          "scenario": "说明方法多元时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["methodological angles 体现多元", "approached 体现切入"],
+          "cautions": ["不同方法需简述"]
+        },
+        {
+          "id": "cl-075",
+          "en": "Let me acknowledge at the outset that this is a contested term.",
+          "zh": "请允许我在一开始就指出，这是一个有争议的术语。",
+          "scenario": "诚实界定术语争议时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["acknowledge 体现诚实", "contested term 体现学术审慎"],
+          "cautions": ["争议需简述各方立场"]
+        },
+        {
+          "id": "cl-076",
+          "en": "The field is currently in a state of productive ferment, as we'll see.",
+          "zh": "正如我们将看到的，这一领域正处于富有创造力的活跃期。",
+          "scenario": "描述领域动态时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["productive ferment 体现活跃", "as we'll see 引导期待"],
+          "cautions": ["动态需具体举例"]
+        },
+        {
+          "id": "cl-077",
+          "en": "Recent scholarship has complicated earlier, more straightforward accounts.",
+          "zh": "近期研究使早期更为简明的论述复杂化了。",
+          "scenario": "说明研究进展时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["complicated 体现深化", "straightforward 形成对比"],
+          "cautions": ["复杂化需具体说明"]
+        },
+        {
+          "id": "cl-078",
+          "en": "There is no consensus on this issue, which makes it a fertile topic for inquiry.",
+          "zh": "在这个问题上没有共识，这使它成为富有研究价值的主题。",
+          "scenario": "说明争议带来研究机会时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["no consensus/fertile 体现机会", "体现学术开放性"],
+          "cautions": ["无共识需说明各方立场"]
+        },
+        {
+          "id": "cl-079",
+          "en": "I want to flag from the start that we'll be dealing with provisional conclusions.",
+          "zh": "我想从一开始就说明，我们将处理的是暂时的结论。",
+          "scenario": "诚实说明结论性质时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["flag 体现提示", "provisional 体现审慎"],
+          "cautions": ["结论性质需明确"]
+        },
+        {
+          "id": "cl-080",
+          "en": "The boundaries of this subfield are porous, as you'll soon notice.",
+          "zh": "正如你们很快会注意到的，这一子领域的边界是模糊的。",
+          "scenario": "说明学科边界模糊时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["porous boundaries 体现模糊", "as you'll soon notice 引导观察"],
+          "cautions": ["边界模糊需具体说明"]
+        },
+        {
+          "id": "cl-081",
+          "en": "Before we begin in earnest, let me emphasize the relevance of today's topic to your research.",
+          "zh": "在正式开始之前，让我强调今天主题对你们研究的意义。",
+          "scenario": "强调与研究相关性时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["in earnest 体现正式", "relevance 体现关联"],
+          "cautions": ["关联需具体化"]
+        },
+        {
+          "id": "cl-082",
+          "en": "Today's lecture is designed to equip you with analytical tools for your own work.",
+          "zh": "今天的讲座旨在为你们自己的研究提供分析工具。",
+          "scenario": "强调工具性时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["equip you with 体现赋能", "analytical tools 体现实用"],
+          "cautions": ["工具需可迁移"]
+        },
+        {
+          "id": "cl-083",
+          "en": "I encourage you to relate today's material to your own research interests.",
+          "zh": "我鼓励大家把今天的内容与自己的研究兴趣联系起来。",
+          "scenario": "引导联系自身研究时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["relate to 体现联系", "encourage 委婉引导"],
+          "cautions": ["避免强迫关联"]
+        },
+        {
+          "id": "cl-084",
+          "en": "The skills we cultivate today are transferable across academic disciplines.",
+          "zh": "我们今天培养的技能可迁移到各学术学科。",
+          "scenario": "强调技能迁移性时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["cultivate 体现培养", "transferable 体现通用"],
+          "cautions": ["迁移性需通过实例说明"]
+        },
+        {
+          "id": "cl-085",
+          "en": "I'd like you to approach today's readings as a scholar-in-training would.",
+          "zh": "我希望大家以准学者的身份来阅读今天的材料。",
+          "scenario": "强调学者身份时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["scholar-in-training 体现身份", "approach 体现态度"],
+          "cautions": ["身份要求需具体说明"]
+        },
+        {
+          "id": "cl-086",
+          "en": "This topic will recur in your advanced seminars, so today lays essential groundwork.",
+          "zh": "这一主题会在你们的高级研讨课上反复出现，所以今天的内容是必要基础。",
+          "scenario": "强调长期价值时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["recur 体现持续重要", "essential groundwork 体现基础"],
+          "cautions": ["避免给学生压力"]
+        },
+        {
+          "id": "cl-087",
+          "en": "I'll be modeling the kind of close reading that scholarly work demands.",
+          "zh": "我将示范学术工作所需的细读方式。",
+          "scenario": "示范阅读方法时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["modeling 体现示范", "close reading 体现方法"],
+          "cautions": ["示范需清晰可学"]
+        },
+        {
+          "id": "cl-088",
+          "en": "Today, we'll practice marshaling evidence in support of an argument.",
+          "zh": "今天，我们将练习为论证组织证据。",
+          "scenario": "明确练习目标时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["marshaling evidence 体现学术技能", "in support of 明确目的"],
+          "cautions": ["练习需提供支架"]
+        },
+        {
+          "id": "cl-089",
+          "en": "The point of today's exercise is not to arrive at a single correct answer.",
+          "zh": "今天练习的目的不是得出唯一正确的答案。",
+          "scenario": "破除正确答案思维时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["not...single correct answer 破除思维", "为多元思考预留空间"],
+          "cautions": ["需说明评价标准"]
+        },
+        {
+          "id": "cl-090",
+          "en": "I'm less interested in conclusions today than in the quality of your reasoning.",
+          "zh": "今天我更关注你们推理的质量，而非结论本身。",
+          "scenario": "强调过程重于结论时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["less interested in...than 强调重点", "reasoning 体现过程"],
+          "cautions": ["评价需确实关注过程"]
+        },
+        {
+          "id": "cl-091",
+          "en": "Let's begin with a brief orientation to the readings you completed for today.",
+          "zh": "让我们先简要介绍大家为今天完成的阅读。",
+          "scenario": "导入阅读讨论时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["orientation 体现引导", "briefly 控制时长"],
+          "cautions": ["确认阅读确实完成"]
+        },
+        {
+          "id": "cl-092",
+          "en": "Take a moment to look over your notes before we discuss the readings.",
+          "zh": "在讨论阅读之前，花点时间看看你们的笔记。",
+          "scenario": "给学生回顾时间时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["Take a moment 体现节奏", "look over notes 引导准备"],
+          "cautions": ["时间预留要充足"]
+        },
+        {
+          "id": "cl-093",
+          "en": "I'd like to start by inviting your initial reactions to the assigned texts.",
+          "zh": "我想先请大家谈谈对指定文本的初步反应。",
+          "scenario": "邀请学生发言时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["inviting 体现邀请", "initial reactions 鼓励初步表达"],
+          "cautions": ["避免冷场，可预备引导问题"]
+        },
+        {
+          "id": "cl-094",
+          "en": "Let's surface any questions or confusions the readings may have raised.",
+          "zh": "让我们把阅读可能引发的问题或困惑摆出来。",
+          "scenario": "收集阅读疑问时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["surface 体现浮现", "questions or confusions 兼顾两点"],
+          "cautions": ["鼓励学生大胆提问"]
+        },
+        {
+          "id": "cl-095",
+          "en": "I noticed several of you raised similar questions on the discussion board.",
+          "zh": "我注意到你们中好几位在讨论区提出了相似的问题。",
+          "scenario": "回应线上讨论时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["discussion board 体现线上", "noticed 体现关注"],
+          "cautions": ["需真实关注讨论区"]
+        },
+        {
+          "id": "cl-096",
+          "en": "Before we dive into the readings, let me frame the central question they raise.",
+          "zh": "在深入阅读之前，让我先界定它们提出的核心问题。",
+          "scenario": "为阅读设定框架时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["frame the central question 体现框架", "before diving in 控制节奏"],
+          "cautions": ["框架需开放不封闭"]
+        },
+        {
+          "id": "cl-097",
+          "en": "These readings were selected to converse with one another.",
+          "zh": "这些阅读材料是被挑选来相互对话的。",
+          "scenario": "说明阅读材料关联时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["converse with 体现对话", "暗示材料间关系"],
+          "cautions": ["关联需明确指出"]
+        },
+        {
+          "id": "cl-098",
+          "en": "I urge you to read these texts not as isolated artifacts but as a conversation.",
+          "zh": "我敦促大家不要把这些文本当作孤立的作品，而是当作一场对话。",
+          "scenario": "引导对话式阅读时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["not as...but as 体现对比", "conversation 体现学术对话"],
+          "cautions": ["对话关系需具体说明"]
+        },
+        {
+          "id": "cl-099",
+          "en": "Notice how these authors, though writing decades apart, are in implicit dialogue.",
+          "zh": "请注意这些作者虽写作时间相差数十年，却处于隐性的对话中。",
+          "scenario": "引导学生发现隐性对话时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["implicit dialogue 体现深度", "decades apart 形成对比"],
+          "cautions": ["隐性对话需有依据"]
+        },
+        {
+          "id": "cl-100",
+          "en": "Let's attend to what these texts leave unsaid as much as to what they state.",
+          "zh": "我们要关注这些文本未说之处，一如其所述。",
+          "scenario": "引导关注文本未言之处时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["leave unsaid 体现深度阅读", "as much as 形成对仗"],
+          "cautions": ["未言之处需有依据，避免过度解读"]
+        }
+      ]
+    },
+    {
+      "id": "college-academic",
+      "title": "大学学术讨论",
+      "titleEn": "College Academic Discussion",
+      "description": "用于大学课堂提问、追问、引导批判性思考、比较观点、反驳与总结的教师用语",
+      "phrases": [
+        {
+          "id": "ca-001",
+          "en": "What evidence leads you to that conclusion?",
+          "zh": "是什么证据让你得出这一结论？",
+          "scenario": "要求学生为结论提供证据时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["evidence 强调实证", "lead to 体现推理过程"],
+          "cautions": ["避免质问语气"]
+        },
+        {
+          "id": "ca-002",
+          "en": "Can you point to a specific passage in the text that supports your claim?",
+          "zh": "你能指出文本中支持你观点的具体段落吗？",
+          "scenario": "要求学生回到文本时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["point to a specific passage 体现文本依据", "support 体现支撑关系"],
+          "cautions": ["避免学生空泛议论"]
+        },
+        {
+          "id": "ca-003",
+          "en": "What would you identify as the central thesis of this argument?",
+          "zh": "你认为这一论证的核心论点是什么？",
+          "scenario": "要求提炼核心论点时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["central thesis 体现核心", "identify 体现主动提炼"],
+          "cautions": ["避免仅复述表面内容"]
+        },
+        {
+          "id": "ca-004",
+          "en": "How does this author define the key term in question?",
+          "zh": "这位作者是如何界定这一关键术语的？",
+          "scenario": "要求关注概念界定时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["define 体现概念界定", "in question 指明讨论对象"],
+          "cautions": ["注意不同作者定义可能不同"]
+        },
+        {
+          "id": "ca-005",
+          "en": "What assumption underlies the position you've just outlined?",
+          "zh": "你刚才阐述的立场背后有什么假设？",
+          "scenario": "揭示隐藏假设时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["assumption underlies 体现深层", "outline 体现阐述"],
+          "cautions": ["揭示假设需友善，避免否定感"]
+        },
+        {
+          "id": "ca-006",
+          "en": "Could you elaborate on what you mean by that rather broad statement?",
+          "zh": "你能详细说明一下那个比较宽泛的表述是什么意思吗？",
+          "scenario": "要求具体化时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["elaborate on 体现展开", "rather broad 委婉指出问题"],
+          "cautions": ["避免让学生感到被批评"]
+        },
+        {
+          "id": "ca-007",
+          "en": "What is at stake in this debate, in your view?",
+          "zh": "在你看来，这场争论的关键所在是什么？",
+          "scenario": "引导学生思考意义时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["at stake 体现利害攸关", "in your view 尊重主体性"],
+          "cautions": ["意义需具体而非空泛"]
+        },
+        {
+          "id": "ca-008",
+          "en": "How might someone with a different theoretical orientation respond?",
+          "zh": "持不同理论取向的人会怎么回应？",
+          "scenario": "引导换位思考时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["theoretical orientation 体现理论视角", "respond 体现对话"],
+          "cautions": ["换位需基于真实立场"]
+        },
+        {
+          "id": "ca-009",
+          "en": "What is the relationship between the two concepts you've just mentioned?",
+          "zh": "你刚才提到的两个概念之间是什么关系？",
+          "scenario": "要求厘清概念关系时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["relationship 体现关联", "just mentioned 锚定对象"],
+          "cautions": ["关系类型需具体"]
+        },
+        {
+          "id": "ca-010",
+          "en": "Where in the text do you see the author hedging this claim?",
+          "zh": "你在文本哪里看到作者对这个论点有所保留？",
+          "scenario": "引导学生注意作者措辞时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["hedging 体现学术措辞", "where in the text 回到文本"],
+          "cautions": ["hedging 概念需先解释"]
+        },
+        {
+          "id": "ca-011",
+          "en": "What counterexamples might challenge this generalization?",
+          "zh": "什么样的反例可能挑战这一概括？",
+          "scenario": "引导寻找反例时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["counterexamples 体现批判", "generalization 体现普遍化"],
+          "cautions": ["反例需有代表性"]
+        },
+        {
+          "id": "ca-012",
+          "en": "How does this argument change if we accept the opposite premise?",
+          "zh": "如果我们接受相反的前提，这一论证会如何改变？",
+          "scenario": "进行反事实推理时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["opposite premise 体现反事实", "change 体现影响"],
+          "cautions": ["前提需确实相反"]
+        },
+        {
+          "id": "ca-013",
+          "en": "What is the strongest version of the objection to this view?",
+          "zh": "对这一观点最有力的一种反驳是什么？",
+          "scenario": "要求构建强反驳时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["strongest version 体现强弱比较", "objection 体现反驳"],
+          "cautions": ["避免稻草人式反驳"]
+        },
+        {
+          "id": "ca-014",
+          "en": "On what grounds might one reasonably disagree with this?",
+          "zh": "在什么基础上人们可以合理地不同意这一点？",
+          "scenario": "寻找合理分歧时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["on what grounds 体现依据", "reasonably disagree 体现理性分歧"],
+          "cautions": ["分歧需有理有据"]
+        },
+        {
+          "id": "ca-015",
+          "en": "What would it take, in terms of evidence, to falsify this claim?",
+          "zh": "就证据而言，要证伪这一论点需要什么？",
+          "scenario": "引导思考可证伪性时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["falsify 体现证伪思维", "in terms of evidence 明确维度"],
+          "cautions": ["证伪概念需先解释"]
+        },
+        {
+          "id": "ca-016",
+          "en": "Whose interests does this framing of the problem serve?",
+          "zh": "这种问题框定服务于谁的利益？",
+          "scenario": "引导批判性反思时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["whose interests 体现批判", "framing 体现问题建构"],
+          "cautions": ["避免过度政治化"]
+        },
+        {
+          "id": "ca-017",
+          "en": "What is the author's tone, and how does it shape your reception of the argument?",
+          "zh": "作者的语气是什么？它如何影响你对论证的接受？",
+          "scenario": "引导关注修辞时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["tone 体现修辞", "shape your reception 体现接受效果"],
+          "cautions": ["修辞分析需基于文本"]
+        },
+        {
+          "id": "ca-018",
+          "en": "What would the author need to add to make this case persuasive?",
+          "zh": "作者还需要补充什么才能让这个论证有说服力？",
+          "scenario": "评估论证说服力时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["persuasive 体现说服力", "need to add 体现补缺"],
+          "cautions": ["补充建议需具体"]
+        },
+        {
+          "id": "ca-019",
+          "en": "Can you distinguish between what the author asserts and what the author implies?",
+          "zh": "你能区分作者明言的部分与暗示的部分吗？",
+          "scenario": "区分明示与暗示时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["asserts vs implies 体现层次", "distinguish 强调辨析"],
+          "cautions": ["暗示需有文本依据"]
+        },
+        {
+          "id": "ca-020",
+          "en": "What genre of academic writing does this text belong to, and how does that matter?",
+          "zh": "这篇文本属于哪种学术写作体裁，这有什么关系？",
+          "scenario": "引导关注体裁时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["genre 体现体裁意识", "how does that matter 引发反思"],
+          "cautions": ["体裁判定需准确"]
+        },
+        {
+          "id": "ca-021",
+          "en": "How does this argument contribute to the existing scholarly conversation?",
+          "zh": "这一论证对既有学术对话有何贡献？",
+          "scenario": "评估学术贡献时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["scholarly conversation 体现学术对话", "contribute to 体现贡献"],
+          "cautions": ["贡献需具体指出"]
+        },
+        {
+          "id": "ca-022",
+          "en": "What is the most charitable reading of this passage?",
+          "zh": "对这段文字最善意的解读是什么？",
+          "scenario": "引导善意解读时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["charitable reading 体现善意原则", "most 强调最佳"],
+          "cautions": ["善意解读不等于忽视问题"]
+        },
+        {
+          "id": "ca-023",
+          "en": "Where do you see the author anticipating objections?",
+          "zh": "你在哪里看到作者预先回应了反驳？",
+          "scenario": "引导学生注意预反驳时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["anticipating objections 体现预反驳", "where 引导定位"],
+          "cautions": ["预反驳需有文本依据"]
+        },
+        {
+          "id": "ca-024",
+          "en": "What is the logical move the author makes at this juncture?",
+          "zh": "作者在这一节点做了什么逻辑推进？",
+          "scenario": "分析逻辑推进时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["logical move 体现逻辑步骤", "juncture 体现节点"],
+          "cautions": ["逻辑步骤需准确命名"]
+        },
+        {
+          "id": "ca-025",
+          "en": "How does this claim function within the larger structure of the argument?",
+          "zh": "这一论点在论证的整体结构中起什么作用？",
+          "scenario": "把论点放入结构中理解时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["function 体现功能", "larger structure 强调整体"],
+          "cautions": ["结构需先梳理清楚"]
+        },
+        {
+          "id": "ca-026",
+          "en": "You've made an assertion; now let's test it. Can you give an example?",
+          "zh": "你做了一个断言；现在让我们检验它。你能举个例子吗？",
+          "scenario": "从断言到例证追问时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["assertion vs test 体现检验", "give an example 引导具体化"],
+          "cautions": ["避免让学生感到被否定"]
+        },
+        {
+          "id": "ca-027",
+          "en": "You said X; could you clarify whether you also mean Y?",
+          "zh": "你说了X；你能澄清是否也包括Y吗？",
+          "scenario": "厘清表述范围时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["clarify whether 体现厘清", "also mean 探查边界"],
+          "cautions": ["Y需与X相关"]
+        },
+        {
+          "id": "ca-028",
+          "en": "That's an interesting claim—what would you say is its scope?",
+          "zh": "这是一个有趣的论点——你认为它的适用范围有多大？",
+          "scenario": "追问论点范围时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["scope 体现范围", "interesting 缓和追问"],
+          "cautions": ["范围需具体化"]
+        },
+        {
+          "id": "ca-029",
+          "en": "You've described the what; now help us with the why.",
+          "zh": "你描述了是什么；现在帮我们解决为什么。",
+          "scenario": "从描述追问原因时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["what vs why 体现层次", "help us 拉近距离"],
+          "cautions": ["避免让学生感到前功尽弃"]
+        },
+        {
+          "id": "ca-030",
+          "en": "Can you take that one step further and tell us what follows from it?",
+          "zh": "你能再推进一步，告诉我们由此可推出什么吗？",
+          "scenario": "追问推论时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["one step further 体现深化", "what follows 推论"],
+          "cautions": ["推论需逻辑合理"]
+        },
+        {
+          "id": "ca-031",
+          "en": "You've cited this source; how central is it to the author's overall case?",
+          "zh": "你引用了这一来源；它对作者整体论证有多核心？",
+          "scenario": "追问来源重要性时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["cited/central 体现权重", "overall case 强调整体"],
+          "cautions": ["来源权重需具体评估"]
+        },
+        {
+          "id": "ca-032",
+          "en": "Let me push back a little: is there a counterinstance that comes to mind?",
+          "zh": "让我稍微提点异议：你想到有反例吗？",
+          "scenario": "温和追问反例时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["push back 体现温和异议", "counterinstance 体现反例"],
+          "cautions": ["语气要友善"]
+        },
+        {
+          "id": "ca-033",
+          "en": "You've offered a definition; is it the only viable one?",
+          "zh": "你给出了一个定义；它是唯一可行的定义吗？",
+          "scenario": "追问定义唯一性时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["viable 体现可行性", "only 追问边界"],
+          "cautions": ["需准备备选定义"]
+        },
+        {
+          "id": "ca-034",
+          "en": "Help me understand the move from your premise to your conclusion.",
+          "zh": "帮我理解从你的前提得出结论这一步。",
+          "scenario": "追问推理过程时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["the move 体现推理步骤", "Help me 委婉"],
+          "cautions": ["推理步骤需明确"]
+        },
+        {
+          "id": "ca-035",
+          "en": "If we grant your point, what consequences does it have for the broader debate?",
+          "zh": "如果我们接受你的观点，它对更大的争论有什么后果？",
+          "scenario": "追问论点影响时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["grant 体现假设接受", "consequences 体现影响"],
+          "cautions": ["后果需具体推导"]
+        },
+        {
+          "id": "ca-036",
+          "en": "You're using this term in a specific sense; can you make that explicit?",
+          "zh": "你在特定意义上使用这一术语；你能把它说清楚吗？",
+          "scenario": "要求明确术语用法时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["specific sense 体现特定用法", "explicit 体现明确"],
+          "cautions": ["避免让学生感到被挑刺"]
+        },
+        {
+          "id": "ca-037",
+          "en": "You've characterized the position; is it a fair characterization?",
+          "zh": "你描述了这一立场；这是公允的描述吗？",
+          "scenario": "追问描述公允性时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["characterize/fair 体现公允", "钢人式而非稻草人"],
+          "cautions": ["避免稻草人式描述"]
+        },
+        {
+          "id": "ca-038",
+          "en": "Let's stay with your point a moment: what makes it non-obvious?",
+          "zh": "让我们在你的观点上停留一下：是什么让它不是不言自明的？",
+          "scenario": "追问论点的非显然性时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["non-obvious 体现论点价值", "stay with 体现停留"],
+          "cautions": ["非显然性需具体说明"]
+        },
+        {
+          "id": "ca-039",
+          "en": "You've made a connection between A and B; is it causal or correlational?",
+          "zh": "你在A和B之间建立了联系；是因果还是相关？",
+          "scenario": "追问关系类型时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["causal vs correlational 体现严谨", "connection 体现联系"],
+          "cautions": ["关系类型需准确"]
+        },
+        {
+          "id": "ca-040",
+          "en": "That's a strong statement; can you qualify it?",
+          "zh": "这是一个很强的表述；你能加以限定吗？",
+          "scenario": "引导限定过强表述时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["qualify 体现限定", "strong statement 指出强度"],
+          "cautions": ["限定需合理而非削弱"]
+        },
+        {
+          "id": "ca-041",
+          "en": "Can you state, in a single sentence, what you take to be the author's main move?",
+          "zh": "你能用一句话说明你认为作者的主要论证步骤是什么吗？",
+          "scenario": "要求精炼概括时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["single sentence 体现精炼", "main move 体现核心"],
+          "cautions": ["避免要求过严"]
+        },
+        {
+          "id": "ca-042",
+          "en": "You've invoked authority here; is the authority genuinely relevant?",
+          "zh": "你在此引用了权威；这一权威真的相关吗？",
+          "scenario": "追问权威相关性时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["invoked authority 体现引用", "genuinely relevant 体现相关性"],
+          "cautions": ["避免否定学生的引用努力"]
+        },
+        {
+          "id": "ca-043",
+          "en": "What would you say is the most contestable part of your argument?",
+          "zh": "你认为你的论证中最具争议的部分是哪一部分？",
+          "scenario": "引导学生自我审视时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["contestable 体现争议", "self-reflection 体现反思"],
+          "cautions": ["语气需鼓励而非审视"]
+        },
+        {
+          "id": "ca-044",
+          "en": "You've presented the author's view; are you endorsing it, or merely reporting it?",
+          "zh": "你呈现了作者的观点；你是在赞同它，还是仅仅在转述？",
+          "scenario": "厘清学生立场时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["endorsing vs reporting 体现区分", "立场明确"],
+          "cautions": ["避免把转述误当赞同"]
+        },
+        {
+          "id": "ca-045",
+          "en": "Can you trace the chain of reasoning that leads to this conclusion?",
+          "zh": "你能追溯得出这一结论的推理链条吗？",
+          "scenario": "要求追溯推理链时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["chain of reasoning 体现链条", "trace 体现追溯"],
+          "cautions": ["链条需完整无跳跃"]
+        },
+        {
+          "id": "ca-046",
+          "en": "Let's not settle for the first answer that comes to mind; let's interrogate it.",
+          "zh": "让我们不满足于最先想到的答案；让我们审视它。",
+          "scenario": "引导深入审视时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["not settle for 体现不满足", "interrogate 体现审视"],
+          "cautions": ["语气需鼓励而非否定"]
+        },
+        {
+          "id": "ca-047",
+          "en": "What would a skeptic say at this point in the argument?",
+          "zh": "论证到这一步，怀疑论者会怎么说？",
+          "scenario": "引导扮演怀疑者时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["skeptic 体现怀疑视角", "at this point 节点化"],
+          "cautions": ["怀疑需有理有据"]
+        },
+        {
+          "id": "ca-048",
+          "en": "Let's distinguish between a claim and the grounds for that claim.",
+          "zh": "让我们区分一个论点与支持它的依据。",
+          "scenario": "区分论点与依据时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["claim vs grounds 体现区分", "区分有助于结构化思考"],
+          "cautions": ["区分需通过实例"]
+        },
+        {
+          "id": "ca-049",
+          "en": "Are we dealing with a fact, an interpretation, or a value judgment here?",
+          "zh": "我们这里处理的是事实、解释，还是价值判断？",
+          "scenario": "区分陈述类型时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["fact/interpretation/value judgment 体现三类", "区分有助审慎"],
+          "cautions": ["类型需准确判定"]
+        },
+        {
+          "id": "ca-050",
+          "en": "What is the difference between describing a phenomenon and explaining it?",
+          "zh": "描述一个现象与解释它有什么区别？",
+          "scenario": "区分描述与解释时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["describing vs explaining 体现层次", "哲学性追问"],
+          "cautions": ["区别需通过实例说明"]
+        },
+        {
+          "id": "ca-051",
+          "en": "Let's ask not only what the author says, but what the author is doing.",
+          "zh": "我们不仅要问作者说了什么，还要问作者在做什么。",
+          "scenario": "引导关注言语行为时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["saying vs doing 体现言语行为", "Austin 式追问"],
+          "cautions": ["doing 需有文本依据"]
+        },
+        {
+          "id": "ca-052",
+          "en": "Whose voice is missing from this account?",
+          "zh": "这一叙述中缺失了谁的声音？",
+          "scenario": "引导关注被忽视声音时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["whose voice is missing 体现批判", "反思代表性"],
+          "cautions": ["缺失需有依据"]
+        },
+        {
+          "id": "ca-053",
+          "en": "What counts as evidence in this discipline, and why does that matter?",
+          "zh": "在本学科中什么算作证据，这为什么重要？",
+          "scenario": "引导反思证据标准时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["counts as 体现界定", "evidence standard 体现标准"],
+          "cautions": ["标准需具体说明"]
+        },
+        {
+          "id": "ca-054",
+          "en": "Is the author describing the world as it is, or prescribing how it should be?",
+          "zh": "作者是在描述世界现状，还是在规定它应当如何？",
+          "scenario": "区分描述与规范时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["is vs ought 体现休谟之分", "prescribing 体现规范"],
+          "cautions": ["区分需有文本依据"]
+        },
+        {
+          "id": "ca-055",
+          "en": "What is the unstated premise that makes this inference valid?",
+          "zh": "使这一推理成立的不言前提是什么？",
+          "scenario": "挖掘省略前提时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["unstated premise 体现省略", "valid 体现有效"],
+          "cautions": ["省略前提需合理"]
+        },
+        {
+          "id": "ca-056",
+          "en": "Let's separate the descriptive question from the normative one.",
+          "zh": "让我们把描述性问题与规范性问题分开。",
+          "scenario": "区分描述与规范问题时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["descriptive vs normative 体现区分", "separate 体现分离"],
+          "cautions": ["两类问题需确实不同"]
+        },
+        {
+          "id": "ca-057",
+          "en": "What would change if we reframe the question in these terms?",
+          "zh": "如果我们用这些术语重新框定问题，会发生什么变化？",
+          "scenario": "引导反思问题框定时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["reframe 体现重新框定", "in these terms 指明"],
+          "cautions": ["新框定需合理"]
+        },
+        {
+          "id": "ca-058",
+          "en": "Let's be precise: are we talking about correlation, causation, or something else?",
+          "zh": "我们说准确些：我们在谈相关、因果，还是别的？",
+          "scenario": "精确区分关系类型时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["correlation vs causation 体现严谨", "be precise 强调准确"],
+          "cautions": ["区分需通过实例"]
+        },
+        {
+          "id": "ca-059",
+          "en": "What is the unit of analysis in this study, and is it appropriate?",
+          "zh": "这项研究的分析单位是什么，它是否合适？",
+          "scenario": "引导反思分析单位时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["unit of analysis 体现方法", "appropriate 体现评估"],
+          "cautions": ["分析单位需具体"]
+        },
+        {
+          "id": "ca-060",
+          "en": "Let's hold our judgment until we've examined the strongest case for the other side.",
+          "zh": "在审视对方最有力论证之前，我们先不要下判断。",
+          "scenario": "引导延迟判断时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["hold our judgment 体现延迟", "strongest case 体现善意原则"],
+          "cautions": ["需确实审视对方论证"]
+        },
+        {
+          "id": "ca-061",
+          "en": "What intellectual tradition does this author draw on, perhaps implicitly?",
+          "zh": "这位作者借鉴了什么思想传统，或许是隐性地？",
+          "scenario": "追问思想传统时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["intellectual tradition 体现传统", "implicitly 体现隐性"],
+          "cautions": ["传统需准确归属"]
+        },
+        {
+          "id": "ca-062",
+          "en": "What is the author's vantage point, and what does it obscure?",
+          "zh": "作者的立足点是什么，它遮蔽了什么？",
+          "scenario": "反思视角局限时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["vantage point 体现视角", "obscure 体现遮蔽"],
+          "cautions": ["遮蔽需具体说明"]
+        },
+        {
+          "id": "ca-063",
+          "en": "Is this argument empirical, conceptual, or normative?",
+          "zh": "这一论证是经验的、概念的，还是规范的？",
+          "scenario": "区分论证类型时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["empirical/conceptual/normative 三分", "区分有助理解"],
+          "cautions": ["类型需准确"]
+        },
+        {
+          "id": "ca-064",
+          "en": "What is the burden of proof here, and who bears it?",
+          "zh": "这里的举证责任是什么，由谁来承担？",
+          "scenario": "讨论举证责任时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["burden of proof 体现举证", "bears 体现承担"],
+          "cautions": ["举证责任归属需合理"]
+        },
+        {
+          "id": "ca-065",
+          "en": "Let's ask whether this conclusion follows necessarily or only probably.",
+          "zh": "让我们问这一结论是必然得出，还是仅为可能得出。",
+          "scenario": "区分推理强度时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["necessarily vs probably 体现强度", "区分有助严谨"],
+          "cautions": ["强度需准确判定"]
+        },
+        {
+          "id": "ca-066",
+          "en": "What would the author have to assume for this inference to go through?",
+          "zh": "作者必须假设什么，这一推理才能成立？",
+          "scenario": "追问推理前提时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["assume 体现假设", "go through 体现成立"],
+          "cautions": ["假设需合理"]
+        },
+        {
+          "id": "ca-067",
+          "en": "Let's be careful not to conflate these two distinct ideas.",
+          "zh": "我们要小心，不要把这两个不同的概念混为一谈。",
+          "scenario": "提醒避免概念混淆时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["conflate 体现混淆", "distinct 强调不同"],
+          "cautions": ["两个概念需确实不同"]
+        },
+        {
+          "id": "ca-068",
+          "en": "What is the author's intended audience, and how does that shape the argument?",
+          "zh": "作者的目标读者是谁，这如何影响论证？",
+          "scenario": "引导关注读者时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["intended audience 体现读者", "shape 体现影响"],
+          "cautions": ["读者需准确判断"]
+        },
+        {
+          "id": "ca-069",
+          "en": "Let's consider what this claim is silent about.",
+          "zh": "让我们考虑这一论点对什么保持沉默。",
+          "scenario": "引导关注未言之处时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["silent about 体现沉默", "关注未言"],
+          "cautions": ["未言之处需有依据"]
+        },
+        {
+          "id": "ca-070",
+          "en": "What would it mean to take this argument seriously, in full?",
+          "zh": "认真、完整地对待这一论证意味着什么？",
+          "scenario": "引导认真对待论证时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["take seriously 体现认真", "in full 强调完整"],
+          "cautions": ["避免选择性接受"]
+        },
+        {
+          "id": "ca-071",
+          "en": "How does Author A's position differ from Author B's, in a substantive way?",
+          "zh": "作者A的立场与作者B在实质上有什么不同？",
+          "scenario": "比较两位作者立场时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["in a substantive way 体现实质", "differ 强调差异"],
+          "cautions": ["差异需具体而非表面"]
+        },
+        {
+          "id": "ca-072",
+          "en": "Where do these two authors converge, and where do they diverge?",
+          "zh": "这两位作者在哪里趋同，在哪里分歧？",
+          "scenario": "梳理异同时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["converge/diverge 体现异同", "对仗工整"],
+          "cautions": ["异同需有文本依据"]
+        },
+        {
+          "id": "ca-073",
+          "en": "Is this a disagreement about facts, about interpretation, or about values?",
+          "zh": "这是关于事实、关于解释，还是关于价值的分歧？",
+          "scenario": "区分分歧类型时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["facts/interpretation/values 三分", "区分有助理解"],
+          "cautions": ["类型需准确"]
+        },
+        {
+          "id": "ca-074",
+          "en": "What would it take to reconcile these two positions?",
+          "zh": "要调和这两种立场需要什么？",
+          "scenario": "引导寻找调和时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["reconcile 体现调和", "what would it take 探查条件"],
+          "cautions": ["调和需有理据"]
+        },
+        {
+          "id": "ca-075",
+          "en": "Are these authors actually disagreeing, or are they talking past one another?",
+          "zh": "这些作者真的在分歧吗，还是各说各话？",
+          "scenario": "判断是否真正分歧时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["talking past one another 体现各说各话", "actually disagree 体现真分歧"],
+          "cautions": ["判断需有依据"]
+        },
+        {
+          "id": "ca-076",
+          "en": "What is the crux of the disagreement between these two texts?",
+          "zh": "这两篇文本分歧的关键所在是什么？",
+          "scenario": "定位分歧关键时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["crux 体现关键", "disagreement 体现分歧"],
+          "cautions": ["关键需准确把握"]
+        },
+        {
+          "id": "ca-077",
+          "en": "How does the later author take up, modify, or overturn the earlier one?",
+          "zh": "后一位作者是如何承接、修改或推翻前一位的？",
+          "scenario": "梳理学术传承时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["take up/modify/overturn 体现层次", "传承关系清晰"],
+          "cautions": ["关系需准确"]
+        },
+        {
+          "id": "ca-078",
+          "en": "What is shared ground between these two positions, if any?",
+          "zh": "这两种立场之间，如果有的话，有什么共同基础？",
+          "scenario": "寻找共同基础时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["shared ground 体现共同", "if any 委婉"],
+          "cautions": ["共同基础需确实存在"]
+        },
+        {
+          "id": "ca-079",
+          "en": "Do these two approaches address the same question, or different ones?",
+          "zh": "这两种方法处理的是同一个问题，还是不同的问题？",
+          "scenario": "判断问题是否同一时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["same question 体现问题同一", "区分有助理解"],
+          "cautions": ["问题界定需准确"]
+        },
+        {
+          "id": "ca-080",
+          "en": "Whose framework is more illuminating for our purposes, and why?",
+          "zh": "就我们的目的而言，谁的框架更具启发性，为什么？",
+          "scenario": "比较框架启发性时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["illuminating 体现启发", "for our purposes 明确标准"],
+          "cautions": ["标准需明确"]
+        },
+        {
+          "id": "ca-081",
+          "en": "What is gained, and what is lost, by adopting this perspective over the other?",
+          "zh": "采用这一视角而非另一视角，得到了什么，又失去了什么？",
+          "scenario": "权衡视角得失时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["gained/lost 体现得失", "权衡体现审慎"],
+          "cautions": ["得失需具体"]
+        },
+        {
+          "id": "ca-082",
+          "en": "How would the earlier author respond to the later author's critique?",
+          "zh": "前一位作者会怎样回应后一位的批评？",
+          "scenario": "设想回应时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["respond to 体现回应", "设想对话"],
+          "cautions": ["回应需基于立场"]
+        },
+        {
+          "id": "ca-083",
+          "en": "Are these positions as opposed as they first appear?",
+          "zh": "这些立场真如初看那样对立吗？",
+          "scenario": "质疑对立程度时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["as opposed as 体现对立程度", "first appear 制造悬念"],
+          "cautions": ["质疑需有依据"]
+        },
+        {
+          "id": "ca-084",
+          "en": "What is at stake in choosing one framework over the other?",
+          "zh": "选择这一框架而非那一框架，其利害何在？",
+          "scenario": "反思框架选择影响时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["at stake 体现利害", "choosing 体现主动选择"],
+          "cautions": ["影响需具体"]
+        },
+        {
+          "id": "ca-085",
+          "en": "Where might these two positions find common cause?",
+          "zh": "这两种立场能在哪里找到共同事业？",
+          "scenario": "寻找合作可能时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["common cause 体现共同", "寻找合作"],
+          "cautions": ["合作需有基础"]
+        },
+        {
+          "id": "ca-086",
+          "en": "Let me raise a difficulty for the view you've just sketched.",
+          "zh": "让我对你刚才勾勒的观点提出一个困难。",
+          "scenario": "温和提出反驳时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["raise a difficulty 体现温和", "sketched 尊重学生表述"],
+          "cautions": ["语气需友善"]
+        },
+        {
+          "id": "ca-087",
+          "en": "I want to press on this point, because I think it's more fragile than it appears.",
+          "zh": "我想就这一点施压，因为我认为它比看上去更脆弱。",
+          "scenario": "指出论证脆弱处时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["press on 体现施压", "fragile 体现脆弱"],
+          "cautions": ["需有具体理由"]
+        },
+        {
+          "id": "ca-088",
+          "en": "There's a tension between your claim here and what you said earlier.",
+          "zh": "你这里的论点与你之前说的之间存在张力。",
+          "scenario": "指出内部张力时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["tension 体现张力", "internal 一致性审视"],
+          "cautions": ["张力需确实存在"]
+        },
+        {
+          "id": "ca-089",
+          "en": "Let me play devil's advocate for a moment.",
+          "zh": "让我暂时唱个反调。",
+          "scenario": "引入反方时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["devil's advocate 体现反方", "for a moment 限时"],
+          "cautions": ["反方需有理有据"]
+        },
+        {
+          "id": "ca-090",
+          "en": "Doesn't this position commit us to a conclusion we'd want to avoid?",
+          "zh": "这一立场难道不会让我们得出一个我们想避免的结论吗？",
+          "scenario": "归谬式反驳时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["commit us to 体现蕴含", "avoid 体现归谬"],
+          "cautions": ["归谬需合理"]
+        },
+        {
+          "id": "ca-091",
+          "en": "If we accept this, doesn't it also commit us to that?",
+          "zh": "如果我们接受这个，难道不也得接受那个吗？",
+          "scenario": "追问蕴含时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["commit us to 体现蕴含", "归谬式"],
+          "cautions": ["蕴含需合理"]
+        },
+        {
+          "id": "ca-092",
+          "en": "This view may be too neat; reality might be messier.",
+          "zh": "这一观点可能过于整洁；现实可能更复杂。",
+          "scenario": "指出过度简化时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["too neat/messier 体现对比", "指出简化"],
+          "cautions": ["复杂需具体说明"]
+        },
+        {
+          "id": "ca-093",
+          "en": "Are we in danger of circular reasoning here?",
+          "zh": "我们这里有循环论证的危险吗？",
+          "scenario": "提醒循环论证时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["circular reasoning 体现循环", "in danger of 委婉"],
+          "cautions": ["循环需有依据"]
+        },
+        {
+          "id": "ca-094",
+          "en": "This seems to rest on an unexamined assumption.",
+          "zh": "这似乎建立在一个未经审视的假设之上。",
+          "scenario": "指出未审视假设时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["rest on 体现建立", "unexamined 体现未审视"],
+          "cautions": ["假设需具体指出"]
+        },
+        {
+          "id": "ca-095",
+          "en": "Let me complicate matters by introducing an objection the author doesn't address.",
+          "zh": "让我引入一个作者未回应的反驳，使问题更复杂。",
+          "scenario": "引入未回应反驳时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["complicate 体现复杂化", "doesn't address 体现缺口"],
+          "cautions": ["反驳需合理"]
+        },
+        {
+          "id": "ca-096",
+          "en": "Let's take stock of where we've arrived in this discussion.",
+          "zh": "让我们盘点一下讨论进行到了哪一步。",
+          "scenario": "阶段性总结时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["take stock 体现盘点", "where we've arrived 体现位置"],
+          "cautions": ["总结需准确反映讨论"]
+        },
+        {
+          "id": "ca-097",
+          "en": "We've covered a good deal of ground; let me draw the threads together.",
+          "zh": "我们已经讲了很多内容；让我把线索汇拢起来。",
+          "scenario": "汇拢讨论线索时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["draw the threads together 体现汇拢", "covered ground 体现进度"],
+          "cautions": ["汇拢需忠实于讨论"]
+        },
+        {
+          "id": "ca-098",
+          "en": "The recurring theme in our discussion has been the tension between X and Y.",
+          "zh": "我们讨论中反复出现的主题是X与Y之间的张力。",
+          "scenario": "归纳讨论主题时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["recurring theme 体现主题", "tension 体现张力"],
+          "cautions": ["主题需确实反复出现"]
+        },
+        {
+          "id": "ca-099",
+          "en": "What is the upshot of our discussion today?",
+          "zh": "我们今天讨论的结果是什么？",
+          "scenario": "提炼讨论结论时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["upshot 体现结果", "提炼简洁"],
+          "cautions": ["结论需基于讨论"]
+        },
+        {
+          "id": "ca-100",
+          "en": "We've reached a productive impasse, which is itself worth reflecting on.",
+          "zh": "我们达到了一个富有成效的僵局，这本身就值得反思。",
+          "scenario": "把讨论僵局转为反思时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["productive impasse 体现僵局价值", "worth reflecting on 体现反思"],
+          "cautions": ["僵局需确实存在"]
+        }
+      ]
+    },
+    {
+      "id": "college-presentation",
+      "title": "大学演讲反馈",
+      "titleEn": "College Presentation Feedback",
+      "description": "用于大学学生展示后的点评、提问、建议、鼓励与学术建议的教师用语",
+      "phrases": [
+        {
+          "id": "cp-001",
+          "en": "Thank you for a thoughtful presentation; you've given us much to consider.",
+          "zh": "感谢你这场发人深省的展示；你给了我们很多值得思考的内容。",
+          "scenario": "整体肯定展示时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["thoughtful 体现深度", "much to consider 体现价值"],
+          "cautions": ["肯定需具体而非空泛"]
+        },
+        {
+          "id": "cp-002",
+          "en": "Your presentation raised a genuinely interesting question that deserves sustained attention.",
+          "zh": "你的展示提出了一个真正有趣、值得持续关注的问题。",
+          "scenario": "肯定问题价值时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["genuinely interesting 体现真诚", "sustained attention 强调持续"],
+          "cautions": ["肯定需指向具体问题"]
+        },
+        {
+          "id": "cp-003",
+          "en": "You organized your material clearly, which helped us follow the argument.",
+          "zh": "你把材料组织得很清晰，这有助于我们跟上你的论证。",
+          "scenario": "肯定结构清晰时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["organized clearly 体现结构", "helped us follow 体现效果"],
+          "cautions": ["可具体指出哪一部分清晰"]
+        },
+        {
+          "id": "cp-004",
+          "en": "I appreciate the way you situated your topic within the broader scholarly conversation.",
+          "zh": "我欣赏你把主题置于更大学术对话中的做法。",
+          "scenario": "肯定学术定位时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["situated within 体现定位", "scholarly conversation 体现学术"],
+          "cautions": ["定位需准确"]
+        },
+        {
+          "id": "cp-005",
+          "en": "Your engagement with the sources was evident throughout the presentation.",
+          "zh": "你对材料的运用在整场展示中都很明显。",
+          "scenario": "肯定文献运用时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["engagement 体现运用", "evident 体现明显"],
+          "cautions": ["可指出具体运用之处"]
+        },
+        {
+          "id": "cp-006",
+          "en": "You struck a good balance between exposition and analysis.",
+          "zh": "你在陈述与分析之间取得了很好的平衡。",
+          "scenario": "肯定陈述分析平衡时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["struck a good balance 体现平衡", "exposition/analysis 体现层次"],
+          "cautions": ["平衡需具体说明"]
+        },
+        {
+          "id": "cp-007",
+          "en": "Your central claim came through clearly and was well supported.",
+          "zh": "你的核心论点表达清晰，且有充分支撑。",
+          "scenario": "肯定论点清晰时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["came through clearly 体现清晰", "well supported 体现支撑"],
+          "cautions": ["支撑需确实充分"]
+        },
+        {
+          "id": "cp-008",
+          "en": "I was struck by the originality of the angle you took on this topic.",
+          "zh": "你对这一主题切入角度的原创性给我留下深刻印象。",
+          "scenario": "肯定原创视角时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["struck by 体现印象深刻", "originality 体现原创"],
+          "cautions": ["原创需确实而非牵强"]
+        },
+        {
+          "id": "cp-009",
+          "en": "You handled a complex topic with admirable clarity.",
+          "zh": "你以令人钦佩的清晰度处理了一个复杂主题。",
+          "scenario": "肯定处理复杂主题时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["admirable clarity 体现钦佩", "complex 体现难度"],
+          "cautions": ["清晰需确实"]
+        },
+        {
+          "id": "cp-010",
+          "en": "Your use of examples illuminated the abstract concepts effectively.",
+          "zh": "你对例子的运用有效地说明了抽象概念。",
+          "scenario": "肯定例证运用时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["illuminated 体现说明", "abstract concepts 体现抽象"],
+          "cautions": ["例证需确实相关"]
+        },
+        {
+          "id": "cp-011",
+          "en": "The presentation would benefit from a clearer statement of your thesis up front.",
+          "zh": "如果一开始就明确陈述你的论点，展示会更好。",
+          "scenario": "建议前置论点时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["up front 体现前置", "would benefit from 委婉建议"],
+          "cautions": ["语气需建设性"]
+        },
+        {
+          "id": "cp-012",
+          "en": "Consider signposting your transitions more explicitly next time.",
+          "zh": "下次考虑更明确地标注你的过渡。",
+          "scenario": "建议明确过渡时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["signposting 体现标注", "transitions 体现过渡"],
+          "cautions": ["需举例说明如何标注"]
+        },
+        {
+          "id": "cp-013",
+          "en": "Your argument was strong, but the audience could use more signposts along the way.",
+          "zh": "你的论证很强，但听众在途中需要更多指引。",
+          "scenario": "建议增加指引时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["signposts 体现指引", "along the way 体现途中"],
+          "cautions": ["指引需具体"]
+        },
+        {
+          "id": "cp-014",
+          "en": "I'd encourage you to slow down during the more technical sections.",
+          "zh": "我建议你在较技术的部分放慢节奏。",
+          "scenario": "建议放慢节奏时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["slow down 体现放慢", "technical sections 指明部位"],
+          "cautions": ["避免让学生紧张"]
+        },
+        {
+          "id": "cp-015",
+          "en": "Eye contact with different parts of the room would strengthen your delivery.",
+          "zh": "与房间不同区域的眼神交流会使你的表达更有力。",
+          "scenario": "建议眼神交流时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["eye contact 体现眼神", "strengthen 体现强化"],
+          "cautions": ["具体可行"]
+        },
+        {
+          "id": "cp-016",
+          "en": "Your slides were clear, though a few could be less text-heavy.",
+          "zh": "你的幻灯片很清晰，但有几张文字可以少一些。",
+          "scenario": "建议精简幻灯片时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["text-heavy 体现文字过多", "few 指明范围"],
+          "cautions": ["具体指出哪几张"]
+        },
+        {
+          "id": "cp-017",
+          "en": "Practicing your timing will help you avoid rushing the conclusion.",
+          "zh": "练习把握时间会帮你避免在结尾时赶时间。",
+          "scenario": "建议时间控制时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["timing 体现时间", "rushing 体现赶时间"],
+          "cautions": ["具体可行"]
+        },
+        {
+          "id": "cp-018",
+          "en": "Varying your intonation will keep the audience engaged throughout.",
+          "zh": "变化语调会让听众全程保持投入。",
+          "scenario": "建议语调变化时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["varying intonation 体现变化", "engaged 体现投入"],
+          "cautions": ["示范更有效"]
+        },
+        {
+          "id": "cp-019",
+          "en": "Projecting your voice to the back of the room will ensure everyone hears you.",
+          "zh": "把声音投射到房间后排，能确保每个人都听到你。",
+          "scenario": "建议声音投射时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["projecting 体现投射", "ensure 体现确保"],
+          "cautions": ["具体可行"]
+        },
+        {
+          "id": "cp-020",
+          "en": "Concluding with a question, as you did, invites productive discussion.",
+          "zh": "像你这样以一个问题结尾，能引发富有成效的讨论。",
+          "scenario": "肯定以问题结尾时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["invites 体现引发", "productive discussion 体现成效"],
+          "cautions": ["问题需确实开放"]
+        },
+        {
+          "id": "cp-021",
+          "en": "Your definition of the key term was precise and well chosen.",
+          "zh": "你对关键术语的界定精确且选择得当。",
+          "scenario": "肯定术语界定时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["precise 体现精确", "well chosen 体现得当"],
+          "cautions": ["界定需确实精确"]
+        },
+        {
+          "id": "cp-022",
+          "en": "I'd like to hear more about how you arrived at this particular framing.",
+          "zh": "我想多听听你是如何得出这一特定框定的。",
+          "scenario": "追问框定由来时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["framing 体现框定", "arrived at 体现得出"],
+          "cautions": ["语气需感兴趣而非质疑"]
+        },
+        {
+          "id": "cp-023",
+          "en": "Your selection of sources was appropriate, though you might broaden the scope.",
+          "zh": "你选择的材料是合适的，但你可以拓宽范围。",
+          "scenario": "建议拓宽材料时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["appropriate 体现合适", "broaden the scope 体现拓宽"],
+          "cautions": ["拓宽方向需具体"]
+        },
+        {
+          "id": "cp-024",
+          "en": "The counterargument you addressed strengthened your case considerably.",
+          "zh": "你回应的反方观点大大加强了你的论证。",
+          "scenario": "肯定回应反方时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["counterargument 体现反方", "strengthened 体现加强"],
+          "cautions": ["回应需确实有力"]
+        },
+        {
+          "id": "cp-025",
+          "en": "You might acknowledge the limitations of your evidence more explicitly.",
+          "zh": "你可以更明确地承认你证据的局限。",
+          "scenario": "建议承认局限时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["acknowledge 体现承认", "limitations 体现局限"],
+          "cautions": ["承认不等于否定"]
+        },
+        {
+          "id": "cp-026",
+          "en": "Could you say more about the methodology behind your analysis?",
+          "zh": "你能多谈谈你分析背后的方法吗？",
+          "scenario": "追问方法时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["say more 体现展开", "methodology 体现方法"],
+          "cautions": ["语气需友善"]
+        },
+        {
+          "id": "cp-027",
+          "en": "What led you to prioritize this source over the others you cited?",
+          "zh": "是什么让你优先选用这一来源而非其他？",
+          "scenario": "追问来源优先时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["prioritize 体现优先", "led you to 探查理由"],
+          "cautions": ["理由需合理"]
+        },
+        {
+          "id": "cp-028",
+          "en": "How would you respond to the objection that your sample is too narrow?",
+          "zh": "你会如何回应你的样本太窄这一反驳？",
+          "scenario": "引入样本反驳时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["sample is too narrow 体现样本", "respond to 体现回应"],
+          "cautions": ["反驳需合理"]
+        },
+        {
+          "id": "cp-029",
+          "en": "What made you settle on this particular theoretical lens?",
+          "zh": "是什么让你选定这一特定理论视角？",
+          "scenario": "追问理论选择时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["theoretical lens 体现视角", "settle on 体现选定"],
+          "cautions": ["选择需合理"]
+        },
+        {
+          "id": "cp-030",
+          "en": "Could you clarify the relationship between your two main claims?",
+          "zh": "你能澄清你两个主要论点之间的关系吗？",
+          "scenario": "追问论点关系时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["relationship 体现关系", "clarify 体现澄清"],
+          "cautions": ["关系需确实"]
+        },
+        {
+          "id": "cp-031",
+          "en": "In what sense are you using the term “power” in this context?",
+          "zh": "在这一语境中你在什么意义上使用“权力”一词？",
+          "scenario": "追问术语意义时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["in what sense 体现意义", "term 体现术语"],
+          "cautions": ["术语需准确"]
+        },
+        {
+          "id": "cp-032",
+          "en": "How does your argument change if we consider a different audience?",
+          "zh": "如果我们考虑不同的听众，你的论证会如何改变？",
+          "scenario": "追问听众影响时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["different audience 体现听众", "change 体现影响"],
+          "cautions": ["听众需具体"]
+        },
+        {
+          "id": "cp-033",
+          "en": "What would you identify as the strongest objection to your position?",
+          "zh": "你认为对你立场最有力的一种反驳是什么？",
+          "scenario": "要求自陈反驳时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["strongest objection 体现反驳", "identify 体现识别"],
+          "cautions": ["反驳需合理"]
+        },
+        {
+          "id": "cp-034",
+          "en": "Could you walk us through the reasoning behind this particular inference?",
+          "zh": "你能带我们梳理一下这一特定推理背后的思路吗？",
+          "scenario": "要求梳理推理时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["walk us through 体现梳理", "reasoning 体现推理"],
+          "cautions": ["梳理需完整"]
+        },
+        {
+          "id": "cp-035",
+          "en": "What would you say is the scope of the generalization you're making?",
+          "zh": "你认为你所作概括的范围有多大？",
+          "scenario": "追问概括范围时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["scope 体现范围", "generalization 体现概括"],
+          "cautions": ["范围需具体"]
+        },
+        {
+          "id": "cp-036",
+          "en": "How does this example support the broader claim you're advancing?",
+          "zh": "这个例子如何支持你提出的更宏观论点？",
+          "scenario": "追问例证支持时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["support 体现支持", "broader claim 体现宏观"],
+          "cautions": ["支持需确实"]
+        },
+        {
+          "id": "cp-037",
+          "en": "What would you say to someone who reads this evidence differently?",
+          "zh": "对以不同方式解读这一证据的人，你会怎么说？",
+          "scenario": "追问不同解读时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["reads differently 体现不同解读", "evidence 体现证据"],
+          "cautions": ["解读需合理"]
+        },
+        {
+          "id": "cp-038",
+          "en": "Can you say more about how this concept operates in practice?",
+          "zh": "你能多谈谈这一概念在实践中如何运作吗？",
+          "scenario": "追问实践运作时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["in practice 体现实践", "operates 体现运作"],
+          "cautions": ["实践需具体"]
+        },
+        {
+          "id": "cp-039",
+          "en": "How does your analysis complicate the conventional account?",
+          "zh": "你的分析如何使传统叙述复杂化？",
+          "scenario": "追问复杂化时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["complicate 体现复杂化", "conventional account 体现传统"],
+          "cautions": ["复杂化需具体"]
+        },
+        {
+          "id": "cp-040",
+          "en": "What are the implications of your argument for future research?",
+          "zh": "你的论证对未来研究有什么意义？",
+          "scenario": "追问研究意义时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["implications 体现意义", "future research 体现未来"],
+          "cautions": ["意义需具体"]
+        },
+        {
+          "id": "cp-041",
+          "en": "I'd like to open the floor for questions; who would like to begin?",
+          "zh": "我想开放提问；谁想先开始？",
+          "scenario": "开启提问环节时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["open the floor 体现开放", "who would like to begin 鼓励"],
+          "cautions": ["避免冷场，可预备问题"]
+        },
+        {
+          "id": "cp-042",
+          "en": "Let's hear from someone who hasn't spoken yet today.",
+          "zh": "让我们听听今天还没发过言的同学。",
+          "scenario": "鼓励沉默学生时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["hasn't spoken yet 体现公平", "委婉邀请"],
+          "cautions": ["避免点名施压"]
+        },
+        {
+          "id": "cp-043",
+          "en": "That's a probing question—let's give the presenter a moment to think.",
+          "zh": "这是一个深入的问题——让我们给展示者一点思考时间。",
+          "scenario": "为学生争取思考时间时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["probing 体现深入", "a moment to think 体现等待"],
+          "cautions": ["等待需合理时长"]
+        },
+        {
+          "id": "cp-044",
+          "en": "Before we move on, does anyone have a clarifying question?",
+          "zh": "在继续之前，有人有澄清性的问题吗？",
+          "scenario": "征集澄清问题时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["clarifying question 体现澄清", "before we move on 节点化"],
+          "cautions": ["避免漏掉基础疑问"]
+        },
+        {
+          "id": "cp-045",
+          "en": "Let's hold that question for the discussion portion.",
+          "zh": "让我们把那个问题留到讨论环节。",
+          "scenario": "暂缓问题时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["hold 体现暂缓", "discussion portion 体现环节"],
+          "cautions": ["需记得回到该问题"]
+        },
+        {
+          "id": "cp-046",
+          "en": "Could you restate your question in a single sentence for clarity?",
+          "zh": "为了清晰，你能用一句话重述你的问题吗？",
+          "scenario": "帮助精炼问题时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["restate 体现重述", "single sentence 体现精炼"],
+          "cautions": ["避免让提问者感到被否定"]
+        },
+        {
+          "id": "cp-047",
+          "en": "Let's make sure we've understood the question before responding.",
+          "zh": "让我们在回应之前先确保理解了问题。",
+          "scenario": "确认理解问题时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["make sure 体现确认", "understood 体现理解"],
+          "cautions": ["确认要具体"]
+        },
+        {
+          "id": "cp-048",
+          "en": "That's a question worth dwelling on; let's take it up together.",
+          "zh": "这是一个值得深入的问题；让我们一起讨论。",
+          "scenario": "把问题转为讨论时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["dwelling on 体现深入", "take it up 体现讨论"],
+          "cautions": ["讨论需有方向"]
+        },
+        {
+          "id": "cp-049",
+          "en": "Let me invite the presenter to respond, and then we'll continue.",
+          "zh": "请允许我邀请展示者回应，然后我们继续。",
+          "scenario": "组织回应顺序时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["invite 体现邀请", "then we'll continue 体现顺序"],
+          "cautions": ["顺序需公平"]
+        },
+        {
+          "id": "cp-050",
+          "en": "Before we hear the response, let's paraphrase the question to be sure we've got it right.",
+          "zh": "在听回应之前，让我们复述一下问题，确保我们理解正确。",
+          "scenario": "复述确认问题时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["paraphrase 体现复述", "got it right 体现准确"],
+          "cautions": ["复述需准确"]
+        },
+        {
+          "id": "cp-051",
+          "en": "One suggestion: consider foregrounding your thesis earlier in the talk.",
+          "zh": "一个建议：考虑在演讲更早处突出你的论点。",
+          "scenario": "建议前置论点时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["foregrounding 体现突出前置", "earlier 体现提前"],
+          "cautions": ["建议需具体可行"]
+        },
+        {
+          "id": "cp-052",
+          "en": "You might think about reducing the number of subpoints to deepen the main ones.",
+          "zh": "你可以考虑减少分论点数量，以深化主要论点。",
+          "scenario": "建议精简深化时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["reducing/deepening 体现取舍", "main ones 体现主次"],
+          "cautions": ["取舍需合理"]
+        },
+        {
+          "id": "cp-053",
+          "en": "A visual aid might help convey this complex idea more efficiently.",
+          "zh": "一个视觉辅助可能有助于更高效地传达这一复杂想法。",
+          "scenario": "建议视觉辅助时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["visual aid 体现视觉", "efficiently 体现高效"],
+          "cautions": ["辅助需确实有用"]
+        },
+        {
+          "id": "cp-054",
+          "en": "Consider ending with your most provocative point to leave a lasting impression.",
+          "zh": "考虑以你最具冲击力的观点结尾，以留下深刻印象。",
+          "scenario": "建议结尾有力时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["provocative 体现冲击", "lasting impression 体现印象"],
+          "cautions": ["观点需确实有力"]
+        },
+        {
+          "id": "cp-055",
+          "en": "You might rehearse the technical sections aloud to smooth out the phrasing.",
+          "zh": "你可以把技术性部分大声演练，以使措辞更流畅。",
+          "scenario": "建议演练技术部分时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["rehearse aloud 体现演练", "smooth out 体现流畅"],
+          "cautions": ["建议需具体可行"]
+        },
+        {
+          "id": "cp-056",
+          "en": "Anticipating questions in advance will help you respond with confidence.",
+          "zh": "预先设想问题会让你更自信地回应。",
+          "scenario": "建议预想问题时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["anticipating 体现预想", "with confidence 体现自信"],
+          "cautions": ["预想需基于内容"]
+        },
+        {
+          "id": "cp-057",
+          "en": "Consider providing a handout for the more data-heavy sections.",
+          "zh": "考虑为数据较多的部分提供一份讲义。",
+          "scenario": "建议提供讲义时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["handout 体现讲义", "data-heavy 体现数据多"],
+          "cautions": ["讲义需确实有用"]
+        },
+        {
+          "id": "cp-058",
+          "en": "Signposting your main moves will help listeners track your reasoning.",
+          "zh": "标注你的主要步骤会有助于听众跟上你的推理。",
+          "scenario": "建议标注步骤时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["signposting 体现标注", "track your reasoning 体现跟上"],
+          "cautions": ["标注需恰当不冗余"]
+        },
+        {
+          "id": "cp-059",
+          "en": "You might qualify your opening claim to make it more defensible.",
+          "zh": "你可以限定开场的论点，使其更有说服力。",
+          "scenario": "建议限定论点时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["qualify 体现限定", "defensible 体现可辩护"],
+          "cautions": ["限定需合理"]
+        },
+        {
+          "id": "cp-060",
+          "en": "Considering the opposing view more fully would add nuance to your argument.",
+          "zh": "更充分地考虑对立观点会为你的论证增添层次。",
+          "scenario": "建议考虑对立时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["opposing view 体现对立", "nuance 体现层次"],
+          "cautions": ["对立需具体"]
+        },
+        {
+          "id": "cp-061",
+          "en": "Your bibliography could include more recent scholarship on this point.",
+          "zh": "你的参考文献可以包含更多近期关于这一问题的研究。",
+          "scenario": "建议补充近期文献时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["bibliography 体现文献", "recent scholarship 体现近期"],
+          "cautions": ["建议需具体来源"]
+        },
+        {
+          "id": "cp-062",
+          "en": "Engaging more directly with Author X would strengthen this section.",
+          "zh": "更直接地与作者X对话会加强这一部分。",
+          "scenario": "建议直接对话作者时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["engaging directly 体现直接", "strengthen 体现加强"],
+          "cautions": ["作者需确实相关"]
+        },
+        {
+          "id": "cp-063",
+          "en": "Citing primary sources would lend greater authority to this claim.",
+          "zh": "引用一手来源会为这一论点增加权威性。",
+          "scenario": "建议引用一手时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["primary sources 体现一手", "authority 体现权威"],
+          "cautions": ["一手需确实可得"]
+        },
+        {
+          "id": "cp-064",
+          "en": "You might distinguish more sharply between description and analysis here.",
+          "zh": "你可以在这里更清晰地区分描述与分析。",
+          "scenario": "建议区分描述分析时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["distinguish 体现区分", "sharply 体现清晰"],
+          "cautions": ["区分需通过实例"]
+        },
+        {
+          "id": "cp-065",
+          "en": "Consider defining your key terms before deploying them.",
+          "zh": "考虑在使用关键术语前先界定它们。",
+          "scenario": "建议先界定后使用时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["defining 体现界定", "deploying 体现使用"],
+          "cautions": ["界定需准确"]
+        },
+        {
+          "id": "cp-066",
+          "en": "Your transitions would be smoother with brief connective phrases.",
+          "zh": "加上简短的连接词，你的过渡会更流畅。",
+          "scenario": "建议增加连接词时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["connective phrases 体现连接", "smoother 体现流畅"],
+          "cautions": ["连接词需恰当"]
+        },
+        {
+          "id": "cp-067",
+          "en": "Pausing after key points gives listeners time to absorb them.",
+          "zh": "在关键论点后停顿，给听众时间吸收。",
+          "scenario": "建议关键处停顿时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["pausing 体现停顿", "absorb 体现吸收"],
+          "cautions": ["停顿时长需合理"]
+        },
+        {
+          "id": "cp-068",
+          "en": "Numbering your main points audibly helps the audience follow.",
+          "zh": "把主要论点清楚地编号，有助于听众跟上。",
+          "scenario": "建议编号论点时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["numbering 体现编号", "audibly 体现可听"],
+          "cautions": ["编号需恰当不冗余"]
+        },
+        {
+          "id": "cp-069",
+          "en": "Stating your conclusion explicitly, rather than implying it, adds force.",
+          "zh": "明确陈述而非暗示你的结论，会更有力。",
+          "scenario": "建议明确结论时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["explicitly 体现明确", "force 体现力度"],
+          "cautions": ["明确需不啰嗦"]
+        },
+        {
+          "id": "cp-070",
+          "en": "You might invite the audience's perspective at this juncture.",
+          "zh": "你可以在此节点邀请听众的视角。",
+          "scenario": "建议邀请听众时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["invite 体现邀请", "juncture 体现节点"],
+          "cautions": ["邀请需恰当"]
+        },
+        {
+          "id": "cp-071",
+          "en": "Rehearsing in front of peers will help you gauge your timing.",
+          "zh": "在同学面前演练会帮你把握时间。",
+          "scenario": "建议同伴演练时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["rehearsing 体现演练", "gauge timing 体现把握"],
+          "cautions": ["建议需具体可行"]
+        },
+        {
+          "id": "cp-072",
+          "en": "Recording yourself and reviewing it will reveal habits you may not notice.",
+          "zh": "录下自己并回看，会揭示你可能没注意到的习惯。",
+          "scenario": "建议录像自查时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["recording 体现录像", "habits 体现习惯"],
+          "cautions": ["自查需有重点"]
+        },
+        {
+          "id": "cp-073",
+          "en": "Structuring your talk around a guiding question adds coherence.",
+          "zh": "围绕一个核心问题组织你的演讲，会增加连贯性。",
+          "scenario": "建议问题导向时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["guiding question 体现核心问题", "coherence 体现连贯"],
+          "cautions": ["问题需确实贯穿"]
+        },
+        {
+          "id": "cp-074",
+          "en": "Returning to your opening question at the close gives the talk a satisfying arc.",
+          "zh": "在结尾回到开场的问题，会让演讲有一个令人满意的弧线。",
+          "scenario": "建议首尾呼应时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["returning 体现回扣", "arc 体现弧线"],
+          "cautions": ["呼应需自然"]
+        },
+        {
+          "id": "cp-075",
+          "en": "You might leave time for questions rather than filling every minute.",
+          "zh": "你可以留出提问时间，而不是把每分钟都填满。",
+          "scenario": "建议预留提问时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["leave time 体现预留", "filling every minute 体现填满"],
+          "cautions": ["预留需合理"]
+        },
+        {
+          "id": "cp-076",
+          "en": "You clearly invested significant effort in this presentation, and it showed.",
+          "zh": "你显然在这场展示上投入了大量心血，这一点看得出来。",
+          "scenario": "肯定投入时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["invested effort 体现投入", "it showed 体现成效"],
+          "cautions": ["肯定需真诚"]
+        },
+        {
+          "id": "cp-077",
+          "en": "Your confidence in handling questions has visibly grown this semester.",
+          "zh": "你应对提问的自信在本学期明显提升。",
+          "scenario": "肯定进步时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["visibly grown 体现明显", "this semester 体现时段"],
+          "cautions": ["进步需确实"]
+        },
+        {
+          "id": "cp-078",
+          "en": "You're developing a distinctive scholarly voice, which is no small achievement.",
+          "zh": "你正在形成独特的学术声音，这不是小成就。",
+          "scenario": "肯定学术声音时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["scholarly voice 体现学术声音", "no small achievement 体现成就"],
+          "cautions": ["肯定需基于实际"]
+        },
+        {
+          "id": "cp-079",
+          "en": "Don't be discouraged by the questions; they signal engagement, not failure.",
+          "zh": "不要被问题困扰；它们表明关注而非失败。",
+          "scenario": "缓解提问焦虑时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["signal engagement 体现关注", "not failure 缓解"],
+          "cautions": ["缓解需真诚"]
+        },
+        {
+          "id": "cp-080",
+          "en": "You took a risk in tackling this difficult topic, and it paid off.",
+          "zh": "你敢于处理这个有难度的主题，并且收获颇丰。",
+          "scenario": "肯定冒险精神时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["took a risk 体现冒险", "paid off 体现收获"],
+          "cautions": ["冒险需确实"]
+        },
+        {
+          "id": "cp-081",
+          "en": "Your command of the material was evident and impressive.",
+          "zh": "你对材料的掌握显而易见且令人印象深刻。",
+          "scenario": "肯定材料掌握时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["command 体现掌握", "evident/impressive 体现明显"],
+          "cautions": ["肯定需具体"]
+        },
+        {
+          "id": "cp-082",
+          "en": "You invited the audience into your thinking rather than lecturing at them.",
+          "zh": "你把听众带入你的思考，而不是对他们单向讲授。",
+          "scenario": "肯定互动性时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["invited into 体现邀请", "lecturing at 体现单向"],
+          "cautions": ["互动需确实存在"]
+        },
+        {
+          "id": "cp-083",
+          "en": "Your presentation has clearly advanced our collective thinking on this issue.",
+          "zh": "你的展示显然推进了我们对这一问题的集体思考。",
+          "scenario": "肯定集体贡献时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["collective thinking 体现集体", "advanced 体现推进"],
+          "cautions": ["贡献需确实"]
+        },
+        {
+          "id": "cp-084",
+          "en": "You responded to the questions with composure and insight.",
+          "zh": "你以从容和洞察力回应了提问。",
+          "scenario": "肯定从容应答时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["composure 体现从容", "insight 体现洞察"],
+          "cautions": ["肯定需真诚"]
+        },
+        {
+          "id": "cp-085",
+          "en": "Your synthesis of the sources was both accurate and illuminating.",
+          "zh": "你对材料的综合既准确又富有启发性。",
+          "scenario": "肯定综合能力时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["synthesis 体现综合", "illuminating 体现启发"],
+          "cautions": ["综合需确实准确"]
+        },
+        {
+          "id": "cp-086",
+          "en": "You gave credit to your interlocutors generously, which is good scholarly practice.",
+          "zh": "你慷慨地致谢对话者，这是良好的学术习惯。",
+          "scenario": "肯定学术致谢时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["gave credit 体现致谢", "scholarly practice 体现学术习惯"],
+          "cautions": ["致谢需确实"]
+        },
+        {
+          "id": "cp-087",
+          "en": "Your presentation struck a productive balance between confidence and humility.",
+          "zh": "你的展示在自信与谦逊之间取得了富有成效的平衡。",
+          "scenario": "肯定学术态度时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["confidence/humility 体现平衡", "productive 体现成效"],
+          "cautions": ["平衡需确实"]
+        },
+        {
+          "id": "cp-088",
+          "en": "You've set a high bar for the rest of the class.",
+          "zh": "你为班上其他人树立了高标准。",
+          "scenario": "高度肯定时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["high bar 体现高标准", "set 体现树立"],
+          "cautions": ["避免给其他人压力"]
+        },
+        {
+          "id": "cp-089",
+          "en": "This topic clearly matters to you, and that came through powerfully.",
+          "zh": "这个主题显然对你很重要，这一点很有力地传达出来。",
+          "scenario": "肯定投入感时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["matters to you 体现重要", "came through 体现传达"],
+          "cautions": ["肯定需真诚"]
+        },
+        {
+          "id": "cp-090",
+          "en": "You're asking the kinds of questions that drive serious scholarship.",
+          "zh": "你提出的问题正是推动严肃学术研究的问题。",
+          "scenario": "肯定问题高度时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["serious scholarship 体现严肃学术", "drive 体现推动"],
+          "cautions": ["肯定需基于实际"]
+        },
+        {
+          "id": "cp-091",
+          "en": "This presentation could serve as the foundation for a strong seminar paper.",
+          "zh": "这场展示可以作为一篇优秀研讨课论文的基础。",
+          "scenario": "鼓励发展为论文时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["foundation 体现基础", "seminar paper 体现论文"],
+          "cautions": ["建议需具体方向"]
+        },
+        {
+          "id": "cp-092",
+          "en": "I'd encourage you to develop this into a longer piece of work.",
+          "zh": "我鼓励你把它发展成更长的作品。",
+          "scenario": "鼓励深化发展时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["develop into 体现发展", "longer piece 体现深化"],
+          "cautions": ["发展方向需具体"]
+        },
+        {
+          "id": "cp-093",
+          "en": "Consider submitting an abstract of this to the upcoming student conference.",
+          "zh": "考虑把这份摘要投给即将召开的学生会议。",
+          "scenario": "鼓励投稿会议时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["abstract 体现摘要", "student conference 体现会议"],
+          "cautions": ["会议需确实相关"]
+        },
+        {
+          "id": "cp-094",
+          "en": "Your argument here is publishable with some revision.",
+          "zh": "你的论证经过一些修订后具有发表价值。",
+          "scenario": "鼓励发表时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["publishable 体现发表价值", "with some revision 体现修订"],
+          "cautions": ["鼓励需基于质量"]
+        },
+        {
+          "id": "cp-095",
+          "en": "I'd be glad to discuss how to refine this for a wider audience.",
+          "zh": "我很乐意讨论如何为更广泛读者完善这一内容。",
+          "scenario": "提供后续指导时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["refine 体现完善", "wider audience 体现读者"],
+          "cautions": ["承诺需兑现"]
+        },
+        {
+          "id": "cp-096",
+          "en": "Think about how this material might speak to debates outside our discipline.",
+          "zh": "思考这一材料如何与本学科之外的对话相关。",
+          "scenario": "引导跨学科时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["speak to 体现相关", "outside our discipline 体现跨学科"],
+          "cautions": ["跨学科需确实相关"]
+        },
+        {
+          "id": "cp-097",
+          "en": "You're ready to take on a more ambitious research question next time.",
+          "zh": "你下次可以承担一个更有雄心的研究问题。",
+          "scenario": "鼓励挑战时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["ambitious 体现雄心", "ready to 体现准备"],
+          "cautions": ["挑战需渐进"]
+        },
+        {
+          "id": "cp-098",
+          "en": "Consider the audience for your work: specialists, or a broader readership?",
+          "zh": "考虑你作品的读者：是专家，还是更广泛的读者？",
+          "scenario": "引导思考读者时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["audience 体现读者", "specialists/broader 体现两类"],
+          "cautions": ["读者需具体"]
+        },
+        {
+          "id": "cp-099",
+          "en": "Let me know if you'd like to continue this conversation in office hours.",
+          "zh": "如果你想在答疑时间继续讨论，请告诉我。",
+          "scenario": "邀请继续讨论时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["office hours 体现答疑", "continue 体现延续"],
+          "cautions": ["邀请需真诚"]
+        },
+        {
+          "id": "cp-100",
+          "en": "This is a strong foundation; let's talk about where to take it next.",
+          "zh": "这是一个扎实的基础；让我们谈谈下一步如何推进。",
+          "scenario": "肯定并规划后续时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["strong foundation 体现基础", "where to take it next 体现规划"],
+          "cautions": ["规划需具体"]
+        }
+      ]
+    },
+    {
+      "id": "college-research",
+      "title": "大学研究指导",
+      "titleEn": "College Research Guidance",
+      "description": "用于指导大学论文写作、文献综述、研究方法、学术引用、答辩与写作反馈的教师用语",
+      "phrases": [
+        {
+          "id": "cr-001",
+          "en": "Your research question should be narrow enough to be tractable, yet significant enough to matter.",
+          "zh": "你的研究问题应当窄到可处理，又足够重要到有意义。",
+          "scenario": "指导选题范围时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["tractable/significant 体现平衡", "对仗便于记忆"],
+          "cautions": ["平衡需具体化"]
+        },
+        {
+          "id": "cr-002",
+          "en": "A strong thesis is contestable, not self-evident.",
+          "zh": "一个有力的论点应当是可争议的，而非不言自明。",
+          "scenario": "指导论点性质时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["contestable 体现争议性", "self-evident 形成对比"],
+          "cautions": ["需通过实例说明"]
+        },
+        {
+          "id": "cr-003",
+          "en": "Before writing, articulate your research question in a single, precise sentence.",
+          "zh": "写作之前，用一句精确的话表述你的研究问题。",
+          "scenario": "要求精炼问题时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["articulate 体现表述", "single, precise sentence 体现精炼"],
+          "cautions": ["句子需确实精确"]
+        },
+        {
+          "id": "cr-004",
+          "en": "Your introduction should orient the reader, state the question, and signal the stakes.",
+          "zh": "你的引言应当引导读者、陈述问题、点明利害。",
+          "scenario": "指导引言结构时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["orient/state/signal 三步", "结构清晰"],
+          "cautions": ["三步需分别落实"]
+        },
+        {
+          "id": "cr-005",
+          "en": "Make sure each paragraph advances your argument rather than merely accumulating information.",
+          "zh": "确保每一段都在推进你的论证，而非仅仅堆积信息。",
+          "scenario": "指导段落功能时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["advances vs accumulating 体现功能", "区分信息与论证"],
+          "cautions": ["需通过实例说明"]
+        },
+        {
+          "id": "cr-006",
+          "en": "Topic sentences should make claims, not just announce topics.",
+          "zh": "主题句应当提出论点，而不仅是宣告主题。",
+          "scenario": "指导主题句时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["claims vs announce 体现功能", "区分两类主题句"],
+          "cautions": ["需举例对比"]
+        },
+        {
+          "id": "cr-007",
+          "en": "Each section should answer a question the reader is implicitly asking.",
+          "zh": "每一节应当回答读者隐含提出的一个问题。",
+          "scenario": "指导读者意识时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["implicitly asking 体现读者意识", "回答驱动结构"],
+          "cautions": ["读者问题需合理设想"]
+        },
+        {
+          "id": "cr-008",
+          "en": "Your conclusion should not merely restate; it should reflect and project.",
+          "zh": "你的结论不应只重述；它应反思并展望。",
+          "scenario": "指导结论功能时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["restate/reflect/project 体现层次", "结论有升华"],
+          "cautions": ["避免空泛展望"]
+        },
+        {
+          "id": "cr-009",
+          "en": "Avoid burying your best point in the middle of a long paragraph.",
+          "zh": "避免把你最好的观点埋在长段中间。",
+          "scenario": "指导论证突出时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["burying 体现埋没", "长段需拆分"],
+          "cautions": ["具体可行"]
+        },
+        {
+          "id": "cr-010",
+          "en": "Use transitions not as filler, but as signposts of logical progression.",
+          "zh": "过渡词不要当作填充，而要作为逻辑推进的指引。",
+          "scenario": "指导过渡词功能时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["filler vs signposts 体现功能", "区分填充与指引"],
+          "cautions": ["过渡词需恰当"]
+        },
+        {
+          "id": "cr-011",
+          "en": "Your abstract should summarize the problem, method, findings, and significance.",
+          "zh": "你的摘要应概括问题、方法、发现与意义。",
+          "scenario": "指导摘要结构时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["四要素齐全", "结构清晰"],
+          "cautions": ["摘要需简洁"]
+        },
+        {
+          "id": "cr-012",
+          "en": "Distinguish between your own voice and the voices you cite.",
+          "zh": "区分你自己的声音与你引用的声音。",
+          "scenario": "指导声音区分时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["voice 体现声音", "区分有助清晰"],
+          "cautions": ["需通过引用标记"]
+        },
+        {
+          "id": "cr-013",
+          "en": "Be explicit about how each source informs your argument, not just that it exists.",
+          "zh": "明确每个来源如何影响你的论证，而不仅是它存在。",
+          "scenario": "指导来源运用时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["informs vs exists 体现功能", "区分罗列与运用"],
+          "cautions": ["运用需具体"]
+        },
+        {
+          "id": "cr-014",
+          "en": "Your title should be informative and inviting, not generic.",
+          "zh": "你的标题应当信息充分且引人，而不空泛。",
+          "scenario": "指导标题时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["informative/inviting 体现双重要求", "generic 形成对比"],
+          "cautions": ["标题需具体"]
+        },
+        {
+          "id": "cr-015",
+          "en": "Resist the urge to hedge every claim; commit where the evidence warrants.",
+          "zh": "克制给每个论点都加限定的冲动；在证据允许处要敢于承诺。",
+          "scenario": "指导限定适度时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["resist 体现克制", "warrants 体现证据"],
+          "cautions": ["承诺需基于证据"]
+        },
+        {
+          "id": "cr-016",
+          "en": "Define technical terms on first use, then use them consistently.",
+          "zh": "首次使用技术术语时先界定，之后保持一致。",
+          "scenario": "指导术语使用时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["on first use 体现首次", "consistently 体现一致"],
+          "cautions": ["术语需准确"]
+        },
+        {
+          "id": "cr-017",
+          "en": "Your methodology section should justify, not merely describe, your choices.",
+          "zh": "你的方法部分应当论证而非仅仅描述你的选择。",
+          "scenario": "指导方法部分时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["justify vs describe 体现功能", "论证选择"],
+          "cautions": ["论证需有依据"]
+        },
+        {
+          "id": "cr-018",
+          "en": "Acknowledge counter-evidence rather than ignoring it; engagement strengthens your case.",
+          "zh": "承认反证而非忽视它；回应会加强你的论证。",
+          "scenario": "指导回应反证时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["acknowledge 体现承认", "engagement 体现回应"],
+          "cautions": ["回应需有力"]
+        },
+        {
+          "id": "cr-019",
+          "en": "Quote sparingly; paraphrase when the idea matters more than the phrasing.",
+          "zh": "引用要节制；当思想比措辞更重要时改用转述。",
+          "scenario": "指导引用节制时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["sparingly 体现节制", "paraphrase 体现转述"],
+          "cautions": ["转述需准确"]
+        },
+        {
+          "id": "cr-020",
+          "en": "When you quote, always contextualize; never let a quotation stand alone.",
+          "zh": "引用时总要提供语境；不要让引用孤立存在。",
+          "scenario": "指导引用语境时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["contextualize 体现语境", "stand alone 体现孤立"],
+          "cautions": ["语境需充分"]
+        },
+        {
+          "id": "cr-021",
+          "en": "Your prose should be transparent, drawing attention to the ideas, not to itself.",
+          "zh": "你的文字应当透明，让注意力指向思想而非文字本身。",
+          "scenario": "指导文风透明时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["transparent 体现透明", "attention to ideas 体现重点"],
+          "cautions": ["透明不等于无风格"]
+        },
+        {
+          "id": "cr-022",
+          "en": "Vary sentence length to control the pace of your argument.",
+          "zh": "变化句子长度以控制论证的节奏。",
+          "scenario": "指导句子节奏时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["vary 体现变化", "pace 体现节奏"],
+          "cautions": ["变化需自然"]
+        },
+        {
+          "id": "cr-023",
+          "en": "Avoid the passive voice when the actor is central to the claim.",
+          "zh": "当行动者对论点很关键时，避免使用被动语态。",
+          "scenario": "指导语态时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["passive voice 体现语态", "actor is central 体现关键"],
+          "cautions": ["被动并非一律错"]
+        },
+        {
+          "id": "cr-024",
+          "en": "Read your draft aloud to catch awkward phrasings the eye misses.",
+          "zh": "大声朗读草稿，以发现眼睛忽略的笨拙措辞。",
+          "scenario": "指导朗读检查时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["aloud 体现朗读", "awkward phrasings 体现笨拙"],
+          "cautions": ["具体可行"]
+        },
+        {
+          "id": "cr-025",
+          "en": "Revision is not proofreading; it's re-seeing the whole.",
+          "zh": "修订不是校对；它是重新审视整体。",
+          "scenario": "强调修订本质时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["re-seeing 体现重审", "vs proofreading 区分"],
+          "cautions": ["修订需深入"]
+        },
+        {
+          "id": "cr-026",
+          "en": "A literature review is not a list; it's an argument about the state of the field.",
+          "zh": "文献综述不是清单；它是关于领域现状的论证。",
+          "scenario": "强调综述性质时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["list vs argument 体现功能", "state of the field 体现现状"],
+          "cautions": ["综述需有论点"]
+        },
+        {
+          "id": "cr-027",
+          "en": "Organize your review thematically, not source by source.",
+          "zh": "按主题组织你的综述，而不是逐个来源。",
+          "scenario": "指导综述组织时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["thematically 体现主题", "source by source 形成对比"],
+          "cautions": ["主题需合理划分"]
+        },
+        {
+          "id": "cr-028",
+          "en": "Identify the gap in the literature that your research fills.",
+          "zh": "指出你的研究所填补的文献空白。",
+          "scenario": "指导指出空白时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["gap 体现空白", "fills 体现填补"],
+          "cautions": ["空白需确实存在"]
+        },
+        {
+          "id": "cr-029",
+          "en": "Position your work in relation to the major debates in the field.",
+          "zh": "把你的工作置于本领域主要争论之中。",
+          "scenario": "指导定位时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["position 体现定位", "in relation to 体现关系"],
+          "cautions": ["定位需准确"]
+        },
+        {
+          "id": "cr-030",
+          "en": "Distinguish between seminal works and merely recent ones.",
+          "zh": "区分开创性著作与仅仅是近期的著作。",
+          "scenario": "指导文献选择时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["seminal vs recent 体现区分", "并非新即重要"],
+          "cautions": ["选择需有依据"]
+        },
+        {
+          "id": "cr-031",
+          "en": "Synthesize, don't merely summarize; show how the sources interact.",
+          "zh": "要综合，不要只总结；展示各来源如何相互作用。",
+          "scenario": "强调综合时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["synthesize vs summarize 体现层次", "interact 体现互动"],
+          "cautions": ["综合需基于深入阅读"]
+        },
+        {
+          "id": "cr-032",
+          "en": "Acknowledge the contributions of works you build upon.",
+          "zh": "承认你所借鉴著作的贡献。",
+          "scenario": "指导学术致谢时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["acknowledge 体现致谢", "build upon 体现借鉴"],
+          "cautions": ["致谢需具体"]
+        },
+        {
+          "id": "cr-033",
+          "en": "Be fair to positions you disagree with; steel-man, don't straw-man.",
+          "zh": "对你不同意的立场要公允；要钢人式而非稻草人式。",
+          "scenario": "指导公允呈现时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["steel-man/straw-man 体现原则", "钢人式即强化对方"],
+          "cautions": ["钢人需准确"]
+        },
+        {
+          "id": "cr-034",
+          "en": "Trace the genealogy of the concept you're working with.",
+          "zh": "追溯你所用概念的谱系。",
+          "scenario": "指导概念谱系时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["genealogy 体现谱系", "trace 体现追溯"],
+          "cautions": ["谱系需准确"]
+        },
+        {
+          "id": "cr-035",
+          "en": "Note where scholars converge and where they diverge.",
+          "zh": "注意学者在哪里趋同，在哪里分歧。",
+          "scenario": "指导梳理异同时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["converge/diverge 体现异同", "对仗工整"],
+          "cautions": ["异同需有依据"]
+        },
+        {
+          "id": "cr-036",
+          "en": "Flag unresolved debates that your work engages.",
+          "zh": "标出你的研究所介入的未决争论。",
+          "scenario": "指导标出争论时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["flag 体现标出", "unresolved 体现未决"],
+          "cautions": ["争论需确实未决"]
+        },
+        {
+          "id": "cr-037",
+          "en": "Your review should demonstrate mastery, not mere coverage.",
+          "zh": "你的综述应体现掌握，而非仅仅覆盖。",
+          "scenario": "强调掌握而非覆盖时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["mastery vs coverage 体现层次", "掌握重于覆盖"],
+          "cautions": ["掌握需通过综合体现"]
+        },
+        {
+          "id": "cr-038",
+          "en": "Cite the primary source whenever possible, not the secondary discussion of it.",
+          "zh": "尽可能引用一手来源，而非对它的二手讨论。",
+          "scenario": "指导优先一手时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["primary vs secondary 体现一手二手", "优先一手"],
+          "cautions": ["一手需确实可得"]
+        },
+        {
+          "id": "cr-039",
+          "en": "Be transparent about the limits of the literature you draw on.",
+          "zh": "对你所借鉴文献的局限要透明。",
+          "scenario": "指导文献局限时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["transparent 体现透明", "limits 体现局限"],
+          "cautions": ["局限需具体"]
+        },
+        {
+          "id": "cr-040",
+          "en": "Show how your work extends, revises, or challenges prior scholarship.",
+          "zh": "展示你的工作如何延伸、修订或挑战既有研究。",
+          "scenario": "指导学术定位时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["extends/revises/challenges 体现层次", "定位清晰"],
+          "cautions": ["定位需准确"]
+        },
+        {
+          "id": "cr-041",
+          "en": "Don't overstate the novelty of your contribution; be precise.",
+          "zh": "不要夸大你的贡献的新颖性；要精确。",
+          "scenario": "指导精确表述时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["overstate 体现夸大", "precise 体现精确"],
+          "cautions": ["表述需谨慎"]
+        },
+        {
+          "id": "cr-042",
+          "en": "Your review should answer: what do we know, and what remains unknown?",
+          "zh": "你的综述应回答：我们已知什么，仍未知什么？",
+          "scenario": "指导综述回答时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["known/unknown 体现两问", "结构清晰"],
+          "cautions": ["两问需具体"]
+        },
+        {
+          "id": "cr-043",
+          "en": "Treat the review as a narrative with your argument as its thread.",
+          "zh": "把综述当作一段叙述，以你的论点为其主线。",
+          "scenario": "指导综述叙事时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["narrative/thread 体现主线", "综述有论点"],
+          "cautions": ["主线需清晰"]
+        },
+        {
+          "id": "cr-044",
+          "en": "Distinguish between foundational texts and those that merely apply them.",
+          "zh": "区分奠基性文本与仅仅应用它们的文本。",
+          "scenario": "指导文献层级时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["foundational vs apply 体现层级", "区分有助取舍"],
+          "cautions": ["层级判定需准确"]
+        },
+        {
+          "id": "cr-045",
+          "en": "End your review by pointing toward your own contribution.",
+          "zh": "以指向你自己的贡献来结束综述。",
+          "scenario": "指导综述收尾时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["pointing toward 体现指向", "自然过渡到己方"],
+          "cautions": ["指向需自然"]
+        },
+        {
+          "id": "cr-046",
+          "en": "Justify your methodological choices in light of your research question.",
+          "zh": "依据你的研究问题论证你的方法选择。",
+          "scenario": "指导方法论证时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["in light of 体现依据", "justification 体现论证"],
+          "cautions": ["论证需针对问题"]
+        },
+        {
+          "id": "cr-047",
+          "en": "Be explicit about the assumptions your method presupposes.",
+          "zh": "明确你的方法所预设的假设。",
+          "scenario": "指导方法假设时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["presupposes 体现预设", "explicit 体现明确"],
+          "cautions": ["假设需合理"]
+        },
+        {
+          "id": "cr-048",
+          "en": "Address the limitations of your chosen method candidly.",
+          "zh": "坦诚地说明你所选方法的局限。",
+          "scenario": "指导方法局限时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["candidly 体现坦诚", "limitations 体现局限"],
+          "cautions": ["局限需具体"]
+        },
+        {
+          "id": "cr-049",
+          "en": "Consider whether a mixed-methods approach might better serve your question.",
+          "zh": "考虑混合方法是否更适合你的问题。",
+          "scenario": "建议混合方法时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["mixed-methods 体现混合", "better serve 体现适合"],
+          "cautions": ["混合需合理"]
+        },
+        {
+          "id": "cr-050",
+          "en": "Define your unit of analysis clearly and justify it.",
+          "zh": "清楚界定你的分析单位并加以论证。",
+          "scenario": "指导分析单位时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["unit of analysis 体现单位", "justify 体现论证"],
+          "cautions": ["单位需合理"]
+        },
+        {
+          "id": "cr-051",
+          "en": "Be transparent about how you operationalized your key concepts.",
+          "zh": "对你如何操作化关键概念要透明。",
+          "scenario": "指导概念操作化时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["operationalized 体现操作化", "transparent 体现透明"],
+          "cautions": ["操作化需合理"]
+        },
+        {
+          "id": "cr-052",
+          "en": "Address how you ensured the validity and reliability of your findings.",
+          "zh": "说明你如何确保发现的有效性与可靠性。",
+          "scenario": "指导效度信度时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["validity/reliability 体现效度信度", "ensured 体现确保"],
+          "cautions": ["需具体说明"]
+        },
+        {
+          "id": "cr-053",
+          "en": "Reflexivity requires acknowledging how your position shapes your research.",
+          "zh": "反思性要求承认你的立场如何影响你的研究。",
+          "scenario": "指导反思性时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["reflexivity 体现反思性", "position shapes 体现立场影响"],
+          "cautions": ["反思需具体"]
+        },
+        {
+          "id": "cr-054",
+          "en": "Detail your sampling strategy and defend its appropriateness.",
+          "zh": "详述你的抽样策略并论证其适当性。",
+          "scenario": "指导抽样策略时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["sampling strategy 体现抽样", "defend 体现论证"],
+          "cautions": ["适当性需具体"]
+        },
+        {
+          "id": "cr-055",
+          "en": "Distinguish between correlation and causation in reporting results.",
+          "zh": "在报告结果时区分相关与因果。",
+          "scenario": "指导区分因果时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["correlation/causation 体现区分", "严谨报告"],
+          "cautions": ["区分需准确"]
+        },
+        {
+          "id": "cr-056",
+          "en": "Report negative findings honestly; they matter to the field.",
+          "zh": "诚实报告负面发现；它们对领域有意义。",
+          "scenario": "指导负面发现时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["negative findings 体现负面", "honestly 体现诚实"],
+          "cautions": ["避免选择性报告"]
+        },
+        {
+          "id": "cr-057",
+          "en": "Specify the scope of your generalizations; avoid overreaching.",
+          "zh": "明确你概括的范围；避免过度延伸。",
+          "scenario": "指导概括范围时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["scope 体现范围", "overreaching 体现过度"],
+          "cautions": ["范围需具体"]
+        },
+        {
+          "id": "cr-058",
+          "en": "Triangulate your findings where possible to strengthen their credibility.",
+          "zh": "尽可能对你的发现进行三角验证以增强可信度。",
+          "scenario": "指导三角验证时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["triangulate 体现三角", "credibility 体现可信"],
+          "cautions": ["三角需合理"]
+        },
+        {
+          "id": "cr-059",
+          "en": "Describe your coding scheme in enough detail to be reproducible.",
+          "zh": "描述你的编码方案要足够详细，以便可复现。",
+          "scenario": "指导编码复现时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["coding scheme 体现编码", "reproducible 体现复现"],
+          "cautions": ["复现需充分"]
+        },
+        {
+          "id": "cr-060",
+          "en": "Acknowledge the role of interpretation in your data analysis.",
+          "zh": "承认解释在你数据分析中的作用。",
+          "scenario": "指导解释作用时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["interpretation 体现解释", "承认主观性"],
+          "cautions": ["解释需透明"]
+        },
+        {
+          "id": "cr-061",
+          "en": "Cite your sources consistently in the required style throughout.",
+          "zh": "通篇按所要求的引用格式一致地引用来源。",
+          "scenario": "指导引用一致时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["consistently 体现一致", "required style 体现格式"],
+          "cautions": ["格式需统一"]
+        },
+        {
+          "id": "cr-062",
+          "en": "Provide page numbers for direct quotations and specific claims.",
+          "zh": "为直接引用和具体论点提供页码。",
+          "scenario": "指导页码引用时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["page numbers 体现页码", "specific claims 体现具体"],
+          "cautions": ["页码需准确"]
+        },
+        {
+          "id": "cr-063",
+          "en": "Distinguish between quoting, paraphrasing, and summarizing in your prose.",
+          "zh": "在你的行文中区分引用、转述和概述。",
+          "scenario": "指导区分引用方式时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["quoting/paraphrasing/summarizing 三分", "区分清晰"],
+          "cautions": ["区分需准确"]
+        },
+        {
+          "id": "cr-064",
+          "en": "Avoid patchwriting, which paraphrases with minimal change; engage genuinely.",
+          "zh": "避免拼凑式改写（仅作最小改动地转述）；要真正地介入。",
+          "scenario": "指导避免拼凑时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["patchwriting 体现拼凑", "engage genuinely 体现介入"],
+          "cautions": ["需解释 patchwriting"]
+        },
+        {
+          "id": "cr-065",
+          "en": "When in doubt, cite; err on the side of attribution.",
+          "zh": "有疑问就引用；宁可归因也不要遗漏。",
+          "scenario": "指导引用谨慎时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["err on the side of 体现宁可", "attribution 体现归因"],
+          "cautions": ["归因需准确"]
+        },
+        {
+          "id": "cr-066",
+          "en": "Cite the work you actually engaged with, not a famous name for prestige.",
+          "zh": "引用你真正介入过的著作，而非为名声而引用名人。",
+          "scenario": "指导引用真诚时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["engaged with 体现介入", "prestige 体现名声"],
+          "cautions": ["引用需真诚"]
+        },
+        {
+          "id": "cr-067",
+          "en": "Consult primary sources whenever feasible, not only secondary interpretations.",
+          "zh": "只要可行就查阅一手来源，而不仅是二手解释。",
+          "scenario": "指导一手优先时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["primary sources 体现一手", "feasible 体现可行"],
+          "cautions": ["一手需确实可得"]
+        },
+        {
+          "id": "cr-068",
+          "en": "Use reference management software to keep your citations organized.",
+          "zh": "使用文献管理软件以保持引用井然有序。",
+          "scenario": "建议使用管理软件时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["reference management 体现管理", "organized 体现有序"],
+          "cautions": ["软件需选择合适"]
+        },
+        {
+          "id": "cr-069",
+          "en": "Check that every source in your text appears in your bibliography, and vice versa.",
+          "zh": "检查你文中每个来源都出现在参考文献中，反之亦然。",
+          "scenario": "指导文参一致时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["vice versa 体现反之", "一致检查"],
+          "cautions": ["检查需仔细"]
+        },
+        {
+          "id": "cr-070",
+          "en": "Be scrupulous in acknowledging ideas you encountered in others, even if not quoted.",
+          "zh": "对在他人处获得的想法要审慎致谢，即使未直接引用。",
+          "scenario": "指导致谢审慎时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["scrupulous 体现审慎", "even if not quoted 体现扩展"],
+          "cautions": ["致谢需准确"]
+        },
+        {
+          "id": "cr-071",
+          "en": "Avoid citation dumping, which lists sources without engaging them.",
+          "zh": "避免引用堆砌，即罗列来源而不介入。",
+          "scenario": "指导避免堆砌时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["citation dumping 体现堆砌", "without engaging 体现不介入"],
+          "cautions": ["需通过介入化解"]
+        },
+        {
+          "id": "cr-072",
+          "en": "When citing online sources, note access dates and URLs where required.",
+          "zh": "引用网络来源时，如要求则注明访问日期与网址。",
+          "scenario": "指导网络引用时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["access dates 体现访问日期", "URLs 体现网址"],
+          "cautions": ["格式需符合规范"]
+        },
+        {
+          "id": "cr-073",
+          "en": "Use et al. only when there are many authors, and follow the style guide.",
+          "zh": "只有作者众多时才用 et al.，并遵循格式指南。",
+          "scenario": "指导 et al. 使用时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["et al. 体现多人", "style guide 体现指南"],
+          "cautions": ["格式需准确"]
+        },
+        {
+          "id": "cr-074",
+          "en": "Distinguish between a source you read and one you only cite via another.",
+          "zh": "区分你亲自阅读的来源与仅经由他者引用的来源。",
+          "scenario": "指导区分阅读与转引时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["read vs cite via another 体现区分", "区分有助诚实"],
+          "cautions": ["转引需标注"]
+        },
+        {
+          "id": "cr-075",
+          "en": "When citing a translated work, note both the original and the translation.",
+          "zh": "引用译作时，注明原作与译作。",
+          "scenario": "指导引用译作时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["original/translation 体现两者", "注明完整"],
+          "cautions": ["信息需完整"]
+        },
+        {
+          "id": "cr-076",
+          "en": "Begin your defense by orienting the committee to your research question.",
+          "zh": "答辩开始时，先引导委员会了解你的研究问题。",
+          "scenario": "指导答辩开场时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["orienting 体现引导", "research question 体现问题"],
+          "cautions": ["开场需简明"]
+        },
+        {
+          "id": "cr-077",
+          "en": "State your central claim clearly, then indicate how you supported it.",
+          "zh": "清楚陈述你的核心论点，然后说明你如何支撑它。",
+          "scenario": "指导陈述论点时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["central claim 体现论点", "supported 体现支撑"],
+          "cautions": ["陈述需简明"]
+        },
+        {
+          "id": "cr-078",
+          "en": "Signal the originality of your contribution without overstating it.",
+          "zh": "表明你贡献的原创性，但不要夸大。",
+          "scenario": "指导表明原创时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["originality 体现原创", "without overstating 体现克制"],
+          "cautions": ["克制需把握分寸"]
+        },
+        {
+          "id": "cr-079",
+          "en": "Anticipate the committee's questions by reviewing your methodology candidly.",
+          "zh": "通过坦诚回顾你的方法来预判委员会的问题。",
+          "scenario": "指导预判问题时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["anticipate 体现预判", "candidly 体现坦诚"],
+          "cautions": ["预判需基于薄弱点"]
+        },
+        {
+          "id": "cr-080",
+          "en": "When you don't know an answer, say so; speculate only with caution.",
+          "zh": "不知道答案时就直说；只谨慎地推测。",
+          "scenario": "指导诚实应答时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["say so 体现诚实", "speculate with caution 体现谨慎"],
+          "cautions": ["诚实胜于掩饰"]
+        },
+        {
+          "id": "cr-081",
+          "en": "Take a moment to think before responding to a difficult question.",
+          "zh": "回答难题前花点时间思考。",
+          "scenario": "指导思考时间时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["take a moment 体现停顿", "think 体现思考"],
+          "cautions": ["停顿需合理"]
+        },
+        {
+          "id": "cr-082",
+          "en": "Reframe a complex question in your own words before answering.",
+          "zh": "回答前先用你自己的话重述复杂问题。",
+          "scenario": "指导重述问题时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["reframe 体现重述", "in your own words 体现自己"],
+          "cautions": ["重述需准确"]
+        },
+        {
+          "id": "cr-083",
+          "en": "Acknowledge the merit of a committee member's critique before responding.",
+          "zh": "回应前先承认委员会成员批评的可取之处。",
+          "scenario": "指导接受批评时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["acknowledge 体现承认", "merit 体现可取"],
+          "cautions": ["承认需真诚"]
+        },
+        {
+          "id": "cr-084",
+          "en": "Distinguish between what you can defend and what remains provisional.",
+          "zh": "区分你能辩护的部分与仍属暂定的部分。",
+          "scenario": "指导区分强弱时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["defend vs provisional 体现区分", "诚实自评"],
+          "cautions": ["区分需准确"]
+        },
+        {
+          "id": "cr-085",
+          "en": "Close your defense by briefly indicating directions for future research.",
+          "zh": "答辩结尾时简要指出未来研究方向。",
+          "scenario": "指导答辩结尾时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["future research 体现未来", "briefly 体现简明"],
+          "cautions": ["方向需具体"]
+        },
+        {
+          "id": "cr-086",
+          "en": "Project confidence through your posture, voice, and eye contact.",
+          "zh": "通过姿态、声音和眼神交流展现自信。",
+          "scenario": "指导答辩表现时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["posture/voice/eye contact 体现三方面", "具体可行"],
+          "cautions": ["自信需自然"]
+        },
+        {
+          "id": "cr-087",
+          "en": "Speak to the whole committee, not only to your supervisor.",
+          "zh": "面向整个委员会讲话，而非只对你的导师。",
+          "scenario": "指导答辩对象时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["whole committee 体现整体", "避免偏狭"],
+          "cautions": ["眼神需均衡"]
+        },
+        {
+          "id": "cr-088",
+          "en": "Have backup slides ready for questions you anticipate.",
+          "zh": "为你预想的问题准备备用幻灯片。",
+          "scenario": "指导答辩准备时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["backup slides 体现备用", "anticipate 体现预想"],
+          "cautions": ["预想需合理"]
+        },
+        {
+          "id": "cr-089",
+          "en": "Remember that questions signal engagement with your work, not hostility.",
+          "zh": "记住，问题表明对你的研究的关注，而非敌意。",
+          "scenario": "缓解答辩焦虑时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["engagement vs hostility 体现对比", "缓解焦虑"],
+          "cautions": ["缓解需真诚"]
+        },
+        {
+          "id": "cr-090",
+          "en": "Thank the committee for their time and their questions.",
+          "zh": "感谢委员会付出的时间与提问。",
+          "scenario": "指导答辩致谢时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["thank 体现致谢", "time/questions 体现两点"],
+          "cautions": ["致谢需真诚"]
+        },
+        {
+          "id": "cr-091",
+          "en": "Your argument is strongest where you address the counterargument directly.",
+          "zh": "你直接回应反方之处，论证最为有力。",
+          "scenario": "反馈回应反方时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["strongest 体现有力", "directly 体现直接"],
+          "cautions": ["回应需有力"]
+        },
+        {
+          "id": "cr-092",
+          "en": "I'd like to see more primary evidence in support of this particular claim.",
+          "zh": "我希望看到更多一手证据来支持这一具体论点。",
+          "scenario": "反馈证据不足时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["primary evidence 体现一手", "this particular claim 体现具体"],
+          "cautions": ["建议需具体"]
+        },
+        {
+          "id": "cr-093",
+          "en": "The connection between your evidence and your claim needs to be made explicit here.",
+          "zh": "这里需要把证据与论点之间的联系说清楚。",
+          "scenario": "反馈证据联系时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["connection 体现联系", "explicit 体现明确"],
+          "cautions": ["联系需确实"]
+        },
+        {
+          "id": "cr-094",
+          "en": "This section reads as descriptive; consider deepening the analysis.",
+          "zh": "这一节读起来偏描述；考虑深化分析。",
+          "scenario": "反馈偏描述时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["descriptive 体现描述", "deepening 体现深化"],
+          "cautions": ["建议需具体"]
+        },
+        {
+          "id": "cr-095",
+          "en": "Your thesis would be sharper if you narrowed its scope slightly.",
+          "zh": "如果你略微收窄范围，你的论点会更鲜明。",
+          "scenario": "反馈收窄论点时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["sharper 体现鲜明", "narrowed scope 体现收窄"],
+          "cautions": ["收窄需合理"]
+        },
+        {
+          "id": "cr-096",
+          "en": "This passage is well argued; you've marshaled the evidence effectively.",
+          "zh": "这一段论证有力；你有效地组织了证据。",
+          "scenario": "肯定有力论证时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["well argued 体现有力", "marshaled 体现组织"],
+          "cautions": ["肯定需具体"]
+        },
+        {
+          "id": "cr-097",
+          "en": "Consider restructuring this section to foreground your contribution.",
+          "zh": "考虑重组这一节，以突出你的贡献。",
+          "scenario": "反馈重组结构时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["restructuring 体现重组", "foreground 体现突出"],
+          "cautions": ["重组需合理"]
+        },
+        {
+          "id": "cr-098",
+          "en": "Your prose here is precise and economical; this is academic writing at its best.",
+          "zh": "你这里的文字精确而经济；这是学术写作的典范。",
+          "scenario": "高度肯定文风时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["precise/economical 体现精确经济", "at its best 体现典范"],
+          "cautions": ["肯定需真诚"]
+        },
+        {
+          "id": "cr-099",
+          "en": "This claim needs a citation; you're presenting an idea as if it were your own.",
+          "zh": "这一论点需要引用；你把一个想法当作自己的呈现。",
+          "scenario": "提醒需要引用时使用。",
+          "difficulty": "intermediate",
+          "grades": ["college"],
+          "tips": ["needs a citation 体现需要", "as if it were your own 体现问题"],
+          "cautions": ["提醒需友善"]
+        },
+        {
+          "id": "cr-100",
+          "en": "This is a substantial piece of scholarship; let's discuss how to prepare it for publication.",
+          "zh": "这是一篇有分量的学术作品；让我们讨论如何为发表做准备。",
+          "scenario": "肯定并规划发表时使用。",
+          "difficulty": "advanced",
+          "grades": ["college"],
+          "tips": ["substantial 体现分量", "publication 体现发表"],
+          "cautions": ["规划需具体"]
+        }
+      ]
+    }
+  ]
+}
