@@ -4,6 +4,7 @@ import { Layout } from '@/components/Layout'
 import BooksPage from '@/routes/BooksPage'
 import PronunciationPage from '@/routes/PronunciationPage'
 import SearchPage from '@/routes/SearchPage'
+import TeacherGrammarPage from '@/routes/TeacherGrammarPage'
 import TeacherPhrasesPage from '@/routes/TeacherPhrasesPage'
 import TeacherScenarioPage from '@/routes/TeacherScenarioPage'
 import TrainingPage from '@/routes/TrainingPage'
@@ -23,6 +24,7 @@ function App() {
             <Route path="training" element={<TrainingPage />} />
             <Route path="pronunciation" element={<PronunciationPage />} />
             <Route path="teacher-phrases" element={<TeacherPhrasesPage />} />
+            <Route path="teacher-grammar" element={<TeacherGrammarPage />} />
             <Route path="teacher-scenario" element={<TeacherScenarioPage />} />
           </Route>
         </Routes>

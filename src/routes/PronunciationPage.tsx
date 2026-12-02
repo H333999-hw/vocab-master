@@ -12,8 +12,14 @@ import {
   getPronunciationRecords,
 } from '@/lib/db'
 import { lookupWord } from '@/lib/dictionary'
-import { scorePronunciation } from '@/lib/scorer'
-import { blobToAudioBuffer, createRecorderState, playAudioUrl, startRecording, stopRecording } from '@/lib/audio'
+import { scorePronunciation, type ScoreDiagnostics } from '@/lib/scorer'
+import { blobToAudioBuffer, createRecorderState, getAudioContext, playAudioUrl, startRecording, stopRecording } from '@/lib/audio'
+import {
+  createRecognizer,
+  isSpeechRecognitionSupported,
+  type SpeechRecognitionResult,
+  type SpeechRecognizer,
+} from '@/lib/speech'
 
 import { generateId } from '@/lib/utils'
 import { useAppStore } from '@/store/appStore'
@@ -31,8 +37,14 @@ export default function PronunciationPage() {
   const [records, setRecords] = useState<PronunciationRecord[]>([])
   const [recording, setRecording] = useState(false)
   const [analyzing, setAnalyzing] = useState(false)
+  const [scoreWarning, setScoreWarning] = useState<string | null>(null)
+  const [micLive, setMicLive] = useState(false)
   const recorderRef = useRef(createRecorderState())
+  const recognizerRef = useRef<SpeechRecognizer | null>(null)
+  const recognitionResolveRef = useRef<((r: SpeechRecognitionResult | null) => void) | null>(null)
+  const recognitionResultRef = useRef<SpeechRecognitionResult | null | undefined>(undefined)
   const [livePeaks, setLivePeaks] = useState<number[]>([])
+  const speechSupported = isSpeechRecognitionSupported()
   const analyserRef = useRef<AnalyserNode | null>(null)
   const animationRef = useRef<number | undefined>(undefined)
 
@@ -82,10 +94,81 @@ export default function PronunciationPage() {
       recorderRef.current = createRecorderState()
       await startRecording(recorderRef.current)
       setRecording(true)
+      setScoreWarning(null)
       startVisualizer()
+      startRecognition()
     } catch (error) {
       toast(error instanceof Error ? error.message : '无法开始录音', 'error')
     }
+  }
+
+  /** 与录音并行启动语音识别（Chrome/Edge），用于发音准确度评估 */
+  function startRecognition() {
+    try {
+      recognizerRef.current?.abort()
+      const recognizer = createRecognizer(accent === 'us' ? 'en-US' : 'en-GB')
+      if (!recognizer) return
+      recognitionResultRef.current = undefined
+      const alternatives: string[] = []
+      let settled = false
+      const finish = (result: SpeechRecognitionResult | null) => {
+        if (settled) return
+        settled = true
+        recognitionResultRef.current = result
+        recognitionResolveRef.current?.(result)
+        recognitionResolveRef.current = null
+      }
+      recognizer.onresult = (event) => {
+        for (let i = event.resultIndex; i < event.results.length; i++) {
+          const result = event.results[i]
+          if (!result.isFinal) continue
+          for (let j = 0; j < result.length; j++) {
+            const text = result[j]?.transcript?.trim()
+            if (text) alternatives.push(text)
+          }
+        }
+        const best = event.results[event.results.length - 1]?.[0]
+        finish({
+          transcript: best?.transcript?.trim() ?? '',
+          confidence: best?.confidence ?? 0,
+          alternatives,
+        })
+      }
+      recognizer.onerror = () => finish(null)
+      recognizer.onend = () => finish(null)
+      recognizer.start()
+      recognizerRef.current = recognizer
+    } catch {
+      recognizerRef.current = null
+    }
+  }
+
+  /** 结束识别并等待结果（最多 3 秒） */
+  function stopRecognition(): Promise<SpeechRecognitionResult | null> {
+    return new Promise((resolve) => {
+      if (recognitionResultRef.current !== undefined) {
+        recognizerRef.current = null
+        resolve(recognitionResultRef.current)
+        return
+      }
+      const recognizer = recognizerRef.current
+      recognizerRef.current = null
+      if (!recognizer) {
+        resolve(null)
+        return
+      }
+      const timer = setTimeout(() => resolve(null), 3000)
+      recognitionResolveRef.current = (r) => {
+        clearTimeout(timer)
+        resolve(r)
+      }
+      try {
+        recognizer.stop()
+      } catch {
+        clearTimeout(timer)
+        resolve(null)
+      }
+    })
   }
 
   async function stop() {
@@ -94,8 +177,15 @@ export default function PronunciationPage() {
       setRecording(false)
       stopVisualizer()
       setAnalyzing(true)
+      const recognition = speechSupported ? await stopRecognition() : undefined
       const audioUrl = accent === 'us' ? selectedWord?.audioUsUrl : selectedWord?.audioUkUrl
-      const { scores, waveformPeaks } = await scorePronunciation(blob, audioUrl)
+      const { scores, waveformPeaks, diagnostics } = await scorePronunciation(blob, {
+        targetText: selectedWord!.word,
+        recognition,
+        standardAudioUrl: audioUrl ?? undefined,
+      })
+      console.log('[发音评分诊断]', diagnostics, scores)
+      setScoreWarning(buildScoreWarning(diagnostics, speechSupported))
       const record: PronunciationRecord = {
         id: generateId(),
         wordId: selectedWord!.id,
@@ -118,7 +208,8 @@ export default function PronunciationPage() {
 
   function startVisualizer() {
     try {
-      const ctx = new AudioContext()
+      const ctx = getAudioContext()
+      void ctx.resume()
       const analyser = ctx.createAnalyser()
       analyser.fftSize = 256
       analyserRef.current = analyser
@@ -126,10 +217,22 @@ export default function PronunciationPage() {
       source.connect(analyser)
 
       const dataArray = new Uint8Array(analyser.frequencyBinCount)
+      const startedAt = performance.now()
+      let hasSignal = false
+      let lastLive = false
       const update = () => {
         analyser.getByteFrequencyData(dataArray)
-        const peaks = Array.from(dataArray.slice(0, 50)).map((v) => v / 255)
-        setLivePeaks(peaks)
+        let max = 0
+        for (let i = 0; i < 60; i++) if (dataArray[i] > max) max = dataArray[i]
+        const level = max / 255
+        setLivePeaks(Array.from(dataArray.slice(0, 50)).map((v) => v / 255))
+        if (level > 0.08) hasSignal = true
+        // 录音 1.5 秒后仍无任何输入信号 → 提示麦克风无声音
+        const live = hasSignal || performance.now() - startedAt < 1500
+        if (live !== lastLive) {
+          lastLive = live
+          setMicLive(live)
+        }
         animationRef.current = requestAnimationFrame(update)
       }
       update()
@@ -141,6 +244,7 @@ export default function PronunciationPage() {
   function stopVisualizer() {
     if (animationRef.current) cancelAnimationFrame(animationRef.current)
     setLivePeaks([])
+    setMicLive(false)
   }
 
   async function removeRecord(id: string) {
@@ -228,6 +332,23 @@ export default function PronunciationPage() {
                     正在分析发音……
                   </div>
                 )}
+                {recording && !analyzing && (
+                  <p className={`text-xs font-medium ${micLive ? 'text-emerald-600' : 'text-red-600'}`}>
+                    {micLive
+                      ? '● 正在聆听，请清晰说出单词'
+                      : '● 未检测到麦克风声音：请检查浏览器地址栏的麦克风权限、确认麦克风未被静音/占用，或靠近麦克风说话'}
+                  </p>
+                )}
+                {!speechSupported && (
+                  <p className="max-w-md text-center text-xs text-amber-600">
+                    当前浏览器不支持语音识别，准确度评分仅基于声学特征。建议使用 Chrome 或 Edge 浏览器获得完整评分。
+                  </p>
+                )}
+                {scoreWarning && !analyzing && (
+                  <p className="max-w-md rounded-lg bg-amber-50 px-3 py-2 text-center text-xs text-amber-700">
+                    {scoreWarning}
+                  </p>
+                )}
               </div>
 
               {records.length > 0 && (
@@ -309,10 +430,15 @@ function RecordItem({ record, onDelete }: { record: PronunciationRecord; onDelet
             </span>
           </div>
           <div className="mt-2 grid grid-cols-3 gap-2 text-xs text-slate-600">
-            <div>准确度 {record.scores.accuracy}</div>
+            <div>准确度 {record.scores.accuracy ?? '—'}</div>
             <div>流利度 {record.scores.fluency}</div>
             <div>重音 {record.scores.stress}</div>
           </div>
+          {record.scores.recognizedText && (
+            <p className="mt-1 text-xs text-slate-400">
+              识别到：<span className="text-slate-600">{record.scores.recognizedText}</span>
+            </p>
+          )}
           <div className="mt-2 h-12">
             <Waveform peaks={record.waveformPeaks.length > 0 ? record.waveformPeaks : new Array(50).fill(0)} />
           </div>
@@ -343,4 +469,18 @@ async function getBlobDuration(blob: Blob): Promise<number> {
   } catch {
     return 0
   }
+}
+
+/** 根据评分诊断生成分数异常的可解释提示 */
+function buildScoreWarning(diag: ScoreDiagnostics, speechSupported: boolean): string | null {
+  if (!diag.voiceDetected) {
+    return '未检测到语音：录音时请观察上方波形是否随你的声音跳动——若波形不动，说明麦克风未收到声音，请检查麦克风权限/设备，或靠近麦克风后重新录制（时长 1 秒以上）。'
+  }
+  if (speechSupported && diag.recognitionAttempted && !diag.recognized) {
+    return '已录到语音，但语音识别未返回结果，准确度无法评估。Chrome 国内网络无法连接 Google 语音服务，请改用 Edge 浏览器（推荐）或开启代理后重试。'
+  }
+  if (!speechSupported) {
+    return '当前浏览器不支持语音识别，准确度仅供参考。推荐使用 Edge 或 Chrome 获得完整评分。'
+  }
+  return null
 }

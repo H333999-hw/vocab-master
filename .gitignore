@@ -28,4 +28,8 @@ _existing_ids.json
 _tmp-*
 vocab-app/
 .trae/
+.vercel
 (1) 英语单词学习网页应用开发.md
+
+.vercel
+.env*

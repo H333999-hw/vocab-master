@@ -75,3 +75,19 @@ body {
 .animate-fade-in {
   animation: fade-in 0.3s ease-out forwards;
 }
+
+/* 教师用语双栏：仅在桌面端启用可拖拽的左右分栏与独立高度 */
+@media (min-width: 1024px) {
+  .tp-split {
+    grid-template-columns: var(--tp-left-width, 50%) 10px minmax(0, 1fr);
+  }
+
+  .tp-left-list {
+    height: var(--tp-left-height, 640px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-right: 0.25rem;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-slate-300) transparent;
+  }
+}

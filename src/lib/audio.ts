@@ -125,6 +125,10 @@ export interface RecorderState {
   mediaRecorder: MediaRecorder | null
   chunks: Blob[]
   stream: MediaStream | null
+  /** 实际送入 MediaRecorder 的流（启用降噪时为处理后的流） */
+  recordStream: MediaStream | null
+  /** 降噪处理链节点，停止录音时断开 */
+  audioNodes: AudioNode[]
   startTime: number
 }
 
@@ -134,20 +138,94 @@ export function createRecorderState(): RecorderState {
     mediaRecorder: null,
     chunks: [],
     stream: null,
+    recordStream: null,
+    audioNodes: [],
     startTime: 0,
   }
+}
+
+/** 把 getUserMedia 的错误转成可读的中文提示 */
+function describeMicError(error: unknown): string {
+  const name = error instanceof DOMException ? error.name : ''
+  switch (name) {
+    case 'NotAllowedError':
+    case 'SecurityError':
+      return '麦克风权限被拒绝。请点击浏览器地址栏左侧的锁形/权限图标，允许麦克风后重试。'
+    case 'NotFoundError':
+    case 'OverconstrainedError':
+      return '未检测到麦克风设备，请确认电脑/手机已连接可用的麦克风。'
+    case 'NotReadableError':
+    case 'TrackStartError':
+      return '麦克风被其他应用占用（如会议软件），请关闭后重试。'
+    case 'AbortError':
+      return '麦克风启动失败，请重试或刷新页面。'
+    default:
+      return '无法访问麦克风，请检查设备与浏览器权限设置。'
+  }
+}
+
+export interface RecordOptions {
+  /** 是否启用本地降噪滤波（默认开启） */
+  denoise?: boolean
 }
 
 export async function startRecording(
   state: RecorderState,
   onDataAvailable?: (blob: Blob) => void,
+  options: RecordOptions = {},
 ): Promise<void> {
   if (!navigator.mediaDevices || !window.MediaRecorder) {
-    throw new Error('Your browser does not support audio recording.')
+    throw new Error(
+      window.isSecureContext === false
+        ? '当前环境不是安全上下文（需要 HTTPS 或 localhost），无法录音。'
+        : '你的浏览器不支持录音（MediaRecorder），请使用最新版 Edge 或 Chrome。',
+    )
   }
 
-  const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+  let stream: MediaStream
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({
+      audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
+    })
+  } catch (error) {
+    // 部分设备不支持带约束的请求，回退到最简单的音频采集
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+    } catch (fallbackError) {
+      throw new Error(describeMicError(fallbackError))
+    }
+    void error
+  }
   state.stream = stream
+
+  // 本地降噪滤波：高通去除低频嗡嗡声，低通抑制高频嘶声；
+  // 不做动态压缩，避免削弱重音起伏影响评分。
+  let recordStream = stream
+  const nodes: AudioNode[] = []
+  if (options.denoise ?? true) {
+    try {
+      const ctx = getAudioContext()
+      const source = ctx.createMediaStreamSource(stream)
+      const highpass = ctx.createBiquadFilter()
+      highpass.type = 'highpass'
+      highpass.frequency.value = 80
+      highpass.Q.value = 0.7
+      const lowpass = ctx.createBiquadFilter()
+      lowpass.type = 'lowpass'
+      lowpass.frequency.value = 8000
+      lowpass.Q.value = 0.7
+      const destination = ctx.createMediaStreamDestination()
+      source.connect(highpass)
+      highpass.connect(lowpass)
+      lowpass.connect(destination)
+      nodes.push(source, highpass, lowpass, destination)
+      recordStream = destination.stream
+    } catch (error) {
+      console.warn('本地降噪处理链初始化失败，改用原始麦克风音频:', error)
+    }
+  }
+  state.recordStream = recordStream
+  state.audioNodes = nodes
 
   const mimeType = MediaRecorder.isTypeSupported('audio/webm;codecs=opus')
     ? 'audio/webm;codecs=opus'
@@ -155,7 +233,7 @@ export async function startRecording(
       ? 'audio/webm'
       : 'audio/mp4'
 
-  const mediaRecorder = new MediaRecorder(stream, { mimeType })
+  const mediaRecorder = new MediaRecorder(recordStream, { mimeType })
   state.mediaRecorder = mediaRecorder
   state.chunks = []
   state.startTime = Date.now()
@@ -182,6 +260,10 @@ export function stopRecording(state: RecorderState): Promise<Blob> {
       const mimeType = state.mediaRecorder?.mimeType || 'audio/webm'
       const blob = new Blob(state.chunks, { type: mimeType })
       state.stream?.getTracks().forEach((track) => track.stop())
+      state.recordStream?.getTracks().forEach((track) => track.stop())
+      state.audioNodes.forEach((node) => node.disconnect())
+      state.audioNodes = []
+      state.recordStream = null
       state.isRecording = false
       state.mediaRecorder = null
       state.stream = null

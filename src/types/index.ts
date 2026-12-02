@@ -97,10 +97,12 @@ export interface PronunciationRecord {
   audioBlob?: Blob
   durationSec: number
   scores: {
-    accuracy: number
+    /** null 表示浏览器无法判断内容（未启用语音识别） */
+    accuracy: number | null
     fluency: number
     stress: number
     overall: number
+    recognizedText?: string
   }
   waveformPeaks: number[]
 }
@@ -156,6 +158,12 @@ export interface TeacherPronunciationScore {
   phraseId: string
   score: number
   createdAt: number
+  /** 分项得分（旧数据可能没有） */
+  accuracy?: number
+  fluency?: number
+  stress?: number
+  linking?: number
+  thoughtGroups?: number
 }
 
 export interface TeacherScenarioResult {
@@ -174,4 +182,47 @@ export interface VocabularyBook {
   description: string
   file: string
   category: VocabularyBookCategory
+}
+
+/** 语法板块：时态语态 / 三大从句 / 虚拟语气 / 主谓一致 */
+export type GrammarCategoryId = 'tense-voice' | 'clauses' | 'subjunctive' | 'agreement'
+
+/** 口语练习句：中英文 + 可选提示 */
+export interface GrammarPractice {
+  id: string
+  en: string
+  zh: string
+  /** 练习提示/适用情境 */
+  hint?: string
+}
+
+/** 单个语法知识点：中英文结合的详细讲解 + 口语练习句（无例句展示） */
+export interface GrammarLesson {
+  id: string
+  category: GrammarCategoryId
+  title: string
+  titleEn: string
+  /** 中文简介 */
+  summary: string
+  /** 英文简介 */
+  summaryEn: string
+  /** 结构公式，如 "主语 + have/has + 过去分词" */
+  formula?: string
+  /** 中文详细讲解要点（与 explanationEn 一一对应） */
+  explanation: string[]
+  /** 英文详细讲解要点（与 explanation 一一对应） */
+  explanationEn: string[]
+  /** 常见错误说明（中文） */
+  mistakes?: string[]
+  /** 口语练习句，用于朗读与录音评分 */
+  practice: GrammarPractice[]
+}
+
+/** 语法板块分组 */
+export interface GrammarCategory {
+  id: GrammarCategoryId
+  title: string
+  titleEn: string
+  description: string
+  lessons: GrammarLesson[]
 }
