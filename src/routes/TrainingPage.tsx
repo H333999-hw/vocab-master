@@ -252,6 +252,19 @@ function canSubmit(q: TrainingQuestion, answer: string, selected: string | null)
   return selected !== null
 }
 
+/** 手机端兼容：选择正确的英文 voice 后朗读 */
+function speakWithEnglishVoice(text: string) {
+  if (!text || !('speechSynthesis' in window)) return
+  window.speechSynthesis.cancel()
+  const u = new SpeechSynthesisUtterance(text)
+  u.lang = 'en-US'
+  u.rate = 0.85
+  const voices = window.speechSynthesis.getVoices()
+  const voice = voices.find((v) => v.lang === 'en-US') || voices.find((v) => v.lang.startsWith('en'))
+  if (voice) u.voice = voice
+  window.speechSynthesis.speak(u)
+}
+
 function TrainingConfigPanel({
   config,
   onChange,
@@ -448,15 +461,10 @@ function QuestionContent({
               const audioUrl = word?.audioUsUrl
               if (audioUrl) {
                 new Audio(audioUrl).play().catch(() => {
-                  // MP3 播放失败，降级到语音合成
-                  const u = new SpeechSynthesisUtterance(word?.word ?? '')
-                  u.lang = 'en-US'
-                  window.speechSynthesis.speak(u)
+                  speakWithEnglishVoice(word?.word ?? '')
                 })
               } else {
-                const u = new SpeechSynthesisUtterance(word?.word ?? '')
-                u.lang = 'en-US'
-                window.speechSynthesis.speak(u)
+                speakWithEnglishVoice(word?.word ?? '')
               }
             }}
             className="mt-3 gap-2"

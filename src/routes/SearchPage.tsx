@@ -125,12 +125,11 @@ export default function SearchPage() {
     const url = accent === 'us' ? entry?.audioUsUrl : entry?.audioUkUrl
     if (url) {
       try {
-        // 不设 crossOrigin，避免跨域 MP3 被 CORS 拦截（手机端常见问题）
         const audio = new Audio(url)
         await audio.play()
         return
       } catch {
-        // MP3 播放失败（CORS/网络/跨域），降级到语音合成
+        // MP3 播放失败，降级到语音合成
       }
     }
     speakText(entry?.word)
@@ -145,7 +144,13 @@ export default function SearchPage() {
     window.speechSynthesis.cancel()
     const utterance = new SpeechSynthesisUtterance(text)
     utterance.lang = accent === 'us' ? 'en-US' : 'en-GB'
-    utterance.rate = 0.9
+    utterance.rate = 0.85
+    // 手机端：优先选择匹配的英文 voice，避免无声音
+    const voices = window.speechSynthesis.getVoices()
+    const matchLang = accent === 'us' ? 'en-US' : 'en-GB'
+    const voice = voices.find((v) => v.lang === matchLang)
+      || voices.find((v) => v.lang.startsWith('en'))
+    if (voice) utterance.voice = voice
     window.speechSynthesis.speak(utterance)
   }
 
