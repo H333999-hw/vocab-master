@@ -5,6 +5,7 @@ import { getCachedWord, setCachedWord } from './db'
 const API_BASE = 'https://api.dictionaryapi.dev/api/v2/entries/en'
 const CACHE_TTL_MS = 30 * 24 * 60 * 60 * 1000
 const API_TIMEOUT_MS = 3000
+const BASE = import.meta.env.BASE_URL
 
 let starterData: WordEntry[] | null = null
 
@@ -12,8 +13,8 @@ export async function loadStarterData(): Promise<WordEntry[]> {
   if (starterData) return starterData
   try {
     const [starterResponse, ieltsResponse] = await Promise.all([
-      fetch('/data/starter-vocab.json'),
-      fetch('/data/ielts-vocab.json'),
+      fetch(`${BASE}data/starter-vocab.json`),
+      fetch(`${BASE}data/ielts-vocab.json`),
     ])
     if (!starterResponse.ok) throw new Error('Failed to load starter data')
     const starter = (await starterResponse.json()) as { words: WordEntry[] }

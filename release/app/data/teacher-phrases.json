@@ -1,0 +1,2045 @@
+{
+  "version": "1.0.0",
+  "categories": [
+    {
+      "id": "classroom-instructions",
+      "title": "课堂指令",
+      "titleEn": "Classroom Instructions",
+      "description": "用于组织课堂活动、引导学生操作、控制教学节奏的教师用语",
+      "phrases": [
+        {
+          "id": "ci-001",
+          "en": "Open your books to page 12, please.",
+          "zh": "请把书翻到第12页。",
+          "scenario": "让学生翻到指定课文页码时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语速放慢，配合手势指向页码", "please 让指令更礼貌"],
+          "cautions": ["避免说 'Open to page'，应说 'Open your books to page'"]
+        },
+        {
+          "id": "ci-002",
+          "en": "Please turn to the next page.",
+          "zh": "请翻到下一页。",
+          "scenario": "引导学生翻页继续阅读时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["turn to 比 open 更适合翻页动作", "可配合翻书手势"],
+          "cautions": ["不要只说 'Next page'，不够完整"]
+        },
+        {
+          "id": "ci-003",
+          "en": "Look at the blackboard, please.",
+          "zh": "请看黑板。",
+          "scenario": "需要学生注意力集中到黑板或屏幕时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可用手指向黑板", "可说 'Look here' 作为简化"],
+          "cautions": ["避免用手指敲打黑板，显得急躁"]
+        },
+        {
+          "id": "ci-004",
+          "en": "Listen carefully and repeat after me.",
+          "zh": "仔细听，然后跟我读。",
+          "scenario": "进行听力跟读练习时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先说 listen carefully 引起注意", "重复时语速稍慢"],
+          "cautions": ["确保学生已安静后再开始"]
+        },
+        {
+          "id": "ci-005",
+          "en": "Read the passage aloud, please.",
+          "zh": "请大声朗读这篇文章。",
+          "scenario": "安排学生齐声或个体朗读课文时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["aloud 强调出声朗读", "可先示范第一句"],
+          "cautions": ["注意纠正学生拖音或唱读现象"]
+        },
+        {
+          "id": "ci-006",
+          "en": "Work in pairs and practice the dialogue.",
+          "zh": "两人一组练习对话。",
+          "scenario": "组织pair work进行对话练习时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先明确分组方式", "给出练习时间限制"],
+          "cautions": ["避免让学生自由组合导致课堂混乱"]
+        },
+        {
+          "id": "ci-007",
+          "en": "Get into groups of four and discuss the question.",
+          "zh": "四人一组讨论这个问题。",
+          "scenario": "组织小组讨论活动时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["明确小组人数", "先给出讨论时间"],
+          "cautions": ["讨论主题要适合学生水平"]
+        },
+        {
+          "id": "ci-008",
+          "en": "Take out your notebooks and write down the key points.",
+          "zh": "拿出笔记本，记下重点。",
+          "scenario": "需要学生做笔记时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语速放慢，给学生记录时间", "板书关键内容"],
+          "cautions": ["不要一次说太多内容让学生来不及记"]
+        },
+        {
+          "id": "ci-009",
+          "en": "Raise your hand if you know the answer.",
+          "zh": "知道答案的同学请举手。",
+          "scenario": "课堂提问前引导学生举手示意时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["配合举手手势", "等待多数学生举手"],
+          "cautions": ["避免只点举得最快的学生，要关注全体"]
+        },
+        {
+          "id": "ci-010",
+          "en": "Let's check the answers together.",
+          "zh": "让我们一起核对答案。",
+          "scenario": "练习结束后带领学生核对答案时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可以请学生轮流回答", "对错误答案耐心处理"],
+          "cautions": ["不要急于公布正确答案，先让学生思考"]
+        },
+        {
+          "id": "ci-011",
+          "en": "Pay attention to the pronunciation of this word.",
+          "zh": "注意这个单词的发音。",
+          "scenario": "强调某个单词发音时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先慢速示范发音", "让学生跟读几遍"],
+          "cautions": ["避免只纠错不示范"]
+        },
+        {
+          "id": "ci-012",
+          "en": "That's all for today. See you next time.",
+          "zh": "今天就到这里。下次见。",
+          "scenario": "课堂结束时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可配合布置作业", "语气轻松自然"],
+          "cautions": ["不要拖堂，准时结束"]
+        },
+        {
+          "id": "ci-013",
+          "en": "Stand up, please.",
+          "zh": "请起立。",
+          "scenario": "上课伊始师生问候或回答问题前让学生起立时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["配合手势示意起立", "语气清晰简短"],
+          "cautions": ["避免频繁让学生起立坐下影响节奏"]
+        },
+        {
+          "id": "ci-014",
+          "en": "Sit down, please.",
+          "zh": "请坐下。",
+          "scenario": "问候结束或学生回答完毕示意其坐下时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["配合手势示意坐下", "语气平和"],
+          "cautions": ["不要让学生站着等待太久"]
+        },
+        {
+          "id": "ci-015",
+          "en": "Let's review what we learned last lesson.",
+          "zh": "让我们复习上节课学的内容。",
+          "scenario": "新课开始前带领学生复习旧知时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可结合提问激活记忆", "重点复习与新知相关的内容"],
+          "cautions": ["复习时间不宜过长，5分钟左右为宜"]
+        },
+        {
+          "id": "ci-016",
+          "en": "Today we are going to learn Unit 3.",
+          "zh": "今天我们将学习第三单元。",
+          "scenario": "导入新课、明确本节课学习内容时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["板书单元标题", "可简介本单元学习目标"],
+          "cautions": ["避免只报单元号不说明内容"]
+        },
+        {
+          "id": "ci-017",
+          "en": "Look at the picture and describe what you see.",
+          "zh": "看图片，描述你看到的内容。",
+          "scenario": "利用图片导入新课或训练口语表达时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["引导学生用There be句型", "可先示范描述一两个要素"],
+          "cautions": ["图片内容要贴近学生水平"]
+        },
+        {
+          "id": "ci-018",
+          "en": "Listen to the recording and answer the questions.",
+          "zh": "听录音，回答问题。",
+          "scenario": "进行听力训练时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["听前先让学生读题", "可播放两遍"],
+          "cautions": ["避免只听一遍就核对答案"]
+        },
+        {
+          "id": "ci-019",
+          "en": "Read the text silently first.",
+          "zh": "先默读课文。",
+          "scenario": "精读前让学生快速默读获取大意时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["明确默读时间", "silently强调不出声"],
+          "cautions": ["不要让学生出声朗读影响他人"]
+        },
+        {
+          "id": "ci-020",
+          "en": "Underline the new words in your book.",
+          "zh": "在书上划出新单词。",
+          "scenario": "引导学生预习或处理生词时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可让学生先找再讨论", "用铅笔轻划便于修改"],
+          "cautions": ["不要让学生划太多内容"]
+        },
+        {
+          "id": "ci-021",
+          "en": "Write your answers on the worksheet.",
+          "zh": "把答案写在练习纸上。",
+          "scenario": "使用练习纸完成任务时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先发练习纸再下达指令", "写明姓名班级"],
+          "cautions": ["确保每个学生都有练习纸"]
+        },
+        {
+          "id": "ci-022",
+          "en": "Come to the front and write on the board.",
+          "zh": "到前面来写在黑板上。",
+          "scenario": "邀请学生上黑板书写答案时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["给内向学生更多鼓励", "书写时其他同学同步核对"],
+          "cautions": ["避免让基础差的学生单独上台感到尴尬"]
+        },
+        {
+          "id": "ci-023",
+          "en": "Pass your papers to the front.",
+          "zh": "把试卷传到前面来。",
+          "scenario": "测验或练习后收集学生答题纸时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["从前排依次收集", "提醒检查姓名是否写好"],
+          "cautions": ["避免边收边核对答案造成混乱"]
+        },
+        {
+          "id": "ci-024",
+          "en": "Exchange your papers with your partner.",
+          "zh": "和同桌交换试卷。",
+          "scenario": "组织学生互改作业时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["用红笔批改", "交换后强调诚信批改"],
+          "cautions": ["不要让学生改自己的卷子"]
+        },
+        {
+          "id": "ci-025",
+          "en": "Let's do a role-play of the dialogue.",
+          "zh": "我们来表演这段对话。",
+          "scenario": "学完对话后组织角色扮演活动时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先分组分配角色", "可准备简单道具"],
+          "cautions": ["给学生准备时间，不要仓促开始"]
+        },
+        {
+          "id": "ci-026",
+          "en": "Work with a different partner this time.",
+          "zh": "这次换个搭档。",
+          "scenario": "多次pair work时让学生更换搭档增加互动时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["明确更换方式避免混乱", "可让学生转身找新搭档"],
+          "cautions": ["避免某些学生没有搭档"]
+        },
+        {
+          "id": "ci-027",
+          "en": "You have three minutes to finish this task.",
+          "zh": "你们有三分钟完成这个任务。",
+          "scenario": "布置限时任务时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["板书或显示倒计时", "中途提醒剩余时间"],
+          "cautions": ["时间要合理，不宜过短"]
+        },
+        {
+          "id": "ci-028",
+          "en": "Time is up. Please stop writing.",
+          "zh": "时间到，请停止书写。",
+          "scenario": "限时任务结束时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气清晰坚定", "可用计时器铃声配合"],
+          "cautions": ["不要立即开始核对，给学生心理过渡"]
+        },
+        {
+          "id": "ci-029",
+          "en": "Put up your hand if you have a question.",
+          "zh": "有问题的请举手。",
+          "scenario": "讲解后询问学生是否有疑问时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["等待几秒给学生思考", "眼神环视全班"],
+          "cautions": ["不要只关注举手的学生"]
+        },
+        {
+          "id": "ci-030",
+          "en": "Open your workbook to Exercise 3.",
+          "zh": "把练习册翻到练习三。",
+          "scenario": "使用练习册布置练习时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["确认学生都翻到后再讲解", "可板书页码"],
+          "cautions": ["避免翻错页码浪费时间"]
+        },
+        {
+          "id": "ci-031",
+          "en": "Let's read the dialogue together.",
+          "zh": "我们一起读对话。",
+          "scenario": "组织全班齐读对话时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先示范朗读一遍", "注意学生整体节奏"],
+          "cautions": ["避免学生唱读拖音"]
+        },
+        {
+          "id": "ci-032",
+          "en": "Read one by one, please.",
+          "zh": "请一个一个地读。",
+          "scenario": "进行个体朗读训练时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["按行或按列依次朗读", "及时纠正发音"],
+          "cautions": ["不要让朗读差的学生感到压力"]
+        },
+        {
+          "id": "ci-033",
+          "en": "Read the first paragraph, please.",
+          "zh": "请读第一段。",
+          "scenario": "指定段落让学生朗读时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先明确段落位置", "可让多人轮流读"],
+          "cautions": ["避免只点朗读好的学生"]
+        },
+        {
+          "id": "ci-034",
+          "en": "Now it's your turn to read.",
+          "zh": "现在轮到你读了。",
+          "scenario": "轮流朗读时提示下一位学生时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["眼神或手势示意", "让被点学生有准备时间"],
+          "cautions": ["不要突然点名让学生措手不及"]
+        },
+        {
+          "id": "ci-035",
+          "en": "Listen and fill in the blanks.",
+          "zh": "听录音并填空。",
+          "scenario": "进行听力填空训练时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["听前让学生先读题", "可播放两遍"],
+          "cautions": ["不要在播放中讲解影响听力"]
+        },
+        {
+          "id": "ci-036",
+          "en": "Match the words with the pictures.",
+          "zh": "把单词和图片连线。",
+          "scenario": "进行词汇与图片配对练习时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["可让学生先读单词", "示范一个例子"],
+          "cautions": ["图片要清晰易懂"]
+        },
+        {
+          "id": "ci-037",
+          "en": "Copy the sentences from the board.",
+          "zh": "把黑板上的句子抄下来。",
+          "scenario": "需要学生抄写板书内容时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["留出抄写时间", "提醒书写工整"],
+          "cautions": ["避免板书过多导致抄不完"]
+        },
+        {
+          "id": "ci-038",
+          "en": "Please write neatly and clearly.",
+          "zh": "请书写工整清晰。",
+          "scenario": "强调书写规范时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["展示书写优秀的作业", "强调字母占格规范"],
+          "cautions": ["避免过度苛求书写影响表达"]
+        },
+        {
+          "id": "ci-039",
+          "en": "Let's move on to the next exercise.",
+          "zh": "我们继续做下一个练习。",
+          "scenario": "完成一个练习后过渡到下一项时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["简短过渡衔接", "确认学生已完成"],
+          "cautions": ["不要急于进入下一题忽视未完成学生"]
+        },
+        {
+          "id": "ci-040",
+          "en": "Pack up your things and get ready to leave.",
+          "zh": "收拾东西准备离开。",
+          "scenario": "下课前让学生整理物品时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["提醒带走自己的物品", "检查桌面是否整洁"],
+          "cautions": ["避免学生过早收拾影响最后讲解"]
+        }
+      ]
+    },
+    {
+      "id": "questioning",
+      "title": "提问引导",
+      "titleEn": "Questioning & Guiding",
+      "description": "用于启发学生思考、引导学生回答、拓展课堂互动的教师用语",
+      "phrases": [
+        {
+          "id": "qg-001",
+          "en": "Who would like to answer this question?",
+          "zh": "谁愿意回答这个问题？",
+          "scenario": "提出问题后邀请学生回答时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["would like 使语气更委婉", "给学生思考时间"],
+          "cautions": ["避免只叫固定几个学生"]
+        },
+        {
+          "id": "qg-002",
+          "en": "What do you think about this idea?",
+          "zh": "你怎么看待这个想法？",
+          "scenario": "引导学生表达观点或评价时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["鼓励学生用完整句回答", "接受不同观点"],
+          "cautions": ["不要急于否定学生观点"]
+        },
+        {
+          "id": "qg-003",
+          "en": "Can you give me an example?",
+          "zh": "你能给我一个例子吗？",
+          "scenario": "学生理解概念后要求举例说明时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可引导学生举生活中的例子", "先示范一个例子"],
+          "cautions": ["例子要贴近学生生活"]
+        },
+        {
+          "id": "qg-004",
+          "en": "Why do you think so?",
+          "zh": "你为什么这样认为？",
+          "scenario": "追问学生 reasoning 时使用，培养思辨能力。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["鼓励学生解释理由", "可用 because 引导"],
+          "cautions": ["语气要鼓励而非质疑"]
+        },
+        {
+          "id": "qg-005",
+          "en": "What does this word mean in this sentence?",
+          "zh": "这个词在句中是什么意思？",
+          "scenario": "引导学生根据上下文猜测词义时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["引导学生看上下文", "鼓励学生用英语解释"],
+          "cautions": ["不要直接给中文释义"]
+        },
+        {
+          "id": "qg-006",
+          "en": "Can anyone add more to that?",
+          "zh": "有人能补充一下吗？",
+          "scenario": "一个学生回答后邀请其他同学补充时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["肯定前一位学生的回答", "鼓励多角度思考"],
+          "cautions": ["避免让学生感到前一个答案不够好"]
+        },
+        {
+          "id": "qg-007",
+          "en": "Let's think about it step by step.",
+          "zh": "让我们一步一步来思考。",
+          "scenario": "遇到较难题目时引导学生分步思考。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["将复杂问题拆解", "每步给予提示"],
+          "cautions": ["不要跳过中间步骤"]
+        },
+        {
+          "id": "qg-008",
+          "en": "Do you agree or disagree? Why?",
+          "zh": "你同意还是不同意？为什么？",
+          "scenario": "讨论观点或阅读材料时引导学生表态并使用理由。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["先让学生明确表态", "再追问原因"],
+          "cautions": ["尊重不同意见，营造安全表达氛围"]
+        },
+        {
+          "id": "qg-009",
+          "en": "What would you do if you were in this situation?",
+          "zh": "如果你处于这种情况，你会怎么做？",
+          "scenario": "进行情境化讨论或角色扮演前启发学生思考时使用。",
+          "difficulty": "advanced",
+          "grades": ["grade8", "grade9"],
+          "tips": ["配合图片或情境描述", "鼓励学生发挥想象力"],
+          "cautions": ["虚拟语气对学生较难，可简化表达"]
+        },
+        {
+          "id": "qg-010",
+          "en": "Can you say it in your own words?",
+          "zh": "你能用自己的话说吗？",
+          "scenario": "检查学生是否真正理解时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["鼓励学生paraphrase", "不追求逐字翻译"],
+          "cautions": ["允许学生使用简单词汇"]
+        },
+        {
+          "id": "qg-011",
+          "en": "Is there another way to say this?",
+          "zh": "还有别的说法吗？",
+          "scenario": "拓展学生表达方式时使用。",
+          "difficulty": "advanced",
+          "grades": ["grade8", "grade9"],
+          "tips": ["引导学生使用同义表达", "板书不同说法"],
+          "cautions": ["不要期望学生立即想出多种说法"]
+        },
+        {
+          "id": "qg-012",
+          "en": "Let's predict what will happen next.",
+          "zh": "让我们预测接下来会发生什么。",
+          "scenario": "阅读故事或听力材料时引导学生预测情节发展。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["结合标题和图片预测", "鼓励各种合理猜测"],
+          "cautions": ["预测没有标准答案，重在思考过程"]
+        },
+        {
+          "id": "qg-013",
+          "en": "What can you see in the picture?",
+          "zh": "你在图片里能看到什么？",
+          "scenario": "利用图片导入或训练观察能力时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["引导学生用完整句回答", "可追问颜色人物等细节"],
+          "cautions": ["图片不要太复杂以免分散注意"]
+        },
+        {
+          "id": "qg-014",
+          "en": "Who is the main character in the story?",
+          "zh": "故事的主角是谁？",
+          "scenario": "阅读故事后引导学生把握人物时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["可追问为什么是主角", "引导学生关注人物关系"],
+          "cautions": ["不要急于给出答案"]
+        },
+        {
+          "id": "qg-015",
+          "en": "When did the story take place?",
+          "zh": "故事发生在什么时候？",
+          "scenario": "引导学生关注故事的时间背景时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["引导学生在文中找时间线索", "可板书时间"],
+          "cautions": ["时间线索不明显时要耐心引导"]
+        },
+        {
+          "id": "qg-016",
+          "en": "Where does the conversation happen?",
+          "zh": "这段对话发生在哪里？",
+          "scenario": "听力或对话练习后引导学生关注场景时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["引导学生关注对话中的地点词", "可板书场景信息"],
+          "cautions": ["避免只关注语言不关注情境"]
+        },
+        {
+          "id": "qg-017",
+          "en": "How does the writer feel about this?",
+          "zh": "作者对此有什么感受？",
+          "scenario": "引导学生体会作者情感态度时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["引导学生找情感词", "结合语气推断"],
+          "cautions": ["情感推断对初中生较难，要给足提示"]
+        },
+        {
+          "id": "qg-018",
+          "en": "What is the main idea of this paragraph?",
+          "zh": "这一段的主旨是什么？",
+          "scenario": "训练学生概括段落大意时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["引导学生找主题句", "用自己的话概括"],
+          "cautions": ["不要要求学生逐字翻译"]
+        },
+        {
+          "id": "qg-019",
+          "en": "Can you find the topic sentence?",
+          "zh": "你能找到主题句吗？",
+          "scenario": "训练学生识别段落主题句时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["主题句多在段首或段尾", "让学生划出"],
+          "cautions": ["不是所有段落都有明显主题句"]
+        },
+        {
+          "id": "qg-020",
+          "en": "What clues can you find in the text?",
+          "zh": "你在文中能找到什么线索？",
+          "scenario": "引导学生推断或猜测时寻找文本依据时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["clues指文本证据", "让学生读出相关句子"],
+          "cautions": ["推断要有依据不能凭空猜测"]
+        },
+        {
+          "id": "qg-021",
+          "en": "Does anyone have a different opinion?",
+          "zh": "有人有不同意见吗？",
+          "scenario": "鼓励学生发表不同观点时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["营造安全表达氛围", "肯定不同观点的合理性"],
+          "cautions": ["不要让表达不同意见的学生感到孤立"]
+        },
+        {
+          "id": "qg-022",
+          "en": "What's the difference between these two words?",
+          "zh": "这两个词有什么区别？",
+          "scenario": "进行近义词辨析时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["可板书对比", "引导学生从用法举例"],
+          "cautions": ["辨析要结合例句不要空讲"]
+        },
+        {
+          "id": "qg-023",
+          "en": "Can you make a sentence with this word?",
+          "zh": "你能用这个词造个句吗？",
+          "scenario": "检查学生对新词掌握情况时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可先示范一个句子", "鼓励学生造贴近生活的句子"],
+          "cautions": ["不要苛求语法完美"]
+        },
+        {
+          "id": "qg-024",
+          "en": "What comes to your mind when you hear this word?",
+          "zh": "听到这个词你想到了什么？",
+          "scenario": "进行词汇联想或激活背景知识时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可板书思维导图", "鼓励学生发散联想"],
+          "cautions": ["联想要围绕主题"]
+        },
+        {
+          "id": "qg-025",
+          "en": "How do you spell this word?",
+          "zh": "你怎么拼写这个词？",
+          "scenario": "检查学生单词拼写掌握时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["让学生口头拼写", "可配合板书核对"],
+          "cautions": ["拼写错误要温和纠正"]
+        },
+        {
+          "id": "qg-026",
+          "en": "What part of speech is this word?",
+          "zh": "这个词是什么词性？",
+          "scenario": "进行词性教学时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["板书词性缩写", "结合例句说明"],
+          "cautions": ["词性术语不要过多"]
+        },
+        {
+          "id": "qg-027",
+          "en": "Can you guess the meaning from the context?",
+          "zh": "你能从上下文猜出意思吗？",
+          "scenario": "训练学生根据上下文猜词义时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["引导学生关注上下文逻辑", "鼓励学生大胆猜测"],
+          "cautions": ["猜不出时不要让学生感到挫败"]
+        },
+        {
+          "id": "qg-028",
+          "en": "What tense is used in this sentence?",
+          "zh": "这个句子用的是什么时态？",
+          "scenario": "引导学生关注句子时态时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["引导学生看时间状语", "板书时态结构"],
+          "cautions": ["时态名称要规范"]
+        },
+        {
+          "id": "qg-029",
+          "en": "Who can answer this question in a complete sentence?",
+          "zh": "谁能用完整句回答这个问题？",
+          "scenario": "要求学生用完整句回答时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["示范完整句结构", "强调主谓宾完整"],
+          "cautions": ["不要让基础薄弱学生感到困难"]
+        },
+        {
+          "id": "qg-030",
+          "en": "What do you know about this topic?",
+          "zh": "关于这个话题你知道什么？",
+          "scenario": "导入新课时激活学生背景知识时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["鼓励学生分享所知", "可板书关键词"],
+          "cautions": ["学生知识有限时要补充信息"]
+        },
+        {
+          "id": "qg-031",
+          "en": "Have you ever experienced something like this?",
+          "zh": "你经历过类似的事吗？",
+          "scenario": "联系学生生活经验导入话题时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["鼓励学生分享经历", "用英语表达有困难时可借助母语"],
+          "cautions": ["尊重学生隐私不愿分享的不强迫"]
+        },
+        {
+          "id": "qg-032",
+          "en": "What might happen if we change the ending?",
+          "zh": "如果我们改变结局会怎样？",
+          "scenario": "进行创造性思维训练时使用。",
+          "difficulty": "advanced",
+          "grades": ["grade8", "grade9"],
+          "tips": ["鼓励学生发挥想象", "可分组讨论"],
+          "cautions": ["不要否定不合理但有趣的设想"]
+        },
+        {
+          "id": "qg-033",
+          "en": "Which answer do you think is correct? Why?",
+          "zh": "你认为哪个答案是对的？为什么？",
+          "scenario": "选择题练习引导学生选择并说明理由时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先让学生选择", "再追问理由"],
+          "cautions": ["不要只关注对错不关注理由"]
+        },
+        {
+          "id": "qg-034",
+          "en": "Can you explain this in English?",
+          "zh": "你能用英语解释吗？",
+          "scenario": "鼓励学生用英语解释概念或词义时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["可用简单词解释", "允许借助手势"],
+          "cautions": ["不要让学生感到压力"]
+        },
+        {
+          "id": "qg-035",
+          "en": "What's the relationship between these two characters?",
+          "zh": "这两个角色是什么关系？",
+          "scenario": "阅读故事后引导学生分析人物关系时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["引导学生找文中线索", "可画人物关系图"],
+          "cautions": ["关系不明显时要给提示"]
+        },
+        {
+          "id": "qg-036",
+          "en": "How are these two paragraphs connected?",
+          "zh": "这两段是如何联系的？",
+          "scenario": "训练学生把握语篇衔接时使用。",
+          "difficulty": "advanced",
+          "grades": ["grade9"],
+          "tips": ["引导学生关注连接词", "分析逻辑关系"],
+          "cautions": ["对初中生较难要给足铺垫"]
+        },
+        {
+          "id": "qg-037",
+          "en": "What question would you ask the writer?",
+          "zh": "你会问作者什么问题？",
+          "scenario": "进行批判性阅读训练时使用。",
+          "difficulty": "advanced",
+          "grades": ["grade9"],
+          "tips": ["鼓励学生提出质疑", "可分组讨论"],
+          "cautions": ["提问要基于文本理解"]
+        },
+        {
+          "id": "qg-038",
+          "en": "Can you summarize the story in one sentence?",
+          "zh": "你能用一句话概括这个故事吗？",
+          "scenario": "训练学生概括能力时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["引导学生抓主要人物和事件", "示范概括方法"],
+          "cautions": ["不要要求过高"]
+        },
+        {
+          "id": "qg-039",
+          "en": "What's your favorite part of the lesson? Why?",
+          "zh": "这节课你最喜欢的部分是什么？为什么？",
+          "scenario": "课末反思学习收获时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["鼓励学生表达真实感受", "可作课后反思"],
+          "cautions": ["不要只听好评价要听改进建议"]
+        },
+        {
+          "id": "qg-040",
+          "en": "What did you learn from this passage?",
+          "zh": "你从这段文章里学到了什么？",
+          "scenario": "阅读后引导学生反思学习收获时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可从语言和思想两方面引导", "鼓励学生说真话"],
+          "cautions": ["不要只追求标准答案"]
+        }
+      ]
+    },
+    {
+      "id": "praise-encouragement",
+      "title": "表扬鼓励",
+      "titleEn": "Praise & Encouragement",
+      "description": "用于肯定学生表现、激励学习动力、营造积极课堂氛围的教师用语",
+      "phrases": [
+        {
+          "id": "pe-001",
+          "en": "Well done!",
+          "zh": "做得好！",
+          "scenario": "学生回答正确或完成任务后使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气真诚热情", "可配合点头或微笑"],
+          "cautions": ["不要过度使用，以免失去激励效果"]
+        },
+        {
+          "id": "pe-002",
+          "en": "Good job! Keep it up.",
+          "zh": "干得好！继续保持。",
+          "scenario": "表扬学生并鼓励持续努力时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["keep it up 鼓励学生坚持", "适合对学习进步的学生说"],
+          "cautions": ["避免只说 good，要具体说明好在哪里"]
+        },
+        {
+          "id": "pe-003",
+          "en": "That's a very good point.",
+          "zh": "这个观点非常好。",
+          "scenario": "学生提出有见地的观点或答案时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["肯定学生的思考过程", "可邀请其他同学补充"],
+          "cautions": ["不要只表扬结果，也要表扬思考过程"]
+        },
+        {
+          "id": "pe-004",
+          "en": "I'm proud of your progress.",
+          "zh": "我为你的进步感到骄傲。",
+          "scenario": "学生经过一段时间努力取得进步时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["强调进步而非绝对成绩", "适合对基础薄弱学生说"],
+          "cautions": ["要真诚，不要敷衍"]
+        },
+        {
+          "id": "pe-005",
+          "en": "You have improved a lot.",
+          "zh": "你进步了很多。",
+          "scenario": "对比学生前后表现，肯定其进步时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可具体指出进步的地方", "增强学生信心"],
+          "cautions": ["避免与其他学生比较"]
+        },
+        {
+          "id": "pe-006",
+          "en": "Excellent pronunciation!",
+          "zh": "发音太棒了！",
+          "scenario": "学生发音准确时具体表扬。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["具体指出表扬点", "可让全班跟读该学生的发音"],
+          "cautions": ["发音表扬要实事求是"]
+        },
+        {
+          "id": "pe-007",
+          "en": "Don't worry. You can try again.",
+          "zh": "别担心，你可以再试一次。",
+          "scenario": "学生回答错误或紧张时鼓励其再次尝试。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气温和", "给学生思考时间"],
+          "cautions": ["不要表现出不耐烦"]
+        },
+        {
+          "id": "pe-008",
+          "en": "That's a creative answer.",
+          "zh": "这个答案很有创意。",
+          "scenario": "学生给出新颖或有创意的回答时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["鼓励创新思维", "即使答案不完全正确也要肯定创意"],
+          "cautions": ["创意和正确性要分开评价"]
+        },
+        {
+          "id": "pe-009",
+          "en": "I believe you can do it.",
+          "zh": "我相信你能做到。",
+          "scenario": "学生面对挑战或困难时给予信心。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["眼神交流", "语气坚定而温暖"],
+          "cautions": ["要结合实际难度，不要空泛鼓励"]
+        },
+        {
+          "id": "pe-010",
+          "en": "Your effort really matters.",
+          "zh": "你的努力真的很重要。",
+          "scenario": "强调努力过程而非仅仅结果时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["适合对努力但成绩一般的学生说", "培养成长型思维"],
+          "cautions": ["不要让学生觉得努力就够了，也要关注方法"]
+        },
+        {
+          "id": "pe-011",
+          "en": "Great teamwork, everyone!",
+          "zh": "大家团队合作得很棒！",
+          "scenario": "小组活动后表扬团队配合时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["强调合作而非个人", "可鼓掌表示肯定"],
+          "cautions": ["避免只表扬表现最好的小组"]
+        },
+        {
+          "id": "pe-012",
+          "en": "You explained that very clearly.",
+          "zh": "你解释得非常清楚。",
+          "scenario": "学生能清晰解释问题或概念时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["具体指出解释清晰的地方", "鼓励其他同学学习"],
+          "cautions": ["可让该学生再示范一遍"]
+        },
+        {
+          "id": "pe-013",
+          "en": "Excellent!",
+          "zh": "太棒了！",
+          "scenario": "学生表现突出或给出完美答案时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气热情", "可配合竖大拇指"],
+          "cautions": ["避免对一般表现也用Excellent以免贬值"]
+        },
+        {
+          "id": "pe-014",
+          "en": "Fantastic work!",
+          "zh": "干得太出色了！",
+          "scenario": "学生完成高质量作业或表现优异时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["fantastic比good更强", "可面向全班表扬"],
+          "cautions": ["不要过度使用高级表扬词"]
+        },
+        {
+          "id": "pe-015",
+          "en": "You did a great job on this task.",
+          "zh": "你这个任务完成得很好。",
+          "scenario": "针对具体任务表扬学生表现时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["具体说明任务完成得好在哪里", "面向个体表扬"],
+          "cautions": ["避免泛泛而谈不够具体"]
+        },
+        {
+          "id": "pe-016",
+          "en": "That's exactly right!",
+          "zh": "完全正确！",
+          "scenario": "学生给出完全正确答案时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["exactly强调准确性", "可让全班鼓掌"],
+          "cautions": ["不要只对优等生说"]
+        },
+        {
+          "id": "pe-017",
+          "en": "I like how you think.",
+          "zh": "我喜欢你的思考方式。",
+          "scenario": "学生展现独特思考角度时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["肯定思考过程而非仅结果", "鼓励创新思维"],
+          "cautions": ["不要让学生觉得只是表扬方式而非内容"]
+        },
+        {
+          "id": "pe-018",
+          "en": "You are making great progress.",
+          "zh": "你正在取得很大进步。",
+          "scenario": "持续观察学生进步时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可具体指出进步方面", "鼓励学生继续努力"],
+          "cautions": ["进步要基于真实表现"]
+        },
+        {
+          "id": "pe-019",
+          "en": "What a wonderful answer!",
+          "zh": "多么精彩的回答！",
+          "scenario": "学生给出令人惊喜的回答时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["用What引导的感叹句", "语气真诚热情"],
+          "cautions": ["不要对一般回答也用此句"]
+        },
+        {
+          "id": "pe-020",
+          "en": "You read that beautifully.",
+          "zh": "你读得真优美。",
+          "scenario": "学生朗读表现优秀时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可让全班跟读该学生的朗读", "具体表扬语调节奏"],
+          "cautions": ["实事求是不要勉强表扬"]
+        },
+        {
+          "id": "pe-021",
+          "en": "Your handwriting is so neat.",
+          "zh": "你的书写很工整。",
+          "scenario": "表扬学生书写规范时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["可展示该生作业", "鼓励其他同学学习"],
+          "cautions": ["不要在差生面前过度表扬优生"]
+        },
+        {
+          "id": "pe-022",
+          "en": "Good pronunciation and intonation.",
+          "zh": "发音和语调都不错。",
+          "scenario": "表扬学生语音语调时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["具体指出好的地方", "可让该生示范"],
+          "cautions": ["intonation对初中生较重要要及时肯定"]
+        },
+        {
+          "id": "pe-023",
+          "en": "You used the new word correctly.",
+          "zh": "你正确使用了新单词。",
+          "scenario": "学生正确运用新学词汇时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["强调学以致用", "可让全班重复该句"],
+          "cautions": ["不要只表扬用词还要表扬语境恰当"]
+        },
+        {
+          "id": "pe-024",
+          "en": "That's a brave try.",
+          "zh": "这是一次勇敢的尝试。",
+          "scenario": "鼓励内向学生主动发言或尝试难题时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["肯定勇气而非结果", "面向全班表扬氛围好"],
+          "cautions": ["不要让学生感到被特殊看待"]
+        },
+        {
+          "id": "pe-025",
+          "en": "You spoke very fluently just now.",
+          "zh": "你刚才说得很流利。",
+          "scenario": "学生口语表达流利时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["fluently强调流利度", "可鼓励其他同学学习"],
+          "cautions": ["不要苛求完美有小错也可表扬流利"]
+        },
+        {
+          "id": "pe-026",
+          "en": "I'm glad you participated.",
+          "zh": "我很高兴你参与了。",
+          "scenario": "鼓励内向或不常发言的学生参与时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气温和真诚", "不要当众过度强调以免尴尬"],
+          "cautions": ["不要让学生感到被关注而紧张"]
+        },
+        {
+          "id": "pe-027",
+          "en": "You asked a really good question.",
+          "zh": "你问了一个很好的问题。",
+          "scenario": "学生主动提出有思考的问题时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["肯定提问的价值", "可组织全班讨论该问题"],
+          "cautions": ["不要轻视学生的简单问题"]
+        },
+        {
+          "id": "pe-028",
+          "en": "It's good to see you trying hard.",
+          "zh": "看到你这么努力真好。",
+          "scenario": "肯定学生努力态度时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["关注过程而非结果", "适合对基础薄弱学生说"],
+          "cautions": ["不要让学生觉得只要努力就够"]
+        },
+        {
+          "id": "pe-029",
+          "en": "You helped your classmate well.",
+          "zh": "你很好地帮助了同学。",
+          "scenario": "学生主动帮助同学学习时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["肯定合作精神", "鼓励互助学习"],
+          "cautions": ["不要让被帮助的学生感到难堪"]
+        },
+        {
+          "id": "pe-030",
+          "en": "Nice work! Let's give him a big hand.",
+          "zh": "干得好！让我们为他鼓掌。",
+          "scenario": "学生表现突出时带领全班鼓掌肯定时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["give sb a big hand意为热烈鼓掌", "可示范鼓掌"],
+          "cautions": ["避免频繁使用减弱效果"]
+        },
+        {
+          "id": "pe-031",
+          "en": "You are getting better every day.",
+          "zh": "你每天都在进步。",
+          "scenario": "持续观察学生进步给予肯定时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["强调持续进步", "增强学生信心"],
+          "cautions": ["要基于真实进步不要空泛"]
+        },
+        {
+          "id": "pe-032",
+          "en": "That's a big improvement.",
+          "zh": "这是很大的进步。",
+          "scenario": "学生有明显进步时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可对比前后表现说明", "面向个体表扬"],
+          "cautions": ["不要在他人面前过度对比"]
+        },
+        {
+          "id": "pe-033",
+          "en": "You really paid attention today.",
+          "zh": "你今天真的很专注。",
+          "scenario": "表扬学生课堂专注度时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["肯定学习态度", "鼓励持续保持"],
+          "cautions": ["不要让被忽视的学生感到失落"]
+        },
+        {
+          "id": "pe-034",
+          "en": "Take your time. There's no rush.",
+          "zh": "慢慢来，不用急。",
+          "scenario": "学生紧张或反应慢时给予安抚时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气温和耐心", "给学生思考空间"],
+          "cautions": ["不要让其他学生催促"]
+        },
+        {
+          "id": "pe-035",
+          "en": "It's okay to make mistakes. Just keep trying.",
+          "zh": "犯错没关系，继续尝试。",
+          "scenario": "学生因犯错而沮丧时鼓励时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["营造宽松氛围", "结合自身经历说更真诚"],
+          "cautions": ["不要让学生感到被同情"]
+        },
+        {
+          "id": "pe-036",
+          "en": "You are an active learner.",
+          "zh": "你是个积极的学习者。",
+          "scenario": "表扬学生学习主动性时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["肯定学习态度", "鼓励其他同学学习"],
+          "cautions": ["不要让其他学生感到被贬低"]
+        },
+        {
+          "id": "pe-037",
+          "en": "I can see you've practiced a lot.",
+          "zh": "我能看出来你练习了很多。",
+          "scenario": "学生表现出明显练习成果时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["肯定课后努力", "鼓励坚持练习"],
+          "cautions": ["要基于真实表现不要空泛"]
+        },
+        {
+          "id": "pe-038",
+          "en": "Your answer shows deep thinking.",
+          "zh": "你的回答展现了深入思考。",
+          "scenario": "学生给出有深度的回答时使用。",
+          "difficulty": "advanced",
+          "grades": ["grade8", "grade9"],
+          "tips": ["肯定思维深度", "可让全班学习"],
+          "cautions": ["不要对浅显回答也用此句"]
+        },
+        {
+          "id": "pe-039",
+          "en": "You worked well with your group.",
+          "zh": "你和小组合作得很好。",
+          "scenario": "小组活动后表扬合作表现时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["肯定合作精神", "可具体说明合作亮点"],
+          "cautions": ["不要只表扬小组长"]
+        },
+        {
+          "id": "pe-040",
+          "en": "You should be proud of yourself.",
+          "zh": "你应该为自己感到骄傲。",
+          "scenario": "学生取得突出成绩或克服困难时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["让学生体会自我价值", "语气真诚温暖"],
+          "cautions": ["不要过度使用以免失去分量"]
+        }
+      ]
+    },
+    {
+      "id": "error-correction",
+      "title": "纠错指导",
+      "titleEn": "Error Correction",
+      "description": "用于纠正学生语言错误、引导学生自我修正、保护学生自尊心的教师用语",
+      "phrases": [
+        {
+          "id": "ec-001",
+          "en": "That's close, but not quite right.",
+          "zh": "接近了，但还不太对。",
+          "scenario": "学生答案接近但不完全正确时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先肯定接近的部分", "再引导学生修正"],
+          "cautions": ["避免直接说 'Wrong'"]
+        },
+        {
+          "id": "ec-002",
+          "en": "Almost. Can you try again?",
+          "zh": "差不多了。你能再试一次吗？",
+          "scenario": "鼓励学生修正接近正确的答案时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["almost 表达接近正确", "给学生再次尝试机会"],
+          "cautions": ["不要重复太多遍，避免尴尬"]
+        },
+        {
+          "id": "ec-003",
+          "en": "Pay attention to the word order.",
+          "zh": "注意词序。",
+          "scenario": "学生句子语序错误时提醒。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可板书正确语序", "让学生对比"],
+          "cautions": ["先让学生自己发现错误"]
+        },
+        {
+          "id": "ec-004",
+          "en": "Remember to add 's' for plural nouns.",
+          "zh": "记住复数名词要加 's'。",
+          "scenario": "学生忘记名词复数形式时提醒。",
+          "difficulty": "beginner",
+          "grades": ["grade7"],
+          "tips": ["指向错误处", "让学生自己复述正确形式"],
+          "cautions": ["不要过度纠细节，影响表达流利度"]
+        },
+        {
+          "id": "ec-005",
+          "en": "The tense is not quite right here.",
+          "zh": "这里的时态不太对。",
+          "scenario": "学生使用时态错误时提醒。",
+          "difficulty": "advanced",
+          "grades": ["grade8", "grade9"],
+          "tips": ["引导学生回忆相关语法规则", "给出时间线索"],
+          "cautions": ["避免一次纠正多个错误"]
+        },
+        {
+          "id": "ec-006",
+          "en": "Let's say it together correctly.",
+          "zh": "让我们一起正确地说一遍。",
+          "scenario": "某个表达很多学生出错时带领全班齐读修正。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["全班齐读减少个体压力", "先慢速示范"],
+          "cautions": ["不要针对某个学生反复纠错"]
+        },
+        {
+          "id": "ec-007",
+          "en": "Good try! The correct answer is...",
+          "zh": "尝试得不错！正确答案是……",
+          "scenario": "学生尝试后给出正确答案时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先肯定尝试", "清晰给出正确答案"],
+          "cautions": ["不要让学生觉得犯错是坏事"]
+        },
+        {
+          "id": "ec-008",
+          "en": "Listen carefully and compare.",
+          "zh": "仔细听并比较。",
+          "scenario": "通过对比让学生发现自己发音或语法错误时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先示范正确说法", "再让学生对比自己的说法"],
+          "cautions": ["示范时要清晰、慢速"]
+        },
+        {
+          "id": "ec-009",
+          "en": "Can you hear the difference?",
+          "zh": "你能听出区别吗？",
+          "scenario": "进行发音对比训练，引导学生注意差异时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["多次对比", "让学生模仿正确发音"],
+          "cautions": ["对听力较弱的学生要更耐心"]
+        },
+        {
+          "id": "ec-010",
+          "en": "Who can help correct this sentence?",
+          "zh": "谁能帮忙改正这个句子？",
+          "scenario": "将纠错机会交给全班学生，促进互动。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先让学生发现错误", "再请同学修正"],
+          "cautions": ["不要让犯错的学生感到尴尬"]
+        },
+        {
+          "id": "ec-011",
+          "en": "You missed the article 'a' here.",
+          "zh": "你这里漏掉了冠词 'a'。",
+          "scenario": "具体指出学生遗漏冠词时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8"],
+          "tips": ["指出具体位置", "让学生重读整句"],
+          "cautions": ["不要一次性指出太多错误"]
+        },
+        {
+          "id": "ec-012",
+          "en": "Mistakes help us learn. Don't be afraid.",
+          "zh": "错误帮助我们学习。不要害怕。",
+          "scenario": "营造宽松氛围，鼓励学生不怕犯错时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气轻松", "可结合自己学外语的经历"],
+          "cautions": ["要让学生感受到安全感"]
+        },
+        {
+          "id": "ec-013",
+          "en": "Not quite. Try again.",
+          "zh": "不太对，再试一次。",
+          "scenario": "学生答案不正确时温和提示再尝试时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["not quite比wrong更委婉", "给学生思考时间"],
+          "cautions": ["避免直接说wrong伤害学生"]
+        },
+        {
+          "id": "ec-014",
+          "en": "Watch your spelling of this word.",
+          "zh": "注意这个词的拼写。",
+          "scenario": "提醒学生注意单词拼写错误时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["板书正确拼写", "让学生书空练习"],
+          "cautions": ["不要苛求每次拼写都完美"]
+        },
+        {
+          "id": "ec-015",
+          "en": "Check the capital letters.",
+          "zh": "检查一下大写字母。",
+          "scenario": "学生忘记大写规则时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["板书大写规则", "让学生自己改正"],
+          "cautions": ["不要替学生改正要引导自纠"]
+        },
+        {
+          "id": "ec-016",
+          "en": "Remember to use the past tense here.",
+          "zh": "这里记得用过去时。",
+          "scenario": "学生时态使用错误时提醒时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["引导学生看时间状语", "板书动词过去式"],
+          "cautions": ["一次只纠正一个时态错误"]
+        },
+        {
+          "id": "ec-017",
+          "en": "The preposition should be 'in', not 'on'.",
+          "zh": "介词应该是'in'而不是'on'。",
+          "scenario": "具体指出介词使用错误时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["板书对比", "给出典型例句"],
+          "cautions": ["介词用法复杂要结合语境说明"]
+        },
+        {
+          "id": "ec-018",
+          "en": "You need a comma here.",
+          "zh": "这里需要一个逗号。",
+          "scenario": "学生标点符号使用错误时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["板书标点位置", "说明用法"],
+          "cautions": ["标点规范但不要过分强调"]
+        },
+        {
+          "id": "ec-019",
+          "en": "Say it after me, please.",
+          "zh": "请跟我说。",
+          "scenario": "通过跟读纠正发音或表达时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["先慢速示范", "让学生模仿发音"],
+          "cautions": ["不要让犯错学生单独跟读感到尴尬"]
+        },
+        {
+          "id": "ec-020",
+          "en": "Let's correct it together.",
+          "zh": "让我们一起改正。",
+          "scenario": "组织全班共同改正错误时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["减少个体压力", "先让学生发现错误"],
+          "cautions": ["不要针对某个学生反复纠错"]
+        },
+        {
+          "id": "ec-021",
+          "en": "Look at the board and check your answer.",
+          "zh": "看黑板核对一下你的答案。",
+          "scenario": "板书正确答案后让学生核对时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["给学生核对时间", "让出错学生自己改正"],
+          "cautions": ["不要当众点名批评出错学生"]
+        },
+        {
+          "id": "ec-022",
+          "en": "The subject and verb must agree.",
+          "zh": "主谓要一致。",
+          "scenario": "学生主谓不一致错误时提醒时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["板书主谓一致规则", "结合例句说明"],
+          "cautions": ["规则讲解要简明"]
+        },
+        {
+          "id": "ec-023",
+          "en": "Try to use a full sentence.",
+          "zh": "尽量用完整句。",
+          "scenario": "学生用单词或短语回答时引导完整句时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可示范完整句结构", "让学生重新组织"],
+          "cautions": ["不要让基础差的学生感到困难"]
+        },
+        {
+          "id": "ec-024",
+          "en": "This vowel sound needs more practice.",
+          "zh": "这个元音需要多练习。",
+          "scenario": "针对元音发音错误时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["示范口型", "让学生模仿练习"],
+          "cautions": ["不要让该生反复单独发音感到尴尬"]
+        },
+        {
+          "id": "ec-025",
+          "en": "You confused these two words.",
+          "zh": "你把这两个词搞混了。",
+          "scenario": "学生混淆形近词或近义词时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["板书对比两词", "结合例句说明区别"],
+          "cautions": ["辨析要简明扼要"]
+        },
+        {
+          "id": "ec-026",
+          "en": "The stress is on the second syllable.",
+          "zh": "重音在第二个音节。",
+          "scenario": "纠正单词重音错误时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["示范正确重音", "让学生跟读"],
+          "cautions": ["重音错误要及时纠正以免形成习惯"]
+        },
+        {
+          "id": "ec-027",
+          "en": "Don't forget the question mark.",
+          "zh": "别忘了问号。",
+          "scenario": "学生疑问句忘记问号时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["板书标点", "让学生自己补上"],
+          "cautions": ["不要替学生改要引导自纠"]
+        },
+        {
+          "id": "ec-028",
+          "en": "Let me say it once more, correctly.",
+          "zh": "我再正确地说一遍。",
+          "scenario": "教师重新示范正确说法时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语速放慢", "让学生跟读"],
+          "cautions": ["不要让学生感到是被纠正"]
+        },
+        {
+          "id": "ec-029",
+          "en": "This is a common mistake. Let's fix it.",
+          "zh": "这是个常见错误，让我们改正。",
+          "scenario": "针对普遍性错误进行讲解时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["淡化个体责任", "全班共同学习"],
+          "cautions": ["不要让学生感到被指责"]
+        },
+        {
+          "id": "ec-030",
+          "en": "Pay attention to the third person singular.",
+          "zh": "注意第三人称单数。",
+          "scenario": "学生忘记动词第三人称单数变化时提醒时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8"],
+          "tips": ["板书动词变化", "让学生自己改正"],
+          "cautions": ["这是初中常见错误要耐心"]
+        },
+        {
+          "id": "ec-031",
+          "en": "You used the wrong form of the verb.",
+          "zh": "你用错了动词的形式。",
+          "scenario": "学生动词形式错误时提醒时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["引导学生回忆规则", "给出正确形式"],
+          "cautions": ["一次只纠正一个错误"]
+        },
+        {
+          "id": "ec-032",
+          "en": "Let's review this grammar point again.",
+          "zh": "让我们再复习一下这个语法点。",
+          "scenario": "发现普遍语法问题时重新讲解时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["结合例句复习", "让学生做练习巩固"],
+          "cautions": ["复习要简明不要长篇大论"]
+        },
+        {
+          "id": "ec-033",
+          "en": "Listen to how I pronounce it.",
+          "zh": "听我怎么发音。",
+          "scenario": "通过示范纠正发音时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["慢速清晰示范", "让学生模仿"],
+          "cautions": ["示范要准确清晰"]
+        },
+        {
+          "id": "ec-034",
+          "en": "Try to imitate my intonation.",
+          "zh": "试着模仿我的语调。",
+          "scenario": "纠正学生语调时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["示范升降调", "让学生跟读模仿"],
+          "cautions": ["语调模仿对初中生较难要耐心"]
+        },
+        {
+          "id": "ec-035",
+          "en": "That's a spelling mistake. Watch the letters.",
+          "zh": "这是拼写错误，注意字母。",
+          "scenario": "针对拼写错误进行提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["板书正确拼写", "让学生书空"],
+          "cautions": ["不要苛求每次拼写完美"]
+        },
+        {
+          "id": "ec-036",
+          "en": "You forgot to capitalize the first letter.",
+          "zh": "你忘了首字母大写。",
+          "scenario": "学生句首字母未大写时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["板书大写规则", "让学生自己改正"],
+          "cautions": ["这是基础错误要温和提醒"]
+        },
+        {
+          "id": "ec-037",
+          "en": "This word is uncountable. No 's' needed.",
+          "zh": "这个词不可数，不需要加's'。",
+          "scenario": "学生在不可数名词后加s时提醒时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["板书不可数名词", "给出例句"],
+          "cautions": ["不可数名词规则要结合例句讲"]
+        },
+        {
+          "id": "ec-038",
+          "en": "Let's break the word into syllables.",
+          "zh": "让我们把这个词分成音节。",
+          "scenario": "针对长单词发音或拼写错误时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["板书音节划分", "让学生分音节读"],
+          "cautions": ["音节划分要准确"]
+        },
+        {
+          "id": "ec-039",
+          "en": "Read it slowly and carefully.",
+          "zh": "慢慢地、仔细地读。",
+          "scenario": "学生朗读过快出错时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["示范慢速朗读", "让学生模仿"],
+          "cautions": ["不要让学生感到被批评"]
+        },
+        {
+          "id": "ec-040",
+          "en": "Everyone, let's practice this together.",
+          "zh": "大家一起练习这个。",
+          "scenario": "针对普遍错误组织全班练习时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["全班齐练减少个体压力", "多次重复"],
+          "cautions": ["不要针对某个学生反复练习"]
+        }
+      ]
+    },
+    {
+      "id": "classroom-management",
+      "title": "课堂管理",
+      "titleEn": "Classroom Management",
+      "description": "用于维持课堂秩序、管理学生行为、营造良好学习环境的教师用语",
+      "phrases": [
+        {
+          "id": "cm-001",
+          "en": "Please be quiet, everyone.",
+          "zh": "请大家安静。",
+          "scenario": "课堂有点吵时需要学生安静下来时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气坚定但平和", "可配合举手示意"],
+          "cautions": ["避免大声吼叫"]
+        },
+        {
+          "id": "cm-002",
+          "en": "Eyes on me, please.",
+          "zh": "请看着我。",
+          "scenario": "需要集中学生注意力时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["简短有力", "配合眼神接触"],
+          "cautions": ["确保自己已经准备好再要求学生注意"]
+        },
+        {
+          "id": "cm-003",
+          "en": "Please sit down and get ready.",
+          "zh": "请坐下并准备好。",
+          "scenario": "上课铃响或活动结束让学生回到座位准备上课。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["可说两遍", "等待学生安静"],
+          "cautions": ["不要急于开始新课"]
+        },
+        {
+          "id": "cm-004",
+          "en": "Stop talking and listen.",
+          "zh": "不要说话了，听我说。",
+          "scenario": "学生交头接耳时需要立即停止讲话并听讲。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气比平时稍重", "但保持尊重"],
+          "cautions": ["避免用手指或教鞭敲桌子"]
+        },
+        {
+          "id": "cm-005",
+          "en": "Let's start the class now.",
+          "zh": "我们现在开始上课。",
+          "scenario": "课堂准备就绪后正式开始上课。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["声音洪亮清晰", "可配合起立问候"],
+          "cautions": ["确保学生都已安静"]
+        },
+        {
+          "id": "cm-006",
+          "en": "We have five minutes left.",
+          "zh": "我们还剩五分钟。",
+          "scenario": "课堂活动即将结束或快下课时提醒时间。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["看表或指向时钟", "让学生注意时间"],
+          "cautions": ["不要等到最后一刻才提醒"]
+        },
+        {
+          "id": "cm-007",
+          "en": "Please put away your phones.",
+          "zh": "请把手机收起来。",
+          "scenario": "发现学生使用手机或电子设备时提醒。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气坚定", "说明课堂规则"],
+          "cautions": ["避免当众点名批评"]
+        },
+        {
+          "id": "cm-008",
+          "en": "If you finish early, please read quietly.",
+          "zh": "如果你提前完成了，请安静地阅读。",
+          "scenario": "有学生提前完成任务时给出后续安排。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["给提前完成的学生明确任务", "避免他们打扰他人"],
+          "cautions": ["任务难度要适合该学生"]
+        },
+        {
+          "id": "cm-009",
+          "en": "Let's take a short break.",
+          "zh": "我们休息一会儿。",
+          "scenario": "长时间学习后让学生短暂休息。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["明确休息时间", "提醒准时回来"],
+          "cautions": ["不要让学生离开教室乱跑"]
+        },
+        {
+          "id": "cm-010",
+          "en": "Please line up quickly and quietly.",
+          "zh": "请快速、安静地排队。",
+          "scenario": "需要学生排队外出或参加活动时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7"],
+          "tips": ["可先示范排队方式", "表扬做得好的学生"],
+          "cautions": ["提前说明规则"]
+        },
+        {
+          "id": "cm-011",
+          "en": "I need your full attention, please.",
+          "zh": "请大家全神贯注。",
+          "scenario": "讲解重点内容前强调注意力集中。",
+          "difficulty": "intermediate",
+          "grades": ["grade8", "grade9"],
+          "tips": ["语气郑重", "可适当停顿"],
+          "cautions": ["不要频繁使用，以免失效"]
+        },
+        {
+          "id": "cm-012",
+          "en": "Remember our classroom rules.",
+          "zh": "记住我们的课堂规则。",
+          "scenario": "学生违反课堂规则时提醒。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["提前制定并张贴规则", "提醒时指向规则"],
+          "cautions": ["规则要公平、一致执行"]
+        },
+        {
+          "id": "cm-013",
+          "en": "No talking during the test, please.",
+          "zh": "考试时不要说话。",
+          "scenario": "测验或考试时强调纪律时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气坚定", "考前重申规则"],
+          "cautions": ["发现违纪要及时处理"]
+        },
+        {
+          "id": "cm-014",
+          "en": "Keep your voice down, please.",
+          "zh": "请小声点。",
+          "scenario": "学生讨论声音过大时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["用手势配合示意", "语气平和"],
+          "cautions": ["避免大声制止造成更大噪音"]
+        },
+        {
+          "id": "cm-015",
+          "en": "Stay in your seats.",
+          "zh": "留在座位上。",
+          "scenario": "学生随意走动时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气坚定", "可配合手势示意坐下"],
+          "cautions": ["不要厉声呵斥"]
+        },
+        {
+          "id": "cm-016",
+          "en": "Raise your hand before you speak.",
+          "zh": "发言前先举手。",
+          "scenario": "强调发言规则时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["反复强调形成习惯", "表扬遵守规则的学生"],
+          "cautions": ["规则要公平执行"]
+        },
+        {
+          "id": "cm-017",
+          "en": "Listen when others are speaking.",
+          "zh": "别人发言时要倾听。",
+          "scenario": "培养学生倾听习惯时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["强调尊重他人", "可让学生复述发言要点"],
+          "cautions": ["教师也要倾听学生发言"]
+        },
+        {
+          "id": "cm-018",
+          "en": "Don't interrupt your classmates.",
+          "zh": "不要打断同学。",
+          "scenario": "学生打断他人发言时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气平和但坚定", "强调倾听的重要性"],
+          "cautions": ["不要当众严厉批评"]
+        },
+        {
+          "id": "cm-019",
+          "en": "Wait for your turn.",
+          "zh": "等轮到你。",
+          "scenario": "学生争抢发言或活动时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["明确发言顺序", "表扬耐心等待的学生"],
+          "cautions": ["要让每个学生都有机会"]
+        },
+        {
+          "id": "cm-020",
+          "en": "Please face the front.",
+          "zh": "请面向前面。",
+          "scenario": "学生转身或回头时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["手势示意面向前方", "语气平和"],
+          "cautions": ["避免反复提醒同一学生"]
+        },
+        {
+          "id": "cm-021",
+          "en": "Put your things away neatly.",
+          "zh": "把东西收拾整齐。",
+          "scenario": "学生桌面杂乱或下课前整理时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["示范整理方法", "检查执行情况"],
+          "cautions": ["不要让学生感到被苛责"]
+        },
+        {
+          "id": "cm-022",
+          "en": "Keep your desk clean and tidy.",
+          "zh": "保持桌面整洁。",
+          "scenario": "强调桌面卫生习惯时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["定期检查", "表扬整洁的学生"],
+          "cautions": ["不要过分苛求"]
+        },
+        {
+          "id": "cm-023",
+          "en": "Don't run in the classroom.",
+          "zh": "不要在教室里跑。",
+          "scenario": "学生课间在教室奔跑时提醒安全时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["强调安全", "语气坚定"],
+          "cautions": ["安全隐患要及时制止"]
+        },
+        {
+          "id": "cm-024",
+          "en": "Please share your materials with your partner.",
+          "zh": "请和同桌分享材料。",
+          "scenario": "活动材料有限需要分享时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["提前分配材料", "强调合作分享"],
+          "cautions": ["确保每组都有材料"]
+        },
+        {
+          "id": "cm-025",
+          "en": "Return to your seats quietly.",
+          "zh": "安静地回到座位。",
+          "scenario": "活动结束后让学生归位时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["给出明确时间", "表扬快速安静归位的学生"],
+          "cautions": ["避免学生一拥而上造成混乱"]
+        },
+        {
+          "id": "cm-026",
+          "en": "Speak one at a time.",
+          "zh": "一个一个说。",
+          "scenario": "多人同时发言时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["指定发言顺序", "让其他人等待"],
+          "cautions": ["不要让被等待的学生感到被忽视"]
+        },
+        {
+          "id": "cm-027",
+          "en": "That's too loud. Let's lower our voices.",
+          "zh": "太吵了，我们把声音放低。",
+          "scenario": "全班整体声音过大时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["用手势示意降低音量", "表扬安静的小组"],
+          "cautions": ["不要大声喊叫制止"]
+        },
+        {
+          "id": "cm-028",
+          "en": "Please sit up straight.",
+          "zh": "请坐端正。",
+          "scenario": "学生坐姿不端正时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["示范正确坐姿", "强调利于学习和健康"],
+          "cautions": ["不要苛责个别学生"]
+        },
+        {
+          "id": "cm-029",
+          "en": "Stop what you're doing and look here.",
+          "zh": "停下手里的活，看这里。",
+          "scenario": "需要立即转移学生注意力时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["配合手势或拍手", "等待全体注意"],
+          "cautions": ["不要频繁使用以免失效"]
+        },
+        {
+          "id": "cm-030",
+          "en": "Please don't chat with your neighbor.",
+          "zh": "请不要和同桌讲话。",
+          "scenario": "学生交头接耳时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气平和", "可走近视之提醒"],
+          "cautions": ["避免当众点名"]
+        },
+        {
+          "id": "cm-031",
+          "en": "Let's all focus on the task.",
+          "zh": "我们都专注于任务。",
+          "scenario": "学生注意力分散时引导时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["明确任务要求", "巡视督促"],
+          "cautions": ["不要长篇说教"]
+        },
+        {
+          "id": "cm-032",
+          "en": "Be respectful to each other.",
+          "zh": "彼此尊重。",
+          "scenario": "强调课堂文明行为时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["结合具体事例说明", "营造文明氛围"],
+          "cautions": ["教师要以身作则"]
+        },
+        {
+          "id": "cm-033",
+          "en": "Hands to yourself, please.",
+          "zh": "请把手放好。",
+          "scenario": "学生动手动脚或玩弄物品时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["示范双手放好", "语气平和坚定"],
+          "cautions": ["不要当众严厉批评"]
+        },
+        {
+          "id": "cm-034",
+          "en": "Use your indoor voice.",
+          "zh": "用室内音量说话。",
+          "scenario": "学生声音过大时提醒时使用。",
+          "difficulty": "intermediate",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["indoor voice意为室内音量", "可示范合适音量"],
+          "cautions": ["初中生可能不熟悉此表达要解释"]
+        },
+        {
+          "id": "cm-035",
+          "en": "Please wait patiently.",
+          "zh": "请耐心等待。",
+          "scenario": "学生需要等待时提醒时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["说明等待原因", "表扬耐心等待的学生"],
+          "cautions": ["不要让学生等待过久"]
+        },
+        {
+          "id": "cm-036",
+          "en": "No eating or drinking in class.",
+          "zh": "课上不要吃喝。",
+          "scenario": "强调课堂纪律禁止饮食时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["课前重申规则", "语气坚定"],
+          "cautions": ["特殊情况如低血糖要灵活处理"]
+        },
+        {
+          "id": "cm-037",
+          "en": "Be careful with the scissors.",
+          "zh": "小心使用剪刀。",
+          "scenario": "进行手工或剪贴活动时提醒安全时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8"],
+          "tips": ["示范安全使用方法", "强调传递规则"],
+          "cautions": ["安全隐患要提前预防"]
+        },
+        {
+          "id": "cm-038",
+          "en": "Let's tidy up the classroom together.",
+          "zh": "让我们一起整理教室。",
+          "scenario": "课后组织学生打扫卫生时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["分配任务", "表扬积极的学生"],
+          "cautions": ["任务要公平分配"]
+        },
+        {
+          "id": "cm-039",
+          "en": "Thank you for cooperating.",
+          "zh": "谢谢大家配合。",
+          "scenario": "学生配合完成课堂要求后表达感谢时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["真诚感谢", "增强学生正向行为"],
+          "cautions": ["不要让感谢显得敷衍"]
+        },
+        {
+          "id": "cm-040",
+          "en": "Have a great day. See you tomorrow.",
+          "zh": "祝你度过美好的一天，明天见。",
+          "scenario": "放学或下课结束时使用。",
+          "difficulty": "beginner",
+          "grades": ["grade7", "grade8", "grade9"],
+          "tips": ["语气温暖", "可配合挥手告别"],
+          "cautions": ["不要让学生过早收拾影响教学"]
+        }
+      ]
+    }
+  ]
+}

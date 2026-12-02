@@ -8,11 +8,12 @@ import type {
 } from '@/types'
 import { generateId, normalizeWord, shuffle } from '@/lib/utils'
 
+const BASE = import.meta.env.BASE_URL
 const TEACHER_PHRASE_FILES = [
-  '/data/teacher-phrases.json',
-  '/data/teacher-phrases-senior.json',
-  '/data/teacher-phrases-college.json',
-  '/data/teacher-phrases-demo.json',
+  `${BASE}data/teacher-phrases.json`,
+  `${BASE}data/teacher-phrases-senior.json`,
+  `${BASE}data/teacher-phrases-college.json`,
+  `${BASE}data/teacher-phrases-demo.json`,
 ]
 
 let cachedData: TeacherPhrasesData | null = null
