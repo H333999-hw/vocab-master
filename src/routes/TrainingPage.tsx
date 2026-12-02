@@ -446,9 +446,15 @@ function QuestionContent({
             variant="outline"
             onClick={() => {
               const audioUrl = word?.audioUsUrl
-              if (audioUrl) new Audio(audioUrl).play()
-              else {
-                const u = new SpeechSynthesisUtterance(word?.word)
+              if (audioUrl) {
+                new Audio(audioUrl).play().catch(() => {
+                  // MP3 播放失败，降级到语音合成
+                  const u = new SpeechSynthesisUtterance(word?.word ?? '')
+                  u.lang = 'en-US'
+                  window.speechSynthesis.speak(u)
+                })
+              } else {
+                const u = new SpeechSynthesisUtterance(word?.word ?? '')
                 u.lang = 'en-US'
                 window.speechSynthesis.speak(u)
               }

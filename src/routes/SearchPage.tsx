@@ -124,16 +124,24 @@ export default function SearchPage() {
   async function playAudio() {
     const url = accent === 'us' ? entry?.audioUsUrl : entry?.audioUkUrl
     if (url) {
-      const audio = new Audio(url)
-      audio.crossOrigin = 'anonymous'
-      await audio.play()
-    } else {
-      speakText(entry?.word)
+      try {
+        // 不设 crossOrigin，避免跨域 MP3 被 CORS 拦截（手机端常见问题）
+        const audio = new Audio(url)
+        await audio.play()
+        return
+      } catch {
+        // MP3 播放失败（CORS/网络/跨域），降级到语音合成
+      }
     }
+    speakText(entry?.word)
   }
 
   function speakText(text: string | undefined) {
     if (!text) return
+    if (!('speechSynthesis' in window)) {
+      toast('当前浏览器不支持语音合成', 'error')
+      return
+    }
     window.speechSynthesis.cancel()
     const utterance = new SpeechSynthesisUtterance(text)
     utterance.lang = accent === 'us' ? 'en-US' : 'en-GB'

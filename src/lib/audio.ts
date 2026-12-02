@@ -13,8 +13,8 @@ export function getAudioContext(): AudioContext {
 }
 
 export async function playAudioUrl(url: string): Promise<void> {
+  // 不设 crossOrigin，避免跨域 MP3 被 CORS 拦截（手机端常见问题）
   const audio = new Audio(url)
-  audio.crossOrigin = 'anonymous'
   await audio.play()
 }
 
