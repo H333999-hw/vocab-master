@@ -8,6 +8,7 @@ import { useToast } from '@/components/ui/Toast'
 import { PronunciationGuideCard } from '@/components/PronunciationGuideCard'
 import {
   createRecorderState,
+  speakEnglish,
   startRecording,
   stopRecording,
 } from '@/lib/audio'
@@ -357,12 +358,7 @@ function LessonDetail({ lesson, langMode }: { lesson: GrammarLesson; langMode: L
 }
 
 function speak(text: string) {
-  if (!('speechSynthesis' in window)) return
-  window.speechSynthesis.cancel()
-  const u = new SpeechSynthesisUtterance(text)
-  u.lang = 'en-US'
-  u.rate = 0.9
-  window.speechSynthesis.speak(u)
+  speakEnglish(text, 'us')
 }
 
 function PracticeCard({

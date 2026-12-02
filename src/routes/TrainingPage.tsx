@@ -7,6 +7,7 @@ import { Input } from '@/components/ui/Input'
 import { Select } from '@/components/ui/Select'
 import { addWrongAnswer } from '@/lib/db'
 import { loadStarterData } from '@/lib/dictionary'
+import { speakEnglish } from '@/lib/audio'
 import { cn, generateId, normalizeWord, shuffle } from '@/lib/utils'
 import type { TrainingConfig, TrainingMode, TrainingQuestion, TrainingSession, VocabStatus, WordEntry } from '@/types'
 import { BookOpen, CheckCircle2, Clock, GraduationCap, RotateCcw, Trophy, XCircle } from 'lucide-react'
@@ -252,17 +253,9 @@ function canSubmit(q: TrainingQuestion, answer: string, selected: string | null)
   return selected !== null
 }
 
-/** 手机端兼容：选择正确的英文 voice 后朗读 */
+/** 手机端兼容：用共享的 speakEnglish 处理 Android/MIUI voice 加载问题 */
 function speakWithEnglishVoice(text: string) {
-  if (!text || !('speechSynthesis' in window)) return
-  window.speechSynthesis.cancel()
-  const u = new SpeechSynthesisUtterance(text)
-  u.lang = 'en-US'
-  u.rate = 0.85
-  const voices = window.speechSynthesis.getVoices()
-  const voice = voices.find((v) => v.lang === 'en-US') || voices.find((v) => v.lang.startsWith('en'))
-  if (voice) u.voice = voice
-  window.speechSynthesis.speak(u)
+  speakEnglish(text, 'us')
 }
 
 function TrainingConfigPanel({

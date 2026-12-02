@@ -18,6 +18,54 @@ export async function playAudioUrl(url: string): Promise<void> {
   await audio.play()
 }
 
+/** 缓存的英文 voice 列表，解决 Android/MIUI 上 getVoices() 首次返回空的问题 */
+let cachedVoices: SpeechSynthesisVoice[] = []
+
+function refreshVoices(): void {
+  if (!('speechSynthesis' in window)) return
+  cachedVoices = window.speechSynthesis.getVoices()
+}
+
+// 初始化：页面加载后立即获取一次，并监听异步加载完成事件
+if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+  refreshVoices()
+  window.speechSynthesis.onvoiceschanged = () => refreshVoices()
+}
+
+/**
+ * 用语音合成朗读英文文本。
+ * 针对 Android/MIUI（红米K40 等）做了兼容：
+ * - getVoices() 首次返回空时，延迟重试直到拿到英文 voice
+ * - 显式选择 en-US / en-GB voice，避免用中文 voice 读英文发不出声
+ */
+export function speakEnglish(text: string, accent: 'us' | 'uk' = 'us'): void {
+  if (!text || !('speechSynthesis' in window)) return
+  const synth = window.speechSynthesis
+  synth.cancel()
+
+  const matchLang = accent === 'us' ? 'en-US' : 'en-GB'
+
+  const doSpeak = () => {
+    const u = new SpeechSynthesisUtterance(text)
+    u.lang = matchLang
+    u.rate = 0.85
+    // 优先精确匹配，其次任意英文，最后不设 voice 让浏览器自选
+    const voice = cachedVoices.find((v) => v.lang === matchLang)
+      || cachedVoices.find((v) => v.lang.startsWith('en'))
+    if (voice) u.voice = voice
+    synth.speak(u)
+  }
+
+  // 如果 voice 列表还没加载好（Android 首次调用常见问题），先刷新再 speak
+  if (cachedVoices.length === 0) {
+    refreshVoices()
+    // 给浏览器一点时间加载 voice，然后朗读
+    setTimeout(doSpeak, 100)
+  } else {
+    doSpeak()
+  }
+}
+
 export async function fetchAudioBuffer(url: string): Promise<AudioBuffer> {
   const ctx = getAudioContext()
   const response = await fetch(url)

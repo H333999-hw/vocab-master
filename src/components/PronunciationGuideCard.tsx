@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Volume2 } from 'lucide-react'
 import { buildPronunciationGuide, explainSentenceGrammar } from '@/lib/pronunciationGuide'
+import { speakEnglish } from '@/lib/audio'
 import { cn } from '@/lib/utils'
 
 /** 发音指导：音标、重音、连读、弱读与节奏 */
@@ -19,12 +20,7 @@ export function PronunciationGuideCard({
 
   /** 用浏览器语音合成朗读，帮助听出连读效果 */
   function speakLinked(phrase: string) {
-    if (!('speechSynthesis' in window)) return
-    window.speechSynthesis.cancel()
-    const utterance = new SpeechSynthesisUtterance(phrase)
-    utterance.lang = 'en-US'
-    utterance.rate = 0.9
-    window.speechSynthesis.speak(utterance)
+    speakEnglish(phrase, 'us')
   }
 
   return (

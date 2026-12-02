@@ -18,6 +18,7 @@ import { useToast } from '@/components/ui/Toast'
 import { PronunciationGuideCard } from '@/components/PronunciationGuideCard'
 import {
   createRecorderState,
+  speakEnglish,
   startRecording,
   stopRecording,
 } from '@/lib/audio'
@@ -848,11 +849,7 @@ function PronunciationPanel({
   )
 
   function playStandard() {
-    const u = new SpeechSynthesisUtterance(phrase.en)
-    u.lang = accent === 'us' ? 'en-US' : 'en-GB'
-    u.rate = 0.9
-    window.speechSynthesis.cancel()
-    window.speechSynthesis.speak(u)
+    speakEnglish(phrase.en, accent === 'us' ? 'us' : 'uk')
   }
 
   function playUserRecording() {

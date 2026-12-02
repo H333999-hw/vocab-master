@@ -13,7 +13,7 @@ import {
 } from '@/lib/db'
 import { lookupWord } from '@/lib/dictionary'
 import { scorePronunciation, type ScoreDiagnostics } from '@/lib/scorer'
-import { blobToAudioBuffer, createRecorderState, getAudioContext, playAudioUrl, startRecording, stopRecording } from '@/lib/audio'
+import { blobToAudioBuffer, createRecorderState, getAudioContext, playAudioUrl, speakEnglish, startRecording, stopRecording } from '@/lib/audio'
 import {
   createRecognizer,
   isSpeechRecognitionSupported,
@@ -82,9 +82,7 @@ export default function PronunciationPage() {
     if (url) {
       void playAudioUrl(url)
     } else {
-      const u = new SpeechSynthesisUtterance(selectedWord.word)
-      u.lang = accent === 'us' ? 'en-US' : 'en-GB'
-      window.speechSynthesis.speak(u)
+      speakEnglish(selectedWord.word, accent === 'us' ? 'us' : 'uk')
     }
   }
 

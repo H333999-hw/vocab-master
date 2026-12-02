@@ -10,6 +10,7 @@ import { useToast } from '@/components/ui/Toast'
 import { fuzzySearch } from '@/lib/fuzz'
 import { lookupWord, loadStarterData } from '@/lib/dictionary'
 import { fetchDictionaryNet, type DictNetDefinition, type DictNetPronunciation } from '@/lib/dictionaryNet'
+import { speakEnglish } from '@/lib/audio'
 import { cn } from '@/lib/utils'
 import { useAppStore } from '@/store/appStore'
 import type { WordEntry } from '@/types'
@@ -141,17 +142,7 @@ export default function SearchPage() {
       toast('当前浏览器不支持语音合成', 'error')
       return
     }
-    window.speechSynthesis.cancel()
-    const utterance = new SpeechSynthesisUtterance(text)
-    utterance.lang = accent === 'us' ? 'en-US' : 'en-GB'
-    utterance.rate = 0.85
-    // 手机端：优先选择匹配的英文 voice，避免无声音
-    const voices = window.speechSynthesis.getVoices()
-    const matchLang = accent === 'us' ? 'en-US' : 'en-GB'
-    const voice = voices.find((v) => v.lang === matchLang)
-      || voices.find((v) => v.lang.startsWith('en'))
-    if (voice) utterance.voice = voice
-    window.speechSynthesis.speak(utterance)
+    speakEnglish(text, accent === 'us' ? 'us' : 'uk')
   }
 
   async function handleToggleVocab() {
