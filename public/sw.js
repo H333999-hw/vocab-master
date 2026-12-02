@@ -4,20 +4,23 @@
 //  - /data/*.json（词书/教师用语）：stale-while-revalidate，离线可用
 //  - /assets/*（带 hash 的构建产物）：缓存优先
 //  - /api/*（Dictionary.net 代理）与跨域请求（发音 MP3、词典 API）：直通不缓存
-const CACHE_VERSION = 'vocabmaster-v1'
+
+// 动态计算 base 路径（兼容根目录与 GitHub Pages 子路径）
+const BASE = self.location.pathname.replace(/\/sw\.js$/, '/')
+
+const CACHE_VERSION = 'vocabmaster-v2'
 const CORE_CACHE = `${CACHE_VERSION}-core`
 const DATA_CACHE = `${CACHE_VERSION}-data`
 const ASSET_CACHE = `${CACHE_VERSION}-assets`
 
 const CORE_ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.webmanifest',
-  '/favicon.svg',
-  '/icons.svg',
-  '/pwa-192x192.png',
-  '/pwa-512x512.png',
-  '/apple-touch-icon.png',
+  `${BASE}index.html`,
+  `${BASE}manifest.webmanifest`,
+  `${BASE}favicon.svg`,
+  `${BASE}icons.svg`,
+  `${BASE}pwa-192x192.png`,
+  `${BASE}pwa-512x512.png`,
+  `${BASE}apple-touch-icon.png`,
 ]
 
 self.addEventListener('install', (event) => {
@@ -60,16 +63,16 @@ self.addEventListener('fetch', (event) => {
       fetch(request)
         .then((response) => {
           const copy = response.clone()
-          caches.open(CORE_CACHE).then((cache) => cache.put('/index.html', copy))
+          caches.open(CORE_CACHE).then((cache) => cache.put(`${BASE}index.html`, copy))
           return response
         })
-        .catch(() => caches.match('/index.html'))
+        .catch(() => caches.match(`${BASE}index.html`))
     )
     return
   }
 
   // 词书与教师用语数据：stale-while-revalidate
-  if (url.pathname.startsWith('/data/')) {
+  if (url.pathname.startsWith(`${BASE}data/`)) {
     event.respondWith(
       caches.open(DATA_CACHE).then(async (cache) => {
         const cached = await cache.match(request)
@@ -86,7 +89,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   // 带 hash 的构建产物：缓存优先
-  if (url.pathname.startsWith('/assets/')) {
+  if (url.pathname.startsWith(`${BASE}assets/`)) {
     event.respondWith(
       caches.match(request).then(
         (cached) =>
