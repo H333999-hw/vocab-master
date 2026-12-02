@@ -1,3 +1,0 @@
-# Cloudflare Pages SPA 回退：未匹配静态资源的路径交给 index.html（客户端路由）
-# 注意：/api/dict-net/* 由 Pages Function 处理，Functions 优先于本规则
-/*    /index.html   200
