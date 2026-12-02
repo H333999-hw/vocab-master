@@ -13,7 +13,7 @@ import VocabListPage from '@/routes/VocabListPage'
 function App() {
   return (
     <ToastProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Routes>
           <Route path="/" element={<Layout />}>
             <Route index element={<Navigate to="/search" replace />} />

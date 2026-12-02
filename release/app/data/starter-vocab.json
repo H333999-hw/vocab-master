@@ -1,0 +1,948 @@
+{
+  "version": "1.0.0",
+  "words": [
+    {
+      "id": "hello",
+      "word": "hello",
+      "ipaUs": "/həˈloʊ/",
+      "ipaUk": "/həˈləʊ/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "exclamation", "meaning": "used as a greeting or to begin a telephone conversation", "translation": "你好；喂（用于问候或打电话）" }
+      ],
+      "phrases": [
+        { "id": "h1", "text": "say hello", "translation": "打招呼" },
+        { "id": "h2", "text": "hello world", "translation": "你好，世界" },
+        { "id": "h3", "text": "hello there", "translation": "你好啊" },
+        { "id": "h4", "text": "hello everyone", "translation": "大家好" },
+        { "id": "h5", "text": "hello and welcome", "translation": "你好，欢迎" }
+      ],
+      "examples": [
+        { "id": "he1", "en": "Hello, how are you today?", "zh": "你好，你今天怎么样？" },
+        { "id": "he2", "en": "She waved and said hello.", "zh": "她挥手打了个招呼。" },
+        { "id": "he3", "en": "Hello, this is Tom speaking.", "zh": "喂，我是汤姆。" },
+        { "id": "he4", "en": "A simple hello can brighten someone's day.", "zh": "一句简单的问候可以照亮某人的一天。" }
+      ]
+    },
+    {
+      "id": "world",
+      "word": "world",
+      "ipaUs": "/wɜːrld/",
+      "ipaUk": "/wɜːld/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "the earth, together with all of its countries and peoples", "translation": "世界；地球" }
+      ],
+      "phrases": [
+        { "id": "w1", "text": "around the world", "translation": "世界各地" },
+        { "id": "w2", "text": "in the world", "translation": "在世界上；到底" },
+        { "id": "w3", "text": "all over the world", "translation": "全世界" },
+        { "id": "w4", "text": "the whole world", "translation": "全世界" },
+        { "id": "w5", "text": "world peace", "translation": "世界和平" }
+      ],
+      "examples": [
+        { "id": "we1", "en": "English is spoken all over the world.", "zh": "英语在全世界被使用。" },
+        { "id": "we2", "en": "He wants to travel around the world.", "zh": "他想环游世界。" },
+        { "id": "we3", "en": "The news shocked the whole world.", "zh": "这条新闻震惊了全世界。" },
+        { "id": "we4", "en": "We must protect our world for future generations.", "zh": "我们必须为后代保护我们的世界。" }
+      ]
+    },
+    {
+      "id": "learn",
+      "word": "learn",
+      "ipaUs": "/lɜːrn/",
+      "ipaUk": "/lɜːn/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "gain or acquire knowledge of or skill in something by study, experience, or being taught", "translation": "学习；学会" }
+      ],
+      "phrases": [
+        { "id": "l1", "text": "learn from", "translation": "从……学习" },
+        { "id": "l2", "text": "learn by heart", "translation": "背诵；牢记" },
+        { "id": "l3", "text": "learn a lesson", "translation": "吸取教训" },
+        { "id": "l4", "text": "learn about", "translation": "了解；学习关于" },
+        { "id": "l5", "text": "learn to do something", "translation": "学习做某事" }
+      ],
+      "examples": [
+        { "id": "le1", "en": "I want to learn English this year.", "zh": "我今年想学英语。" },
+        { "id": "le2", "en": "Children learn languages faster than adults.", "zh": "孩子学语言比成年人快。" },
+        { "id": "le3", "en": "We should learn from our mistakes.", "zh": "我们应该从错误中学习。" },
+        { "id": "le4", "en": "She learned to drive when she was eighteen.", "zh": "她十八岁时学会了开车。" }
+      ]
+    },
+    {
+      "id": "study",
+      "word": "study",
+      "ipaUs": "/ˈstʌdi/",
+      "ipaUk": "/ˈstʌdi/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "devote time and attention to gaining knowledge of an academic subject", "translation": "学习；研究" },
+        { "pos": "noun", "meaning": "the devotion of time and attention to acquiring knowledge", "translation": "学习；研究" }
+      ],
+      "phrases": [
+        { "id": "s1", "text": "study hard", "translation": "努力学习" },
+        { "id": "s2", "text": "case study", "translation": "案例研究" },
+        { "id": "s3", "text": "field of study", "translation": "研究领域" },
+        { "id": "s4", "text": "study abroad", "translation": "出国留学" },
+        { "id": "s5", "text": "study group", "translation": "学习小组" }
+      ],
+      "examples": [
+        { "id": "se1", "en": "I need to study for tomorrow's exam.", "zh": "我需要为明天的考试学习。" },
+        { "id": "se2", "en": "She studies medicine at university.", "zh": "她在大学学医。" },
+        { "id": "se3", "en": "A recent study shows the benefits of reading aloud.", "zh": "最近一项研究表明大声朗读的好处。" },
+        { "id": "se4", "en": "He formed a study group with his classmates.", "zh": "他和同学组建了一个学习小组。" }
+      ]
+    },
+    {
+      "id": "happy",
+      "word": "happy",
+      "ipaUs": "/ˈhæpi/",
+      "ipaUk": "/ˈhæpi/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "adjective", "meaning": "feeling or showing pleasure or contentment", "translation": "快乐的；高兴的" }
+      ],
+      "phrases": [
+        { "id": "ha1", "text": "happy birthday", "translation": "生日快乐" },
+        { "id": "ha2", "text": "happy ending", "translation": "圆满结局" },
+        { "id": "ha3", "text": "be happy with", "translation": "对……满意" },
+        { "id": "ha4", "text": "happy new year", "translation": "新年快乐" },
+        { "id": "ha5", "text": "happy to help", "translation": "很乐意帮忙" }
+      ],
+      "examples": [
+        { "id": "hae1", "en": "I am happy to meet you.", "zh": "很高兴见到你。" },
+        { "id": "hae2", "en": "They had a happy childhood.", "zh": "他们有一个快乐的童年。" },
+        { "id": "hae3", "en": "Are you happy with the result?", "zh": "你对结果满意吗？" },
+        { "id": "hae4", "en": "Happy birthday to you!", "zh": "祝你生日快乐！" }
+      ]
+    },
+    {
+      "id": "important",
+      "word": "important",
+      "ipaUs": "/ɪmˈpɔːrtnt/",
+      "ipaUk": "/ɪmˈpɔːtnt/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "adjective", "meaning": "of great significance or value; likely to have a profound effect on success, survival, or well-being", "translation": "重要的" }
+      ],
+      "phrases": [
+        { "id": "i1", "text": "very important", "translation": "非常重要" },
+        { "id": "i2", "text": "play an important role", "translation": "发挥重要作用" },
+        { "id": "i3", "text": "it is important to", "translation": "……很重要" },
+        { "id": "i4", "text": "important decision", "translation": "重要决定" },
+        { "id": "i5", "text": "equally important", "translation": "同样重要" }
+      ],
+      "examples": [
+        { "id": "ie1", "en": "It is important to review vocabulary every day.", "zh": "每天复习单词很重要。" },
+        { "id": "ie2", "en": "Family is very important to her.", "zh": "家庭对她很重要。" },
+        { "id": "ie3", "en": "Sleep plays an important role in learning.", "zh": "睡眠在学习中发挥着重要作用。" },
+        { "id": "ie4", "en": "This is the most important meeting of the year.", "zh": "这是今年最重要的会议。" }
+      ]
+    },
+    {
+      "id": "beautiful",
+      "word": "beautiful",
+      "ipaUs": "/ˈbjuːtɪfl/",
+      "ipaUk": "/ˈbjuːtɪfl/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "adjective", "meaning": "pleasing the senses or mind aesthetically", "translation": "美丽的；漂亮的" }
+      ],
+      "phrases": [
+        { "id": "b1", "text": "beautiful day", "translation": "美好的一天" },
+        { "id": "b2", "text": "beautiful view", "translation": "美丽的景色" },
+        { "id": "b3", "text": "beautiful music", "translation": "优美的音乐" },
+        { "id": "b4", "text": "beautiful smile", "translation": "美丽的微笑" },
+        { "id": "b5", "text": "absolutely beautiful", "translation": "非常美丽" }
+      ],
+      "examples": [
+        { "id": "be1", "en": "The garden is beautiful in spring.", "zh": "春天花园很美。" },
+        { "id": "be2", "en": "She wore a beautiful dress.", "zh": "她穿了一条漂亮的裙子。" },
+        { "id": "be3", "en": "What a beautiful sunset!", "zh": "多么美丽的日落啊！" },
+        { "id": "be4", "en": "The city has many beautiful buildings.", "zh": "这座城市有许多美丽的建筑。" }
+      ]
+    },
+    {
+      "id": "understand",
+      "word": "understand",
+      "ipaUs": "/ˌʌndərˈstænd/",
+      "ipaUk": "/ˌʌndəˈstænd/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "perceive the intended meaning of words spoken by another person or the language of a speaker", "translation": "理解；明白" }
+      ],
+      "phrases": [
+        { "id": "u1", "text": "make oneself understood", "translation": "让别人理解自己的意思" },
+        { "id": "u2", "text": "understand each other", "translation": "相互理解" },
+        { "id": "u3", "text": "come to understand", "translation": "逐渐理解" },
+        { "id": "u4", "text": "fully understand", "translation": "完全理解" },
+        { "id": "u5", "text": "hard to understand", "translation": "难以理解" }
+      ],
+      "examples": [
+        { "id": "ue1", "en": "Do you understand what I mean?", "zh": "你明白我的意思吗？" },
+        { "id": "ue2", "en": "I don't understand this grammar rule.", "zh": "我不理解这条语法规则。" },
+        { "id": "ue3", "en": "She finally understood the joke.", "zh": "她终于明白了这个笑话。" },
+        { "id": "ue4", "en": "It's important to understand different cultures.", "zh": "理解不同的文化很重要。" }
+      ]
+    },
+    {
+      "id": "remember",
+      "word": "remember",
+      "ipaUs": "/rɪˈmembər/",
+      "ipaUk": "/rɪˈmembə/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "have in or be able to bring to one's mind an awareness of someone or something from the past", "translation": "记得；记住" }
+      ],
+      "phrases": [
+        { "id": "r1", "text": "remember to do", "translation": "记得去做" },
+        { "id": "r2", "text": "remember doing", "translation": "记得做过" },
+        { "id": "r3", "text": "as far as I remember", "translation": "据我所记得" },
+        { "id": "r4", "text": "if I remember correctly", "translation": "如果我没记错" },
+        { "id": "r5", "text": "remember me to", "translation": "代我向……问好" }
+      ],
+      "examples": [
+        { "id": "re1", "en": "Remember to bring your book tomorrow.", "zh": "记得明天带上你的书。" },
+        { "id": "re2", "en": "I can't remember his name.", "zh": "我记不起他的名字了。" },
+        { "id": "re3", "en": "She remembered visiting the museum as a child.", "zh": "她记得小时候参观过这家博物馆。" },
+        { "id": "re4", "en": "Spaced repetition helps you remember words.", "zh": "间隔重复有助于记忆单词。" }
+      ]
+    },
+    {
+      "id": "practice",
+      "word": "practice",
+      "ipaUs": "/ˈpræktɪs/",
+      "ipaUk": "/ˈpræktɪs/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "the actual application or use of an idea, belief, or method, as opposed to theories relating to it", "translation": "练习；实践" },
+        { "pos": "verb", "meaning": "perform an activity or exercise a skill repeatedly to acquire or maintain proficiency", "translation": "练习" }
+      ],
+      "phrases": [
+        { "id": "p1", "text": "practice makes perfect", "translation": "熟能生巧" },
+        { "id": "p2", "text": "in practice", "translation": "实际上；在实践中" },
+        { "id": "p3", "text": "put into practice", "translation": "付诸实践" },
+        { "id": "p4", "text": "practice speaking", "translation": "练习口语" },
+        { "id": "p5", "text": "daily practice", "translation": "日常练习" }
+      ],
+      "examples": [
+        { "id": "pe1", "en": "Practice makes perfect.", "zh": "熟能生巧。" },
+        { "id": "pe2", "en": "You need to practice pronunciation every day.", "zh": "你需要每天练习发音。" },
+        { "id": "pe3", "en": "She has piano practice on Tuesdays.", "zh": "她周二有钢琴练习。" },
+        { "id": "pe4", "en": "In practice, the plan didn't work well.", "zh": "实际上，这个计划效果不佳。" }
+      ]
+    },
+    {
+      "id": "pronounce",
+      "word": "pronounce",
+      "ipaUs": "/prəˈnaʊns/",
+      "ipaUk": "/prəˈnaʊns/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "make the sound of a word or part of a word in the correct or a particular way", "translation": "发音；读" }
+      ],
+      "phrases": [
+        { "id": "pr1", "text": "pronounce correctly", "translation": "正确发音" },
+        { "id": "pr2", "text": "pronounce a word", "translation": "读一个单词" },
+        { "id": "pr3", "text": "difficult to pronounce", "translation": "难以发音" },
+        { "id": "pr4", "text": "pronounce clearly", "translation": "发音清晰" },
+        { "id": "pr5", "text": "pronounce judgment", "translation": "宣布判决" }
+      ],
+      "examples": [
+        { "id": "pre1", "en": "How do you pronounce this word?", "zh": "这个单词怎么读？" },
+        { "id": "pre2", "en": "She pronounces English very clearly.", "zh": "她英语发音非常清晰。" },
+        { "id": "pre3", "en": "Some French words are hard to pronounce.", "zh": "有些法语单词很难发音。" },
+        { "id": "pre4", "en": "Listen and repeat to improve your pronunciation.", "zh": "听并重复以提高你的发音。" }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "word": "vocabulary",
+      "ipaUs": "/vəˈkæbjəleri/",
+      "ipaUk": "/vəˈkæbjələri/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "the body of words used in a particular language or in a particular sphere of activity", "translation": "词汇；词汇量" }
+      ],
+      "phrases": [
+        { "id": "v1", "text": "build vocabulary", "translation": "积累词汇" },
+        { "id": "v2", "text": "enrich vocabulary", "translation": "丰富词汇" },
+        { "id": "v3", "text": "vocabulary list", "translation": "词汇表" },
+        { "id": "v4", "text": "active vocabulary", "translation": "主动词汇" },
+        { "id": "v5", "text": "passive vocabulary", "translation": "被动词汇" }
+      ],
+      "examples": [
+        { "id": "ve1", "en": "Reading helps you build your vocabulary.", "zh": "阅读有助于积累词汇。" },
+        { "id": "ve2", "en": "He has a large vocabulary for his age.", "zh": "就他的年龄而言，他的词汇量很大。" },
+        { "id": "ve3", "en": "This book is good for expanding vocabulary.", "zh": "这本书有助于扩展词汇量。" },
+        { "id": "ve4", "en": "Academic writing requires a formal vocabulary.", "zh": "学术写作需要正式词汇。" }
+      ]
+    },
+    {
+      "id": "sentence",
+      "word": "sentence",
+      "ipaUs": "/ˈsentəns/",
+      "ipaUk": "/ˈsentəns/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "a set of words that is complete in itself, typically containing a subject and predicate", "translation": "句子" },
+        { "pos": "verb", "meaning": "declare the punishment decided for an offender", "translation": "宣判；判决" }
+      ],
+      "phrases": [
+        { "id": "se1", "text": "complete sentence", "translation": "完整句子" },
+        { "id": "se2", "text": "make a sentence", "translation": "造句" },
+        { "id": "se3", "text": "sentence structure", "translation": "句子结构" },
+        { "id": "se4", "text": "life sentence", "translation": "无期徒刑" },
+        { "id": "se5", "text": "simple sentence", "translation": "简单句" }
+      ],
+      "examples": [
+        { "id": "see1", "en": "Please write a sentence using this word.", "zh": "请用这个单词写一个句子。" },
+        { "id": "see2", "en": "Every sentence needs a verb.", "zh": "每个句子都需要动词。" },
+        { "id": "see3", "en": "The judge will sentence him tomorrow.", "zh": "法官明天将对他宣判。" },
+        { "id": "see4", "en": "Can you make a sentence with 'beautiful'?", "zh": "你能用 beautiful 造句吗？" }
+      ]
+    },
+    {
+      "id": "conversation",
+      "word": "conversation",
+      "ipaUs": "/ˌkɑːnvərˈseɪʃn/",
+      "ipaUk": "/ˌkɒnvəˈseɪʃn/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "a talk, especially an informal one, between two or more people, in which news and ideas are exchanged", "translation": "对话；交谈" }
+      ],
+      "phrases": [
+        { "id": "c1", "text": "have a conversation", "translation": "进行对话" },
+        { "id": "c2", "text": "in conversation with", "translation": "与……交谈" },
+        { "id": "c3", "text": "daily conversation", "translation": "日常对话" },
+        { "id": "c4", "text": "private conversation", "translation": "私人谈话" },
+        { "id": "c5", "text": "telephone conversation", "translation": "电话交谈" }
+      ],
+      "examples": [
+        { "id": "ce1", "en": "We had a long conversation about our plans.", "zh": "我们就计划进行了长时间的交谈。" },
+        { "id": "ce2", "en": "He is easy to talk to in conversation.", "zh": "他在交谈中很容易沟通。" },
+        { "id": "ce3", "en": "Listening to conversations helps improve speaking.", "zh": "听对话有助于提高口语。" },
+        { "id": "ce4", "en": "Please don't interrupt our private conversation.", "zh": "请不要打断我们的私人谈话。" }
+      ]
+    },
+    {
+      "id": "listening",
+      "word": "listening",
+      "ipaUs": "/ˈlɪsənɪŋ/",
+      "ipaUk": "/ˈlɪsənɪŋ/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "the ability to give one's attention to sound", "translation": "听力；倾听" }
+      ],
+      "phrases": [
+        { "id": "li1", "text": "listening skills", "translation": "听力技巧" },
+        { "id": "li2", "text": "listening practice", "translation": "听力练习" },
+        { "id": "li3", "text": "active listening", "translation": "积极倾听" },
+        { "id": "li4", "text": "listening comprehension", "translation": "听力理解" },
+        { "id": "li5", "text": "music listening", "translation": "听音乐" }
+      ],
+      "examples": [
+        { "id": "lie1", "en": "Listening is an important language skill.", "zh": "听力是一项重要的语言技能。" },
+        { "id": "lie2", "en": "I do listening practice every morning.", "zh": "我每天早上做听力练习。" },
+        { "id": "lie3", "en": "Active listening helps you understand better.", "zh": "积极倾听有助于你更好地理解。" },
+        { "id": "lie4", "en": "She improved her listening by watching movies.", "zh": "她通过看电影提高了听力。" }
+      ]
+    },
+    {
+      "id": "speaking",
+      "word": "speaking",
+      "ipaUs": "/ˈspiːkɪŋ/",
+      "ipaUk": "/ˈspiːkɪŋ/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "the action of conveying information or expressing one's thoughts and feelings in spoken language", "translation": "口语；说话" }
+      ],
+      "phrases": [
+        { "id": "sp1", "text": "speaking skills", "translation": "口语技能" },
+        { "id": "sp2", "text": "public speaking", "translation": "公开演讲" },
+        { "id": "sp3", "text": "speaking of", "translation": "说到；谈到" },
+        { "id": "sp4", "text": "speaking practice", "translation": "口语练习" },
+        { "id": "sp5", "text": "fluent speaking", "translation": "流利的口语" }
+      ],
+      "examples": [
+        { "id": "spe1", "en": "Speaking practice is essential for fluency.", "zh": "口语练习对流利度至关重要。" },
+        { "id": "spe2", "en": "He is good at public speaking.", "zh": "他擅长公开演讲。" },
+        { "id": "spe3", "en": "Speaking of travel, have you been to Japan?", "zh": "说到旅行，你去过日本吗？" },
+        { "id": "spe4", "en": "She wants to improve her speaking confidence.", "zh": "她想提高口语自信心。" }
+      ]
+    },
+    {
+      "id": "difficult",
+      "word": "difficult",
+      "ipaUs": "/ˈdɪfɪkəlt/",
+      "ipaUk": "/ˈdɪfɪkəlt/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "adjective", "meaning": "needing much effort or skill to accomplish, deal with, or understand", "translation": "困难的；难懂的" }
+      ],
+      "phrases": [
+        { "id": "d1", "text": "difficult to understand", "translation": "难以理解" },
+        { "id": "d2", "text": "difficult decision", "translation": "艰难的决定" },
+        { "id": "d3", "text": "find it difficult", "translation": "发现……困难" },
+        { "id": "d4", "text": "difficult situation", "translation": "困境" },
+        { "id": "d5", "text": "increasingly difficult", "translation": "越来越难" }
+      ],
+      "examples": [
+        { "id": "de1", "en": "This word is difficult to pronounce.", "zh": "这个单词很难发音。" },
+        { "id": "de2", "en": "I find grammar difficult sometimes.", "zh": "我有时觉得语法很难。" },
+        { "id": "de3", "en": "It was a difficult decision to make.", "zh": "这是一个艰难的决定。" },
+        { "id": "de4", "en": "The test became increasingly difficult.", "zh": "测试变得越来越难。" }
+      ]
+    },
+    {
+      "id": "necessary",
+      "word": "necessary",
+      "ipaUs": "/ˈnesəseri/",
+      "ipaUk": "/ˈnesəsəri/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "adjective", "meaning": "needed to be done, achieved, or present; essential", "translation": "必要的；必需的" }
+      ],
+      "phrases": [
+        { "id": "n1", "text": "if necessary", "translation": "如果有必要" },
+        { "id": "n2", "text": "when necessary", "translation": "必要时" },
+        { "id": "n3", "text": "it is necessary to", "translation": "有必要……" },
+        { "id": "n4", "text": "absolutely necessary", "translation": "绝对必要" },
+        { "id": "n5", "text": "necessary skills", "translation": "必要的技能" }
+      ],
+      "examples": [
+        { "id": "ne1", "en": "It is necessary to practice every day.", "zh": "每天练习是必要的。" },
+        { "id": "ne2", "en": "Take medicine only when necessary.", "zh": "只在必要时吃药。" },
+        { "id": "ne3", "en": "A dictionary is a necessary tool for learning.", "zh": "字典是学习的必要工具。" },
+        { "id": "ne4", "en": "Sleep is absolutely necessary for health.", "zh": "睡眠对健康是绝对必要的。" }
+      ]
+    },
+    {
+      "id": "available",
+      "word": "available",
+      "ipaUs": "/əˈveɪləbl/",
+      "ipaUk": "/əˈveɪləbl/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "adjective", "meaning": "able to be used or obtained; at someone's disposal", "translation": "可用的；有空的" }
+      ],
+      "phrases": [
+        { "id": "a1", "text": "available for", "translation": "可用于；有空" },
+        { "id": "a2", "text": "readily available", "translation": "容易获得的" },
+        { "id": "a3", "text": "commercially available", "translation": "市售的" },
+        { "id": "a4", "text": "make available", "translation": "使可用" },
+        { "id": "a5", "text": "not available", "translation": "不可用；没空" }
+      ],
+      "examples": [
+        { "id": "ae1", "en": "This app is available for free.", "zh": "这个应用可免费使用。" },
+        { "id": "ae2", "en": "Are you available tomorrow afternoon?", "zh": "你明天下午有空吗？" },
+        { "id": "ae3", "en": "The book is readily available online.", "zh": "这本书在网上很容易找到。" },
+        { "id": "ae4", "en": "We made the resources available to everyone.", "zh": "我们让所有人都能使用这些资源。" }
+      ]
+    },
+    {
+      "id": "environment",
+      "word": "environment",
+      "ipaUs": "/ɪnˈvaɪrənmənt/",
+      "ipaUk": "/ɪnˈvaɪrənmənt/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "the surroundings or conditions in which a person, animal, or plant lives or operates", "translation": "环境" }
+      ],
+      "phrases": [
+        { "id": "e1", "text": "natural environment", "translation": "自然环境" },
+        { "id": "e2", "text": "learning environment", "translation": "学习环境" },
+        { "id": "e3", "text": "protect the environment", "translation": "保护环境" },
+        { "id": "e4", "text": "work environment", "translation": "工作环境" },
+        { "id": "e5", "text": "environment friendly", "translation": "环保的" }
+      ],
+      "examples": [
+        { "id": "ee1", "en": "A quiet environment helps you focus.", "zh": "安静的环境有助于集中注意力。" },
+        { "id": "ee2", "en": "We must protect the environment.", "zh": "我们必须保护环境。" },
+        { "id": "ee3", "en": "The school provides a good learning environment.", "zh": "学校提供了良好的学习环境。" },
+        { "id": "ee4", "en": "Plants need a suitable environment to grow.", "zh": "植物需要适宜的环境生长。" }
+      ]
+    },
+    {
+      "id": "technology",
+      "word": "technology",
+      "ipaUs": "/tekˈnɑːlədʒi/",
+      "ipaUk": "/tekˈnɒlədʒi/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "the application of scientific knowledge for practical purposes, especially in industry", "translation": "技术；科技" }
+      ],
+      "phrases": [
+        { "id": "t1", "text": "modern technology", "translation": "现代科技" },
+        { "id": "t2", "text": "information technology", "translation": "信息技术" },
+        { "id": "t3", "text": "advanced technology", "translation": "先进技术" },
+        { "id": "t4", "text": "technology company", "translation": "科技公司" },
+        { "id": "t5", "text": "new technology", "translation": "新技术" }
+      ],
+      "examples": [
+        { "id": "te1", "en": "Technology has changed the way we learn.", "zh": "科技改变了我们的学习方式。" },
+        { "id": "te2", "en": "He works in information technology.", "zh": "他在信息技术行业工作。" },
+        { "id": "te3", "en": "Modern technology makes learning more convenient.", "zh": "现代科技让学习更便捷。" },
+        { "id": "te4", "en": "The school uses the latest technology in classrooms.", "zh": "学校在教室中使用最新技术。" }
+      ]
+    },
+    {
+      "id": "develop",
+      "word": "develop",
+      "ipaUs": "/dɪˈveləp/",
+      "ipaUk": "/dɪˈveləp/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "grow or cause to grow and become more mature, advanced, or elaborate", "translation": "发展；开发；养成" }
+      ],
+      "phrases": [
+        { "id": "de1", "text": "develop skills", "translation": "培养技能" },
+        { "id": "de2", "text": "develop a habit", "translation": "养成习惯" },
+        { "id": "de3", "text": "develop countries", "translation": "发展中国家" },
+        { "id": "de4", "text": "develop software", "translation": "开发软件" },
+        { "id": "de5", "text": "fully developed", "translation": "充分发展的" }
+      ],
+      "examples": [
+        { "id": "dee1", "en": "You need to develop good study habits.", "zh": "你需要养成良好的学习习惯。" },
+        { "id": "dee2", "en": "The city has developed rapidly.", "zh": "这座城市发展迅速。" },
+        { "id": "dee3", "en": "She is developing her language skills.", "zh": "她正在培养语言技能。" },
+        { "id": "dee4", "en": "The team is developing a new learning app.", "zh": "团队正在开发一款新的学习应用。" }
+      ]
+    },
+    {
+      "id": "discover",
+      "word": "discover",
+      "ipaUs": "/dɪˈskʌvər/",
+      "ipaUk": "/dɪˈskʌvə/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "find something or someone unexpectedly or in the course of a search", "translation": "发现；发觉" }
+      ],
+      "phrases": [
+        { "id": "di1", "text": "discover that", "translation": "发现……" },
+        { "id": "di2", "text": "discover new things", "translation": "发现新事物" },
+        { "id": "di3", "text": "recently discovered", "translation": "最近发现的" },
+        { "id": "di4", "text": "discover the truth", "translation": "发现真相" },
+        { "id": "di5", "text": "self-discover", "translation": "自我发现" }
+      ],
+      "examples": [
+        { "id": "die1", "en": "I discovered a new way to memorize words.", "zh": "我发现了一种记忆单词的新方法。" },
+        { "id": "die2", "en": "Scientists discovered a new species.", "zh": "科学家发现了一种新物种。" },
+        { "id": "die3", "en": "She discovered that she enjoyed writing.", "zh": "她发现自己喜欢写作。" },
+        { "id": "die4", "en": "Travel helps you discover new cultures.", "zh": "旅行帮助你发现新文化。" }
+      ]
+    },
+    {
+      "id": "adventure",
+      "word": "adventure",
+      "ipaUs": "/ədˈventʃər/",
+      "ipaUk": "/ədˈventʃə/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "an unusual and exciting or daring experience", "translation": "冒险；奇遇" }
+      ],
+      "phrases": [
+        { "id": "ad1", "text": "go on an adventure", "translation": "去冒险" },
+        { "id": "ad2", "text": "spirit of adventure", "translation": "冒险精神" },
+        { "id": "ad3", "text": "great adventure", "translation": "伟大的冒险" },
+        { "id": "ad4", "text": "adventure story", "translation": "冒险故事" },
+        { "id": "ad5", "text": "new adventure", "translation": "新的冒险" }
+      ],
+      "examples": [
+        { "id": "ade1", "en": "Learning a new language is an adventure.", "zh": "学习一门新语言就是一场冒险。" },
+        { "id": "ade2", "en": "They went on an adventure in the mountains.", "zh": "他们去山里冒险了。" },
+        { "id": "ade3", "en": "Life is either a daring adventure or nothing.", "zh": "生活要么是一场大胆的冒险，要么就什么都不是。" },
+        { "id": "ade4", "en": "The book tells the adventure of a young hero.", "zh": "这本书讲述了一位年轻英雄的冒险故事。" }
+      ]
+    },
+    {
+      "id": "encourage",
+      "word": "encourage",
+      "ipaUs": "/ɪnˈkɜːrɪdʒ/",
+      "ipaUk": "/ɪnˈkʌrɪdʒ/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "give support, confidence, or hope to someone", "translation": "鼓励；激励" }
+      ],
+      "phrases": [
+        { "id": "en1", "text": "encourage someone to do", "translation": "鼓励某人做" },
+        { "id": "en2", "text": "encourage learning", "translation": "鼓励学习" },
+        { "id": "en3", "text": "strongly encourage", "translation": "强烈推荐/鼓励" },
+        { "id": "en4", "text": "encourage creativity", "translation": "鼓励创新" },
+        { "id": "en5", "text": "feel encouraged", "translation": "感到受鼓舞" }
+      ],
+      "examples": [
+        { "id": "ene1", "en": "Teachers should encourage students to ask questions.", "zh": "老师应该鼓励学生提问。" },
+        { "id": "ene2", "en": "His words encouraged me to keep trying.", "zh": "他的话鼓励我继续尝试。" },
+        { "id": "ene3", "en": "We encourage active participation in class.", "zh": "我们鼓励课堂积极参与。" },
+        { "id": "ene4", "en": "Don't give up; we all encourage you.", "zh": "别放弃，我们都鼓励你。" }
+      ]
+    },
+    {
+      "id": "recommend",
+      "word": "recommend",
+      "ipaUs": "/ˌrekəˈmend/",
+      "ipaUk": "/ˌrekəˈmend/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "put forward someone or something with approval as being suitable for a particular purpose or role", "translation": "推荐；建议" }
+      ],
+      "phrases": [
+        { "id": "re1", "text": "recommend doing", "translation": "建议做" },
+        { "id": "re2", "text": "highly recommend", "translation": "强烈推荐" },
+        { "id": "re3", "text": "recommend someone to", "translation": "推荐某人去" },
+        { "id": "re4", "text": "strongly recommend", "translation": "强烈推荐" },
+        { "id": "re5", "text": "recommend a book", "translation": "推荐一本书" }
+      ],
+      "examples": [
+        { "id": "ree1", "en": "I recommend reviewing vocabulary every day.", "zh": "我建议每天复习单词。" },
+        { "id": "ree2", "en": "Can you recommend a good dictionary?", "zh": "你能推荐一本好字典吗？" },
+        { "id": "ree3", "en": "The doctor recommended more exercise.", "zh": "医生建议多运动。" },
+        { "id": "ree4", "en": "I highly recommend this learning method.", "zh": "我强烈推荐这种学习方法。" }
+      ]
+    },
+    {
+      "id": "appreciate",
+      "word": "appreciate",
+      "ipaUs": "/əˈpriːʃieɪt/",
+      "ipaUk": "/əˈpriːʃieɪt/",
+      "difficulty": "hard",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "recognize the full worth of; be grateful for", "translation": "欣赏；感激；领会" }
+      ],
+      "phrases": [
+        { "id": "ap1", "text": "appreciate your help", "translation": "感谢你的帮助" },
+        { "id": "ap2", "text": "truly appreciate", "translation": "真心感激" },
+        { "id": "ap3", "text": "appreciate the value", "translation": "重视价值" },
+        { "id": "ap4", "text": "appreciate it", "translation": "感激不尽" },
+        { "id": "ap5", "text": "come to appreciate", "translation": "逐渐欣赏/感激" }
+      ],
+      "examples": [
+        { "id": "ape1", "en": "I really appreciate your help.", "zh": "我真的很感激你的帮助。" },
+        { "id": "ape2", "en": "You can't appreciate this book until you read it twice.", "zh": "这本书要读两遍才能领会。" },
+        { "id": "ape3", "en": "We should appreciate the time we have.", "zh": "我们应该珍惜拥有的时间。" },
+        { "id": "ape4", "en": "I appreciate you taking the time to explain.", "zh": "感谢你花时间解释。" }
+      ]
+    },
+    {
+      "id": "celebrate",
+      "word": "celebrate",
+      "ipaUs": "/ˈselɪbreɪt/",
+      "ipaUk": "/ˈselɪbreɪt/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "acknowledge a significant or happy day or event with a social gathering or enjoyable activity", "translation": "庆祝；庆贺" }
+      ],
+      "phrases": [
+        { "id": "ce1", "text": "celebrate birthday", "translation": "庆祝生日" },
+        { "id": "ce2", "text": "celebrate success", "translation": "庆祝成功" },
+        { "id": "ce3", "text": "celebrate together", "translation": "一起庆祝" },
+        { "id": "ce4", "text": "celebrate the festival", "translation": "庆祝节日" },
+        { "id": "ce5", "text": "celebrate with", "translation": "与……一起庆祝" }
+      ],
+      "examples": [
+        { "id": "cee1", "en": "We celebrate New Year with family.", "zh": "我们和家人一起庆祝新年。" },
+        { "id": "cee2", "en": "It's important to celebrate small victories.", "zh": "庆祝小胜利很重要。" },
+        { "id": "cee3", "en": "They celebrated his promotion at a restaurant.", "zh": "他们在餐厅庆祝他的晋升。" },
+        { "id": "cee4", "en": "Let's celebrate after you finish the exam.", "zh": "你考完试后我们一起庆祝吧。" }
+      ]
+    },
+    {
+      "id": "knowledge",
+      "word": "knowledge",
+      "ipaUs": "/ˈnɑːlɪdʒ/",
+      "ipaUk": "/ˈnɒlɪdʒ/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "facts, information, and skills acquired through experience or education", "translation": "知识；学问" }
+      ],
+      "phrases": [
+        { "id": "k1", "text": "gain knowledge", "translation": "获得知识" },
+        { "id": "k2", "text": "knowledge of", "translation": "……的知识" },
+        { "id": "k3", "text": "common knowledge", "translation": "常识" },
+        { "id": "k4", "text": "to my knowledge", "translation": "据我所知" },
+        { "id": "k5", "text": "share knowledge", "translation": "分享知识" }
+      ],
+      "examples": [
+        { "id": "ke1", "en": "Reading helps us gain knowledge.", "zh": "阅读帮助我们获得知识。" },
+        { "id": "ke2", "en": "He has a good knowledge of history.", "zh": "他历史知识丰富。" },
+        { "id": "ke3", "en": "It's common knowledge that exercise is good.", "zh": "运动有益是常识。" },
+        { "id": "ke4", "en": "To my knowledge, she is still studying abroad.", "zh": "据我所知，她还在国外留学。" }
+      ]
+    },
+    {
+      "id": "opportunity",
+      "word": "opportunity",
+      "ipaUs": "/ˌɑːpərˈtuːnəti/",
+      "ipaUk": "/ˌɒpəˈtjuːnəti/",
+      "difficulty": "hard",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "a time or set of circumstances that makes it possible to do something", "translation": "机会；时机" }
+      ],
+      "phrases": [
+        { "id": "o1", "text": "take the opportunity", "translation": "抓住机会" },
+        { "id": "o2", "text": "miss the opportunity", "translation": "错过机会" },
+        { "id": "o3", "text": "equal opportunity", "translation": "机会均等" },
+        { "id": "o4", "text": "great opportunity", "translation": "好机会" },
+        { "id": "o5", "text": "job opportunity", "translation": "工作机会" }
+      ],
+      "examples": [
+        { "id": "oe1", "en": "Take every opportunity to practice English.", "zh": "抓住每一个练习英语的机会。" },
+        { "id": "oe2", "en": "This is a great opportunity for you.", "zh": "这对你来说是个好机会。" },
+        { "id": "oe3", "en": "Don't miss the opportunity to study abroad.", "zh": "不要错过出国留学的机会。" },
+        { "id": "oe4", "en": "Learning opens up new opportunities.", "zh": "学习开辟新机会。" }
+      ]
+    },
+    {
+      "id": "success",
+      "word": "success",
+      "ipaUs": "/səkˈses/",
+      "ipaUk": "/səkˈses/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "the accomplishment of an aim or purpose", "translation": "成功；成就" }
+      ],
+      "phrases": [
+        { "id": "su1", "text": "key to success", "translation": "成功的关键" },
+        { "id": "su2", "text": "achieve success", "translation": "取得成功" },
+        { "id": "su3", "text": "success story", "translation": "成功故事" },
+        { "id": "su4", "text": "road to success", "translation": "成功之路" },
+        { "id": "su5", "text": "measure of success", "translation": "衡量成功的标准" }
+      ],
+      "examples": [
+        { "id": "sue1", "en": "Hard work is the key to success.", "zh": "努力是成功的关键。" },
+        { "id": "sue2", "en": "She achieved great success in her career.", "zh": "她在事业上取得了巨大成功。" },
+        { "id": "sue3", "en": "Success doesn't happen overnight.", "zh": "成功不会一蹴而就。" },
+        { "id": "sue4", "en": "His story is an inspiration and a success story.", "zh": "他的故事令人鼓舞，是一个成功故事。" }
+      ]
+    },
+    {
+      "id": "improve",
+      "word": "improve",
+      "ipaUs": "/ɪmˈpruːv/",
+      "ipaUk": "/ɪmˈpruːv/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "make or become better", "translation": "改善；提高" }
+      ],
+      "phrases": [
+        { "id": "im1", "text": "improve skills", "translation": "提高技能" },
+        { "id": "im2", "text": "improve English", "translation": "提高英语" },
+        { "id": "im3", "text": "continue to improve", "translation": "持续改善" },
+        { "id": "im4", "text": "significantly improve", "translation": "显著改善" },
+        { "id": "im5", "text": "room for improvement", "translation": "改进空间" }
+      ],
+      "examples": [
+        { "id": "ime1", "en": "I want to improve my English speaking.", "zh": "我想提高我的英语口语。" },
+        { "id": "ime2", "en": "Your pronunciation has improved a lot.", "zh": "你的发音进步了很多。" },
+        { "id": "ime3", "en": "There is still room for improvement.", "zh": "还有改进空间。" },
+        { "id": "ime4", "en": "Daily practice will help you improve quickly.", "zh": "每日练习会帮助你快速提高。" }
+      ]
+    },
+    {
+      "id": "confident",
+      "word": "confident",
+      "ipaUs": "/ˈkɑːnfɪdənt/",
+      "ipaUk": "/ˈkɒnfɪdənt/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "adjective", "meaning": "feeling or showing confidence in oneself; self-assured", "translation": "自信的" }
+      ],
+      "phrases": [
+        { "id": "co1", "text": "confident in", "translation": "对……有信心" },
+        { "id": "co2", "text": "confident about", "translation": "对……有把握" },
+        { "id": "co3", "text": "feel confident", "translation": "感到自信" },
+        { "id": "co4", "text": "become confident", "translation": "变得自信" },
+        { "id": "co5", "text": "confident speaker", "translation": "自信的演讲者" }
+      ],
+      "examples": [
+        { "id": "coe1", "en": "I feel more confident when I speak English now.", "zh": "现在我说英语时感到更自信了。" },
+        { "id": "coe2", "en": "She is confident in her abilities.", "zh": "她对自己的能力有信心。" },
+        { "id": "coe3", "en": "Practice will make you a more confident speaker.", "zh": "练习会让你成为更自信的演讲者。" },
+        { "id": "coe4", "en": "He answered the question in a confident voice.", "zh": "他用自信的声音回答了问题。" }
+      ]
+    },
+    {
+      "id": "communicate",
+      "word": "communicate",
+      "ipaUs": "/kəˈmjuːnɪkeɪt/",
+      "ipaUk": "/kəˈmjuːnɪkeɪt/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "share or exchange information, news, or ideas", "translation": "交流；沟通；传达" }
+      ],
+      "phrases": [
+        { "id": "com1", "text": "communicate with", "translation": "与……沟通" },
+        { "id": "com2", "text": "communicate effectively", "translation": "有效沟通" },
+        { "id": "com3", "text": "communicate ideas", "translation": "传达想法" },
+        { "id": "com4", "text": "clearly communicate", "translation": "清楚地沟通" },
+        { "id": "com5", "text": "means of communication", "translation": "沟通方式" }
+      ],
+      "examples": [
+        { "id": "come1", "en": "We need to communicate more clearly.", "zh": "我们需要沟通得更清楚。" },
+        { "id": "come2", "en": "Language helps us communicate with others.", "zh": "语言帮助我们与他人交流。" },
+        { "id": "come3", "en": "Good teachers communicate ideas effectively.", "zh": "好老师能有效地传达思想。" },
+        { "id": "come4", "en": "It's important to communicate your needs.", "zh": "表达你的需求很重要。" }
+      ]
+    },
+    {
+      "id": "experience",
+      "word": "experience",
+      "ipaUs": "/ɪkˈspɪriəns/",
+      "ipaUk": "/ɪkˈspɪəriəns/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "practical contact with and observation of facts or events", "translation": "经验；经历" },
+        { "pos": "verb", "meaning": "encounter or undergo an event or occurrence", "translation": "经历；体验" }
+      ],
+      "phrases": [
+        { "id": "ex1", "text": "work experience", "translation": "工作经验" },
+        { "id": "ex2", "text": "learning experience", "translation": "学习经历" },
+        { "id": "ex3", "text": "rich experience", "translation": "丰富的经验" },
+        { "id": "ex4", "text": "gain experience", "translation": "获得经验" },
+        { "id": "ex5", "text": "life experience", "translation": "生活经历" }
+      ],
+      "examples": [
+        { "id": "exe1", "en": "She has ten years of teaching experience.", "zh": "她有十年教学经验。" },
+        { "id": "exe2", "en": "Traveling abroad was an amazing experience.", "zh": "出国旅行是一次很棒的经历。" },
+        { "id": "exe3", "en": "I experienced culture shock when I first arrived.", "zh": "我刚到时经历了文化冲击。" },
+        { "id": "exe4", "en": "Making mistakes is part of the learning experience.", "zh": "犯错是学习经历的一部分。" }
+      ]
+    },
+    {
+      "id": "challenge",
+      "word": "challenge",
+      "ipaUs": "/ˈtʃælɪndʒ/",
+      "ipaUk": "/ˈtʃælɪndʒ/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "a task or situation that tests someone's abilities", "translation": "挑战；考验" },
+        { "pos": "verb", "meaning": "invite someone to engage in a contest", "translation": "挑战；质疑" }
+      ],
+      "phrases": [
+        { "id": "ch1", "text": "face a challenge", "translation": "面对挑战" },
+        { "id": "ch2", "text": "take on the challenge", "translation": "接受挑战" },
+        { "id": "ch3", "text": "big challenge", "translation": "巨大挑战" },
+        { "id": "ch4", "text": "challenge yourself", "translation": "挑战自己" },
+        { "id": "ch5", "text": "rise to the challenge", "translation": "迎难而上" }
+      ],
+      "examples": [
+        { "id": "che1", "en": "Learning a language is a fun challenge.", "zh": "学习一门语言是一项有趣的挑战。" },
+        { "id": "che2", "en": "Don't be afraid to challenge yourself.", "zh": "不要害怕挑战自己。" },
+        { "id": "che3", "en": "The team rose to the challenge and won.", "zh": "团队迎难而上并取得了胜利。" },
+        { "id": "che4", "en": "Pronunciation is the biggest challenge for many learners.", "zh": "发音对许多学习者来说是最大的挑战。" }
+      ]
+    },
+    {
+      "id": "progress",
+      "word": "progress",
+      "ipaUs": "/ˈprɑːɡres/",
+      "ipaUk": "/ˈprəʊɡres/",
+      "difficulty": "medium",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "forward or onward movement toward a destination or goal", "translation": "进步；进展" },
+        { "pos": "verb", "meaning": "move forward or onward in space or time", "translation": "前进；进展" }
+      ],
+      "phrases": [
+        { "id": "prg1", "text": "make progress", "translation": "取得进步" },
+        { "id": "prg2", "text": "in progress", "translation": "进行中" },
+        { "id": "prg3", "text": "steady progress", "translation": "稳步进步" },
+        { "id": "prg4", "text": "track progress", "translation": "追踪进展" },
+        { "id": "prg5", "text": "rapid progress", "translation": "快速进步" }
+      ],
+      "examples": [
+        { "id": "prge1", "en": "You have made great progress this month.", "zh": "你这个月进步很大。" },
+        { "id": "prge2", "en": "The project is still in progress.", "zh": "项目仍在进行中。" },
+        { "id": "prge3", "en": "She is making steady progress in English.", "zh": "她的英语正在稳步进步。" },
+        { "id": "prge4", "en": "Tracking progress helps you stay motivated.", "zh": "追踪进度有助于保持动力。" }
+      ]
+    },
+    {
+      "id": "review",
+      "word": "review",
+      "ipaUs": "/rɪˈvjuː/",
+      "ipaUk": "/rɪˈvjuː/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "verb", "meaning": "assess something formally with the intention of instituting change if necessary", "translation": "复习；回顾；评审" },
+        { "pos": "noun", "meaning": "a formal assessment of something with the intention of instituting change if necessary", "translation": "复习；评论" }
+      ],
+      "phrases": [
+        { "id": "rev1", "text": "review vocabulary", "translation": "复习词汇" },
+        { "id": "rev2", "text": "under review", "translation": "在审查中" },
+        { "id": "rev3", "text": "book review", "translation": "书评" },
+        { "id": "rev4", "text": "annual review", "translation": "年度评审" },
+        { "id": "rev5", "text": "review notes", "translation": "复习笔记" }
+      ],
+      "examples": [
+        { "id": "reve1", "en": "I review vocabulary every evening.", "zh": "我每天晚上复习词汇。" },
+        { "id": "reve2", "en": "Let's review what we learned today.", "zh": "让我们复习今天学的内容。" },
+        { "id": "reve3", "en": "The film received mixed reviews.", "zh": "这部电影评价不一。" },
+        { "id": "reve4", "en": "Regular review helps long-term memory.", "zh": "定期复习有助于长期记忆。" }
+      ]
+    },
+    {
+      "id": "mistake",
+      "word": "mistake",
+      "ipaUs": "/mɪˈsteɪk/",
+      "ipaUk": "/mɪˈsteɪk/",
+      "difficulty": "easy",
+      "videoId": "pTtP9eIt0i4",
+      "definitions": [
+        { "pos": "noun", "meaning": "an act or judgment that is misguided or wrong", "translation": "错误；过失" }
+      ],
+      "phrases": [
+        { "id": "m1", "text": "make a mistake", "translation": "犯错误" },
+        { "id": "m2", "text": "learn from mistakes", "translation": "从错误中学习" },
+        { "id": "m3", "text": "by mistake", "translation": "错误地" },
+        { "id": "m4", "text": "common mistake", "translation": "常见错误" },
+        { "id": "m5", "text": "admit a mistake", "translation": "承认错误" }
+      ],
+      "examples": [
+        { "id": "me1", "en": "Everyone makes mistakes when learning.", "zh": "每个人学习时都会犯错。" },
+        { "id": "me2", "en": "Don't be afraid of making mistakes.", "zh": "不要害怕犯错。" },
+        { "id": "me3", "en": "I took your bag by mistake.", "zh": "我错拿了你的包。" },
+        { "id": "me4", "en": "The best learners learn from their mistakes.", "zh": "最优秀的学习者会从错误中学习。" }
+      ]
+    }
+  ]
+}
