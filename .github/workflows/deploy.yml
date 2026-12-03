@@ -28,6 +28,9 @@ jobs:
       - run: npm ci
       - run: npm run build
 
+      - name: SPA 路由：复制 index.html 为 404.html
+        run: cp dist/index.html dist/404.html
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
