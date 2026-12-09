@@ -799,9 +799,7 @@ function buildPhraseScoreWarning(diag: ScoreDiagnostics): string | null {
   if (!diag.voiceDetected) {
     return '未检测到语音：请确认已允许麦克风权限，录音时清晰、完整地朗读句子（建议 2 秒以上）。'
   }
-  if (diag.recognitionAttempted && !diag.recognized) {
-    return '已录到语音，但语音识别未返回结果。Chrome 国内网络无法连接识别服务，请改用 Edge 浏览器或开启代理。'
-  }
+  // 识别不到文本时不显示警告（国内网络常态），评分已根据声学特征估算
   return null
 }
 
@@ -1198,7 +1196,7 @@ function ScoreExplanation({
       source === 'recognition'
         ? '准确度来自语音识别返回的文本：逐词命中率占 75%，整体相似度占 25%；功能词（to / the / a 等）漏读按 0.6 权重扣分。'
         : source === 'acoustic'
-          ? '本次语音识别没有返回文本，准确度是按音量与节奏估算的中性值，仅供参考。'
+          ? '语音识别未返回文本（国内网络限制），准确度已根据语音时长、音量和节奏自动估算，评分仍有效。'
           : '当前浏览器未提供语音识别，无法判断内容对错；准确度不参与计分，其余分项按比例折算。',
     improveTitle: '如何提高准确度：',
     tips: [

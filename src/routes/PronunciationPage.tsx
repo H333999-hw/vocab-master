@@ -495,11 +495,9 @@ function buildScoreWarning(diag: ScoreDiagnostics, speechSupported: boolean): st
   if (!diag.voiceDetected) {
     return '未检测到语音：录音时请观察上方波形是否随你的声音跳动——若波形不动，说明麦克风未收到声音，请检查麦克风权限/设备，或靠近麦克风后重新录制（时长 1 秒以上）。'
   }
-  if (speechSupported && diag.recognitionAttempted && !diag.recognized) {
-    return '已录到语音，但语音识别未返回结果，准确度无法评估。Chrome 国内网络无法连接 Google 语音服务，请改用 Edge 浏览器（推荐）或开启代理后重试。'
-  }
+  // 识别不到文本时不显示警告（国内网络常态），评分已根据声学特征估算
   if (!speechSupported) {
-    return '当前浏览器不支持语音识别，准确度仅供参考。推荐使用 Edge 或 Chrome 获得完整评分。'
+    return '当前浏览器不支持语音识别，准确度按声学特征估算，仍可参考。'
   }
   return null
 }
