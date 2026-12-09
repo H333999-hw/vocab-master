@@ -67,7 +67,9 @@ export function createRecognizer(lang: string, continuous = false): SpeechRecogn
   const recognizer = new Ctor()
   recognizer.lang = lang
   recognizer.continuous = continuous
-  recognizer.interimResults = false
+  // 启用 interimResults：手机端 Chrome 要等说完才返回 final，
+  // 启用部分结果可以尽早拿到文本，避免说得快时完全拿不到结果
+  recognizer.interimResults = true
   recognizer.maxAlternatives = 5
   return recognizer
 }

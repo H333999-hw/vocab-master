@@ -409,6 +409,7 @@ function PracticeCard({
       recognitionResultRef.current = undefined
       recognitionCollectedRef.current = []
       recognitionSettledRef.current = false
+
       const finish = (result: SpeechRecognitionResult | null) => {
         if (recognitionSettledRef.current) return
         recognitionSettledRef.current = true
@@ -416,15 +417,36 @@ function PracticeCard({
         recognitionResolveRef.current?.(result)
         recognitionResolveRef.current = null
       }
+
+      // 收集 final 和 interim 结果：interim 保证快速时也有文本，final 保证精度
       recognizer.onresult = (event) => {
         for (let i = event.resultIndex; i < event.results.length; i++) {
           const result = event.results[i]
-          if (result.isFinal && result[0]?.transcript) {
-            recognitionCollectedRef.current.push(result[0].transcript.trim())
+          const text = result[0]?.transcript?.trim()
+          if (!text) continue
+          if (result.isFinal) {
+            recognitionCollectedRef.current.push(text)
+          } else {
+            // interim：用最后一段临时文本覆盖，避免重复累积
+            const lastIdx = recognitionCollectedRef.current.length - 1
+            // 简单去重：如果最后一段和当前 interim 前缀重叠则不追加
+            const last = recognitionCollectedRef.current[lastIdx] ?? ''
+            if (!last.includes(text) && !text.includes(last)) {
+              recognitionCollectedRef.current.push(text)
+            }
           }
         }
       }
-      recognizer.onerror = () => finish(null)
+
+      // 识别出错时不直接放弃：用已收集的文本作为结果
+      recognizer.onerror = () => {
+        const collected = recognitionCollectedRef.current.join(' ').trim()
+        finish(
+          collected
+            ? { transcript: collected, confidence: 0, alternatives: recognitionCollectedRef.current }
+            : null,
+        )
+      }
       recognizer.onend = () =>
         finish({
           transcript: recognitionCollectedRef.current.join(' ').trim(),
@@ -451,7 +473,15 @@ function PracticeCard({
         resolve(null)
         return
       }
-      const timer = setTimeout(() => resolve(null), 4000)
+      // 手机端网络慢，给 8 秒让 onend 完成 finalize
+      const timer = setTimeout(() => {
+        const collected = recognitionCollectedRef.current.join(' ').trim()
+        resolve(
+          collected
+            ? { transcript: collected, confidence: 0, alternatives: recognitionCollectedRef.current }
+            : null,
+        )
+      }, 8000)
       recognitionResolveRef.current = (r) => {
         clearTimeout(timer)
         resolve(r)
@@ -476,7 +506,8 @@ function PracticeCard({
       recorderRef.current = createRecorderState()
       await startRecording(recorderRef.current, undefined, { denoise: true })
       setRecording(true)
-      startRecognition()
+      // 延迟 300ms 启动识别：让麦克风和识别器完成初始化，避免首音节被吃掉
+      setTimeout(() => startRecognition(), 300)
     } catch (error) {
       console.error('Failed to start recording:', error)
       toast(error instanceof Error ? error.message : '无法开始录音', 'error')

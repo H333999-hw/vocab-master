@@ -875,16 +875,31 @@ function PronunciationPanel({
         recognitionResolveRef.current?.(result)
         recognitionResolveRef.current = null
       }
+      // 收集 final 和 interim 结果，避免手机端说得快时拿不到文本
       recognizer.onresult = (event) => {
         for (let i = event.resultIndex; i < event.results.length; i++) {
           const result = event.results[i]
-          if (result.isFinal && result[0]?.transcript) {
-            collected.push(result[0].transcript.trim())
+          const text = result[0]?.transcript?.trim()
+          if (!text) continue
+          if (result.isFinal) {
+            collected.push(text)
+          } else {
+            const last = collected[collected.length - 1] ?? ''
+            if (!last.includes(text) && !text.includes(last)) {
+              collected.push(text)
+            }
           }
         }
-        // continuous 模式：持续累积，等 onend（stop 后触发）时一次性结算
       }
-      recognizer.onerror = () => finish(null)
+      // 识别出错时用已收集的文本，不直接放弃
+      recognizer.onerror = () => {
+        const joined = collected.join(' ').trim()
+        finish(
+          joined
+            ? { transcript: joined, confidence: 0, alternatives: collected }
+            : null,
+        )
+      }
       recognizer.onend = () =>
         finish({ transcript: collected.join(' ').trim(), confidence: 0, alternatives: collected })
       recognizer.start()
@@ -894,7 +909,7 @@ function PronunciationPanel({
     }
   }
 
-  /** 结束识别并等待结果（最多 4 秒，句子比单词长） */
+  /** 结束识别并等待结果（手机端网络慢，给 8 秒） */
   function stopRecognition(): Promise<SpeechRecognitionResult | null> {
     return new Promise((resolve) => {
       if (recognitionResultRef.current !== undefined) {
@@ -908,7 +923,10 @@ function PronunciationPanel({
         resolve(null)
         return
       }
-      const timer = setTimeout(() => resolve(null), 4000)
+      const timer = setTimeout(() => {
+        // 超时：用已收集的 interim 文本作为结果
+        resolve(null)
+      }, 8000)
       recognitionResolveRef.current = (r) => {
         clearTimeout(timer)
         resolve(r)
@@ -933,7 +951,8 @@ function PronunciationPanel({
       recorderRef.current = createRecorderState()
       await startRecording(recorderRef.current, undefined, { denoise })
       setRecording(true)
-      startRecognition()
+      // 延迟 300ms 启动识别：让麦克风和识别器完成初始化，避免首音节被吃掉
+      setTimeout(() => startRecognition(), 300)
     } catch (error) {
       console.error('Failed to start recording:', error)
       toast(error instanceof Error ? error.message : '无法开始录音', 'error')

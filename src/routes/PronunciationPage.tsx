@@ -94,7 +94,8 @@ export default function PronunciationPage() {
       setRecording(true)
       setScoreWarning(null)
       startVisualizer()
-      startRecognition()
+      // 延迟 300ms 启动识别：让麦克风和识别器完成初始化，避免首音节被吃掉
+      setTimeout(() => startRecognition(), 300)
     } catch (error) {
       toast(error instanceof Error ? error.message : '无法开始录音', 'error')
     }
@@ -108,6 +109,7 @@ export default function PronunciationPage() {
       if (!recognizer) return
       recognitionResultRef.current = undefined
       const alternatives: string[] = []
+      const collected: string[] = []
       let settled = false
       const finish = (result: SpeechRecognitionResult | null) => {
         if (settled) return
@@ -116,24 +118,43 @@ export default function PronunciationPage() {
         recognitionResolveRef.current?.(result)
         recognitionResolveRef.current = null
       }
+      // 收集 final 和 interim 结果，避免手机端说得快时拿不到文本
       recognizer.onresult = (event) => {
         for (let i = event.resultIndex; i < event.results.length; i++) {
           const result = event.results[i]
-          if (!result.isFinal) continue
-          for (let j = 0; j < result.length; j++) {
-            const text = result[j]?.transcript?.trim()
-            if (text) alternatives.push(text)
+          const text = result[0]?.transcript?.trim()
+          if (!text) continue
+          if (result.isFinal) {
+            collected.push(text)
+            alternatives.push(text)
           }
         }
         const best = event.results[event.results.length - 1]?.[0]
-        finish({
-          transcript: best?.transcript?.trim() ?? '',
-          confidence: best?.confidence ?? 0,
-          alternatives,
-        })
+        if (best?.transcript) {
+          finish({
+            transcript: best.transcript.trim(),
+            confidence: best.confidence ?? 0,
+            alternatives,
+          })
+        }
       }
-      recognizer.onerror = () => finish(null)
-      recognizer.onend = () => finish(null)
+      // 识别出错时用已收集的文本
+      recognizer.onerror = () => {
+        const joined = collected.join(' ').trim()
+        finish(
+          joined
+            ? { transcript: joined, confidence: 0, alternatives: collected }
+            : null,
+        )
+      }
+      recognizer.onend = () => {
+        const joined = collected.join(' ').trim()
+        finish(
+          joined
+            ? { transcript: joined, confidence: 0, alternatives: collected }
+            : null,
+        )
+      }
       recognizer.start()
       recognizerRef.current = recognizer
     } catch {
