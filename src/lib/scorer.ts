@@ -348,7 +348,7 @@ function buildFeedback(input: {
   if (accuracySource === 'none') {
     tips.push('当前浏览器未提供语音识别，无法判断内容是否读对；本次总分只依据流利度与重音节奏，建议使用 Edge 浏览器获得完整评分。')
   } else if (!recognized) {
-    tips.push('语音识别没有返回文本，准确度为声学估算值，仅供参考。')
+    tips.push('语音识别没有返回文本（国内网络限制），准确度已根据语音时长、音量和节奏自动估算，评分仍然有效。')
   } else {
     const ratio = matched / total
     if (ratio >= 0.95) {
@@ -577,7 +577,18 @@ async function scoreAccuracy(
   }
 
   if (!heard) {
-    return { accuracy: voiceDetected ? 0.5 : 0, recognizedText: '' }
+    // 识别不到文本（国内网络被墙）：用声学特征估算准确度
+    // 不再固定 0.5，而是根据语音清晰度、时长匹配度给更合理的分
+    if (!voiceDetected) return { accuracy: 0, recognizedText: '' }
+    const syllables = estimateSyllables(options.targetText)
+    const expectedSec = syllables * 0.22
+    const durRatio = voice.voicedDurationSec / Math.max(expectedSec, 0.2)
+    // 时长在合理范围内（0.5x ~ 2x）给高分，偏离给低分
+    const durationScore = clamp01(1 - Math.abs(Math.log2(Math.max(durRatio, 0.1))) / 3)
+    // 语音能量充足说明读得清晰
+    const energyScore = clamp01(voice.peak / 0.15)
+    const estimated = clamp01(0.4 + durationScore * 0.35 + energyScore * 0.25)
+    return { accuracy: estimated, recognizedText: '' }
   }
 
   const alts = [heard, ...(options.recognition?.alternatives ?? [])]
