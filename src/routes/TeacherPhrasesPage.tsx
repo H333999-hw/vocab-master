@@ -820,8 +820,6 @@ function PronunciationPanel({
   const [userAudioUrl, setUserAudioUrl] = useState<string | null>(null)
   const [recognizedText, setRecognizedText] = useState<string | null>(null)
   const [scoreWarning, setScoreWarning] = useState<string | null>(null)
-  /** 录音降噪（浏览器原生降噪 + 本地高低通滤波） */
-  const [denoise, setDenoise] = useState(true)
   const recorderRef = useRef(createRecorderState())
   const recognizerRef = useRef<SpeechRecognizer | null>(null)
   const recognitionResolveRef = useRef<((r: SpeechRecognitionResult | null) => void) | null>(null)
@@ -947,7 +945,7 @@ function PronunciationPanel({
       setRecognizedText(null)
       setScoreWarning(null)
       recorderRef.current = createRecorderState()
-      await startRecording(recorderRef.current, undefined, { denoise })
+      await startRecording(recorderRef.current)
       setRecording(true)
       // 延迟 300ms 启动识别：让麦克风和识别器完成初始化，避免首音节被吃掉
       setTimeout(() => startRecognition(), 300)
@@ -1018,16 +1016,6 @@ function PronunciationPanel({
               {uiLanguage === 'zh' ? '结束录音' : 'Stop Recording'}
             </Button>
           )}
-          <label className="flex items-center gap-2 text-xs text-slate-600">
-            <input
-              type="checkbox"
-              checked={denoise}
-              disabled={recording}
-              onChange={(e) => setDenoise(e.target.checked)}
-              className="h-3.5 w-3.5 accent-primary-600"
-            />
-            {uiLanguage === 'zh' ? '录音降噪（推荐开启）' : 'Noise reduction'}
-          </label>
           {analyzing && (
             <div className="flex items-center gap-2 text-sm text-slate-600">
               <LoadingSpinner size="sm" />

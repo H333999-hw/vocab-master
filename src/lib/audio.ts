@@ -212,15 +212,9 @@ function describeMicError(error: unknown): string {
   }
 }
 
-export interface RecordOptions {
-  /** 是否启用本地降噪滤波（默认开启） */
-  denoise?: boolean
-}
-
 export async function startRecording(
   state: RecorderState,
   onDataAvailable?: (blob: Blob) => void,
-  options: RecordOptions = {},
 ): Promise<void> {
   if (!navigator.mediaDevices || !window.MediaRecorder) {
     throw new Error(
@@ -246,32 +240,10 @@ export async function startRecording(
   }
   state.stream = stream
 
-  // 本地降噪滤波：高通去除低频嗡嗡声，低通抑制高频嘶声；
-  // 不做动态压缩，避免削弱重音起伏影响评分。
-  let recordStream = stream
+  // 直接用原始麦克风流录音，不走 Web Audio 滤波链：
+  // Edge/Chrome 上 AudioContext 可能处于 suspended，滤波链输出会静音导致评分 0 分
+  const recordStream = stream
   const nodes: AudioNode[] = []
-  if (options.denoise ?? true) {
-    try {
-      const ctx = getAudioContext()
-      const source = ctx.createMediaStreamSource(stream)
-      const highpass = ctx.createBiquadFilter()
-      highpass.type = 'highpass'
-      highpass.frequency.value = 80
-      highpass.Q.value = 0.7
-      const lowpass = ctx.createBiquadFilter()
-      lowpass.type = 'lowpass'
-      lowpass.frequency.value = 8000
-      lowpass.Q.value = 0.7
-      const destination = ctx.createMediaStreamDestination()
-      source.connect(highpass)
-      highpass.connect(lowpass)
-      lowpass.connect(destination)
-      nodes.push(source, highpass, lowpass, destination)
-      recordStream = destination.stream
-    } catch (error) {
-      console.warn('本地降噪处理链初始化失败，改用原始麦克风音频:', error)
-    }
-  }
   state.recordStream = recordStream
   state.audioNodes = nodes
 

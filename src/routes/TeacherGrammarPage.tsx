@@ -504,7 +504,7 @@ function PracticeCard({
       setRecognized(null)
       setDetails(null)
       recorderRef.current = createRecorderState()
-      await startRecording(recorderRef.current, undefined, { denoise: true })
+      await startRecording(recorderRef.current)
       setRecording(true)
       // 延迟 300ms 启动识别：让麦克风和识别器完成初始化，避免首音节被吃掉
       setTimeout(() => startRecognition(), 300)
